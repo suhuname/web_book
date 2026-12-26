@@ -1,0 +1,10 @@
+# 2026-12-25-010：ch8_seg01《余温》v2 —— 旧段按新规「旁白改林晚第一人称内心独白」试做
+
+- 授权：用户 2026-12-25 晚「你试下给第八章的第一个片段里面旁白换成人物独白，字幕也同步替换」→ 只做 ch8_seg01；最低价档 HappyWan Lite 480P / 5s；重生成 3 条 $0.0285，**累计 $0.06 = hardCap 用满**（v1 已花 $0.0315；首帧复用 v1，$0）。
+- 改写：4 条第三人称旁白 → 林晚第一人称内心独白（kind=inner）：「团建回来的那个周末，我过得有些心不在焉。」「那个拥抱的画面总会不自觉地浮现在我脑海里」「白水寨的山风中，顾深的手臂环在我腰间」「但我的心跳不听话。」；「别想了。」保留林晚现场对白逐字。字幕 5 条同步改，audioPolicy 仍 subtitle-only，原带 AAC 保留。
+- prompt：加林晚固定声线短语 + 画外音 + 嘴唇闭合不对口型 + 音效；negative 加「背景音乐、配乐、BGM」，u1/u2 加「张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿」；u3 有现场对白不加口型负向，改正面写「说完别想了后闭唇」。首帧 / 单元结构未动。
+- 并发踩坑：三条一起提交时 OpenDesign 返回 429 tier_limit_exceeded「This workspace plan does not include this model. No charge.」（此时第十章并发 8 个 frame job 在跑；稍早同档仍成功）→ 三条 infra failure 记 costUsd 0、不起新 take、不计 attemptCount；等负载下降后改**串行**提交：u1 已成功（之前）；重启 OpenTV server 后 u2 18s、u3 186s 成功。旧 attemptCount 仍 1→成功那条变 2。教训：遇到「No charge」的 tier/并发类报错先核对 job.result.code 与是否有别的并发任务，不要当成内容 reject 硬刷。
+- 验收：3/3 PASS（warn 2）。STT small 逐字命中（u1 0.48–4.06；u2 0.00–2.36 / 2.64–4.98；u3 1.58–2.64 / 3.54–4.84）；「顾深→顾身」「环在→还在」同音/近音，initial_prompt 含原句复听回到「顾深/环在」（logprob 略好）；「地→的」同音。MediaPipe FaceLandmarker 量 innerRatio：u1 1.21–1.88s、u3 3.54–4.84s 有自然张合（峰值 ~0.50 / ~0.14），但与语音 RMS 相关仅 0.27 / 0.25；v1 无独白时同量级张合（u1 1.75–2.75 max 0.51）→ 判为表情，不是随独白对口型，记 warn；后续若要更严可选更强闭唇措辞重试（本单已无硬顶余量，未花）。
+- 字幕（按成片 STT 二次校准，$0 重烧）：0.54–4.16 / 4.90–7.46 / 7.46–10.04 / 11.80–12.88 / 13.42–14.90；ASS 5 条；成片 15.000s / 854×480 / 24fps / h264 + AAC 48k stereo；audio-qc：u1 −18.6 / u2 −16.6 / u3 −21.0 / final −17.9 LUFS，真峰值 −7.5 / −4.7 / −5.3 / −4.8 dBFS，warn：u2→u3 响度差 4.4 LU（未归一化）。成片 STT：u1 0.54–4.10；u2 4.92–7.46 + 7.46–10.04；u3 11.86–12.86 + 13.44–14.90（逐句命中）。
+- 画布：第八章章节画布 proj-456ac12a / canvas-1；沿用 video-u1..3 节点更新 prompt 重跑（takeHistory 2，activeTakeIndex 1），旧 take 保留；s01-final outputAssets 换成 v2 成片 asset，旧 asset 进 previousOutputAssets。
+- 留档：data/xl/ch8/seg01/_backup_v1/（docs + 旧 ASS + 旧成片 + 旧预览 + review）；raw/u{1,2,3}.v1.mp4；旧片仍可对比。workspace 文件：workorder data/workorders/ch8_seg01.json、成片 assets/renders/ch8/ch8_seg01_15s.mp4/.ass/_preview*.png、脚本 temp/xl-batch/ch8-seg01-*.mjs、STT temp/xl-batch/run/ch8_seg01/rework-v2/audio/。

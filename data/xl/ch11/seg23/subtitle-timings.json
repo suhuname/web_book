@@ -1,0 +1,33 @@
+[
+  {
+    "speaker": "顾深（消息）",
+    "text": "对了，截稿日是后天晚上十一点。别熬太晚。",
+    "start": 0.3,
+    "end": 4.75,
+    "kind": "message",
+    "sender": "顾深",
+    "render": true,
+    "style": "Message",
+    "displayText": "顾深：对了，截稿日是后天晚上十一点。别熬太晚。",
+    "displayStart": 0.3,
+    "displayEnd": 4.75
+  },
+  {
+    "speaker": "林晚·内心独白",
+    "text": "（我插上移动硬盘，进度条慢慢往前爬。）",
+    "start": 5.3,
+    "end": 9.75
+  },
+  {
+    "speaker": "林晚·内心独白",
+    "text": "（我看着进度条爬到一半，停住了。）",
+    "start": 10.3,
+    "end": 11.95
+  },
+  {
+    "speaker": "林晚·内心独白",
+    "text": "（我点了一下鼠标，整块画面就定在那里，一动不动。）",
+    "start": 12.05,
+    "end": 14.65
+  }
+]

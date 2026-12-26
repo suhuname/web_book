@@ -1,0 +1,133 @@
+# token 优化（2026-12-26；2026-12-27 测试复盘修订）· xl-video Agent 预设
+# 只暴露影视化必需工具面；标准预设保持原样，不受影响。
+# 安装：plugin_manager install_bundle target=<此目录>
+# 唯一真源：工具白名单 allow（xl-tool-scope/scripts/check-scope.mjs 会读这里）+ .dsh/video-skills/ 外链目录。
+- insert:
+    - id: preset-xl-video
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: xl-video
+        name: 星落之城 · 影视化 xl-video
+        description: 影视化最小上下文预设：I/O、作业、skill/todo、OpenTV、memory；只留影视线技能；自动压缩放宽到 ~472k、maxTokens 32000。
+        order: 8
+        plugins:
+          - id: persona
+            name: '@deepseek-ai/dsh-persona'
+            config:
+              prefix: You are a coding agent powered by the {{model}} model.
+          - id: agent-instructions
+            name: '@deepseek-ai/dsh-agent-instructions'
+            config:
+              maxBytes: 65536
+          - id: time-context
+            name: '@deepseek-ai/dsh-time-context'
+          - id: tool-pwsh
+            name: '@deepseek-ai/dsh-tool-pwsh'
+            disabled: !!js process.platform !== 'win32'
+          - id: tool-bash
+            name: '@deepseek-ai/dsh-tool-bash'
+            disabled: !!js process.platform === 'win32'
+          - id: tool-fs
+            name: '@deepseek-ai/dsh-tool-fs'
+          - id: tool-fs-search
+            name: '@deepseek-ai/dsh-tool-fs-search'
+            config:
+              sampleOverCapGlobResults: false
+          - id: tool-jobs
+            name: '@deepseek-ai/dsh-tool-jobs'
+          - id: tool-todo
+            name: '@deepseek-ai/dsh-tool-todo'
+            config:
+              allowParallelInProgress: true
+          - id: skill-filesystem
+            name: '@deepseek-ai/dsh-skill-filesystem'
+            config:
+              includeDefaultRoots: false
+              customSkillDirs:
+                - 'E:/Project/web_book_new/.dsh/video-skills'
+          - id: tool-skill
+            name: '@deepseek-ai/dsh-tool-skill'
+            config:
+              catalogDescriptionMaxLength: 120
+              excludedSkills:
+                - office
+                - computer-use
+                - diagnose-windows-sandbox-acl
+                - official-plugins
+                - personalized-pages
+          - id: compaction
+            name: cordis:group
+            group: true
+            isolate:
+              compaction: true
+              toolResultPruner: true
+            config:
+              - id: compaction-basic
+                name: '@deepseek-ai/dsh-compaction-basic'
+                config:
+                  thresholdRatio: 0.45
+                  headroomTokens: 8000
+                  maxTokens: 32000
+                  retainTokens: 12000
+                  compactionRetries: 1
+                  auto: true
+              - id: command-compact
+                name: '@deepseek-ai/dsh-command-compact'
+              - id: tool-result-pruner
+                name: '@deepseek-ai/dsh-compaction-tool-result-pruner'
+                config:
+                  thresholdChars: 4000
+                  headChars: 1800
+                  tailChars: 600
+          - id: tool-subagent
+            name: '@deepseek-ai/dsh-tool-subagent'
+            config:
+              provider: spawn
+              toolName: subagent
+              maxDepth: 1
+          - id: tool-registry-native
+            name: '@deepseek-ai/dsh-tool-registry-native'
+            config:
+              allow:
+                - read
+                - write
+                - edit
+                - apply_patch
+                - glob
+                - grep
+                - read_image
+                - pwsh
+                - bash
+                - job_output
+                - job_list
+                - job_kill
+                - skill
+                - todo_write
+                - subagent
+                - mcp__dsh-memory__memory_search
+                - mcp__dsh-memory__memory_add
+                - mcp__dsh-memory__memory_context
+                - mcp__dsh-memory__memory_reload
+                - mcp__opentv__opentv_get_canvas
+                - mcp__opentv__opentv_get_node
+                - mcp__opentv__opentv_add_node
+                - mcp__opentv__opentv_update_node
+                - mcp__opentv__opentv_delete_node
+                - mcp__opentv__opentv_connect_nodes
+                - mcp__opentv__opentv_disconnect_nodes
+                - mcp__opentv__opentv_batch_build_workflow
+                - mcp__opentv__opentv_run_node
+                - mcp__opentv__opentv_run_workflow
+                - mcp__opentv__opentv_get_job
+                - mcp__opentv__opentv_list_jobs
+                - mcp__opentv__opentv_cancel_job
+                - mcp__opentv__opentv_list_models
+                - mcp__opentv__opentv_list_assets
+                - mcp__opentv__opentv_import_asset
+                - mcp__opentv__opentv_inspect_media
+                - mcp__opentv__opentv_validate_canvas
+                - mcp__opentv__opentv_create_project
+                - mcp__opentv__opentv_create_canvas
+                - mcp__opentv__opentv_doctor
+                - mcp__opentv__opentv_list_projects
+                - mcp__opentv__opentv_list_canvases

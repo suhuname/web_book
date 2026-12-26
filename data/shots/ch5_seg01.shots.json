@@ -1,0 +1,148 @@
+{
+  "project": "星落之城 第五章 片段01 一道光带",
+  "style": "cinematic",
+  "model": "MiniMax-H3-Lite",
+  "resolution": "768P",
+  "ratio": "16:9",
+  "duration": 4,
+  "shots": [
+    {
+      "id": "s01-u1",
+      "title": "光带",
+      "description": "固定机位特写，晨光从窗帘缝里漏进来，在地板上投下一道金色光带，空气里的浮尘在光柱里缓慢翻动，画面安静克制，没有人物",
+      "soundscape": "清晨的鸟叫、楼下偶尔一辆车经过、窗帘布被风轻轻带动",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "固定特写",
+          "action": "光柱里的浮尘缓慢飘动"
+        },
+        {
+          "at": 2.0,
+          "camera": "轻微缓推",
+          "action": "光带边缘的明暗交界微微晃动"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s01_u1_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261117_231126_s01-u1_光带.mp4",
+      "task_id": "464385841439258",
+      "cost": 1.04,
+      "error": ""
+    },
+    {
+      "id": "s01-u2",
+      "title": "睁眼",
+      "description": "90mm中近景，镜头缓慢推近，一个女人躺在床上睁着眼一动不动，睫毛轻轻颤了一下，金色光带横过被褥和她的手臂",
+      "soundscape": "被子摩擦的窸窣声、她一次很轻的呼吸、窗外的鸟叫",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中近景缓推",
+          "action": "她睁着眼，一动不动"
+        },
+        {
+          "at": 2.0,
+          "camera": "更近",
+          "action": "睫毛颤了一下，视线没有焦点"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s01_u2_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261117_231158_s01-u2_睁眼.mp4",
+      "task_id": "464385766560296",
+      "cost": 1.04,
+      "error": "",
+      "character": "林晚"
+    },
+    {
+      "id": "s01-u3",
+      "title": "八点半",
+      "description": "俯拍特写，一只手把手机扣回枕边，屏幕的冷光在手指和床单上亮了一下又暗下去",
+      "soundscape": "手机放在床单上的闷响、床单被拉动的声音、远处街道的环境声",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "俯拍特写",
+          "action": "手把手机扣在床单上"
+        },
+        {
+          "at": 1.5,
+          "camera": "固定",
+          "action": "屏幕冷光在手指上熄灭"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s01_u3_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261117_231235_s01-u3_八点半.mp4",
+      "task_id": "464386083283540",
+      "cost": 1.04,
+      "error": ""
+    },
+    {
+      "id": "s01-u4",
+      "title": "坐起",
+      "description": "中景固定机位，女人坐在床上，抬起手抓了抓散开的黑发，肩膀慢慢松下来，晨光的光带横过她的小腿和床沿",
+      "soundscape": "被子滑落的声音、她呼出一口气、木床轻轻一响",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "固定中景",
+          "action": "她坐着，抬手抓头发"
+        },
+        {
+          "at": 2.0,
+          "camera": "轻微推近",
+          "action": "手放下来，肩膀沉下去"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s01_u4_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261117_231332_s01-u4_坐起.mp4",
+      "task_id": "464386261406307",
+      "cost": 1.04,
+      "error": "",
+      "character": "林晚"
+    },
+    {
+      "id": "s01-u5",
+      "title": "出门",
+      "description": "中景，女人站在玄关的穿衣镜前，低头理了理衬衫领口，抬眼看了一眼镜子里的自己，转身推开木门，门外的光涌进来",
+      "soundscape": "衬衫布料摩擦、脚步踩在旧木地板上的轻响、门轴转动、门外的街道声涌进来",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "固定中景",
+          "action": "她低头理领口，抬眼照镜子"
+        },
+        {
+          "at": 2.5,
+          "camera": "跟摇到门口",
+          "action": "她转身推门，光铺进来"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s01_u5_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261117_231413_s01-u5_出门.mp4",
+      "task_id": "464386115428982",
+      "cost": 1.04,
+      "error": "",
+      "character": "林晚"
+    }
+  ]
+}

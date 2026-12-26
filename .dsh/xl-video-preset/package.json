@@ -1,0 +1,12 @@
+{
+  "name": "@local/dsh-xl-video-preset",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "星落之城影视化 token 优化预设 xl-video（工具白名单 / 技能目录裁剪 / 90k 自动压缩）",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

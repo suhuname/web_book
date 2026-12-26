@@ -1,0 +1,610 @@
+{
+  "schemaVersion": 1,
+  "id": "ch11_seg02",
+  "chapter": 11,
+  "segment": 2,
+  "title": "早啊，林晚",
+  "createdAt": "2026-12-25T14:21:53.284Z",
+  "updatedAt": "2026-12-25T14:56:31.645Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_11.json",
+    "composeFile": "data/xl/ch11/seg02/compose.md",
+    "beatsFile": "data/xl/ch11/seg02/beats.md",
+    "promptsFile": "data/xl/ch11/seg02/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0305,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "中景（写字楼下，双人同框）",
+      "camera": "缓慢推近",
+      "action": "周一清晨，林晚仍站在星澜文化写字楼台阶下闭眼出神；周明拎着两杯咖啡从她身后大步走来，笑着招呼。林晚睁眼回头，努力镇定地回应；周明走到她身旁，抬眼看楼上的方向，顺口问她怎么不上去。",
+      "dialogues": [
+        {
+          "speaker": "周明",
+          "text": "早啊，林晚！",
+          "kind": "spoken"
+        },
+        {
+          "speaker": "林晚",
+          "text": "……早。",
+          "kind": "spoken"
+        },
+        {
+          "speaker": "周明",
+          "text": "怎么不上去？电梯到了。",
+          "kind": "spoken"
+        }
+      ],
+      "subtitle": "早啊，林晚！\n……早。\n怎么不上去？电梯到了。",
+      "subtitleTimings": [
+        {
+          "speaker": "周明",
+          "text": "早啊，林晚！",
+          "start": 0.44,
+          "end": 1.46
+        },
+        {
+          "speaker": "林晚",
+          "text": "……早。",
+          "start": 1.96,
+          "end": 2.44
+        },
+        {
+          "speaker": "周明",
+          "text": "怎么不上去？电梯到了。",
+          "start": 3.02,
+          "end": 4.8
+        }
+      ],
+      "prompt": "星澜文化写字楼楼下，周一清晨，冷调晨光，玻璃幕墙映着街景与上班人流，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景双人同框：画面左侧，28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在台阶下，侧身面向玻璃门，双眼轻闭，右手捏着肩上的包带；画面右侧，32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌）手里拎着两杯咖啡，从她身后大步走来，脸上挂着温和的笑，开口招呼。林晚睁开眼，转过头看向他，神情微乱又努力镇定，回应了他。周明走到她身旁，抬眼看了一眼前方楼上的方向，又看向她，顺口开口问话。全片一个连续镜头，镜头缓慢推近，不切镜。玻璃门与门楣上不出现可读文字。 人物说话声：周明，沉稳温和的成熟男声，音高中等，标准普通话，语速中等，音量中等。周明开口说（现场对白，日常原声、干声、无回音）：“早啊，林晚！” 林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚开口说（现场对白，日常原声、干声、无回音）：“……早。” 周明，沉稳温和的成熟男声，音高中等，标准普通话，语速中等，音量中等。周明开口说（现场对白，日常原声、干声、无回音）：“怎么不上去？电梯到了。” 音效：清晨街道远处的车流声、上班人流的脚步声与远处低语、周明走近的皮鞋脚步声、两杯咖啡杯盖轻碰的细响。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、楼层数字、楼层指示屏、多余乘客",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，周一清晨的冷调晨光。星澜文化写字楼楼下，玻璃幕墙与玻璃门前。中景双人同框：画面左侧，参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在台阶下，侧身面向玻璃门，双眼轻闭，右手捏着肩上的包带；画面右侧，参考图2的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌）手里拎着两杯带盖咖啡，从她身后大步走来，脸上挂着温和的笑，正看向林晚。背景是虚化的上班人流与街景，玻璃门与门楣上无可读文字。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "refs": [
+        "lin_cf",
+        "zhouming"
+      ],
+      "framePath": "assets/keyframes/ch11/seg02/u1_f.png",
+      "clipPath": "assets/renders/ch11/seg02/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 0-3 → u1：周明拎两杯咖啡从身后走近、笑着喊早，林晚睁眼回头；节拍 3-6 的林晚回早 + 周明「怎么不上去？电梯到了。」并入 u1 后半（楼下同一连续镜头）。（subtitleTimings 已按 STT + RMS 校正：0.44–1.46 / 1.96–2.44 / 3.02–4.8）"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "中景（电梯轿厢内，双人同框）",
+      "camera": "极缓慢推近",
+      "action": "电梯轿厢里只有林晚和周明两个人。周明站在她旁边，手里拎着两杯咖啡，望着电梯门，神情轻松；林晚微微垂眼，肩膀缓缓松下，指尖松开包带，画外内心独白轻而带回响地响起。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "我暗暗松了口气——至少不用独自面对那扇门后面的一切。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "我暗暗松了口气——至少不用独自面对那扇门后面的一切。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "我暗暗松了口气——至少不用独自面对那扇门后面的一切。",
+          "start": 5.56,
+          "end": 9.9
+        }
+      ],
+      "prompt": "星澜文化写字楼电梯轿厢内，周一清晨，冷白顶光，金属轿厢壁柔和反光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景双人同框：画面左侧，28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在轿厢里，目光轻垂，神情安静放松，手指自然握着包带；画面右侧，32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌）手里拎着两杯咖啡，站在她旁边，望着前方的电梯门，嘴角带一点轻松的笑，安静不语。电梯里只有他们两个人。全片一个连续镜头，镜头极缓慢推近，不切镜。她的内心独白是画外音，嘴唇闭合、不对口型，全程不张嘴。 人物说话声：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收，气息更柔，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；嘴唇闭合、不对口型、全程不张嘴：“我暗暗松了口气——至少不用独自面对那扇门后面的一切。” 音效：电梯运行的低沉嗡鸣、轿厢轻微的机械声、衣料轻轻摩擦的细响。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、楼层数字、楼层指示屏、多余乘客",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，周一清晨，星澜文化写字楼电梯轿厢内，冷白顶光，金属轿厢壁柔和反光。中景双人同框：画面左侧，参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在轿厢里，微微垂眼，双唇轻闭，肩膀放松，右手握着包带；画面右侧，参考图2的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌）手里拎着两杯带盖咖啡，站姿松弛，嘴角带一点轻松的笑，望着前方。电梯轿厢里只有他们两个人，背景是金属轿厢门，无可读文字、无楼层数字。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、楼层数字、楼层指示屏、多余乘客",
+      "refs": [
+        "lin_cf",
+        "zhouming"
+      ],
+      "framePath": "assets/keyframes/ch11/seg02/u2_f.png",
+      "clipPath": "assets/renders/ch11/seg02/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 3,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 6-9 → u2：电梯轿厢内只有他们两人，周明站在旁边神情轻松，林晚垂眼松肩 + 第一人称内心独白（voice-cast「内心独白声线」原句：更轻更内收、气声更多 + 明显更重的回音／混响）。（subtitleTimings 已按 STT + RMS 校正：0.56–4.9）",
+      "rework": {
+        "from": "v1",
+        "kind": "prompt-safety-rewrite",
+        "at": "2026-12-25T14:44:28.429Z",
+        "reason": "u2 prompt v1 两次 content_policy_violation（未扣费；att-clip-u2-1 job 97c30296…，att-clip-u2-2 job c4eedbb2…）",
+        "fix": "同义温和/简洁措辞：去「气声更多」「牙齿不外露」等重复口型细节，改「气息更柔、安静放松」；保留「更轻、更内收」「回音明显更重/空灵的空间混响」「嘴唇闭合、不对口型」与台词原文。首帧复用，unit 结构/预算不变。"
+      }
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（电梯轿厢内，周明偏侧，林晚前景）",
+      "camera": "缓慢推近",
+      "action": "电梯里，周明像突然想起什么，侧过头看向林晚，语气随意得像在聊天气，说起顾总今天六点多就到了、不知昨晚睡没睡好。说完他轻轻看了林晚一眼；林晚睫毛一颤，唇角微微僵住。",
+      "dialogues": [
+        {
+          "speaker": "周明",
+          "text": "对了，",
+          "kind": "spoken"
+        },
+        {
+          "speaker": "周明",
+          "text": "顾总今天早上来得很早，六点多就到了。",
+          "kind": "spoken"
+        },
+        {
+          "speaker": "周明",
+          "text": "也不知道昨晚睡没睡好。",
+          "kind": "spoken"
+        }
+      ],
+      "subtitle": "对了，顾总今天早上来得很早，六点多就到了。\n也不知道昨晚睡没睡好。",
+      "subtitleTimings": [
+        {
+          "speaker": "周明",
+          "text": "对了，顾总今天早上来得很早，六点多就到了。",
+          "start": 10,
+          "end": 13.06
+        },
+        {
+          "speaker": "周明",
+          "text": "也不知道昨晚睡没睡好。",
+          "start": 13.46,
+          "end": 14.86
+        }
+      ],
+      "prompt": "星澜文化写字楼电梯轿厢内，周一清晨，冷白顶光，金属轿厢壁柔和反光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景双人同框：画面右侧，32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌）侧头看向林晚，语气随意得像在聊天气，嘴角带着温和的笑，手里仍拎着两杯咖啡；画面左侧前景，28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）垂着眼安静听着，双唇轻闭，随后睫毛轻轻一颤，唇角微微僵住。周明说到最后，目光轻轻落在她脸上，眼里像藏着什么。全片一个连续镜头，镜头缓慢推近，不切镜。现场对白只有周明开口，林晚始终闭着嘴听，不开口。 人物说话声：周明，沉稳温和的成熟男声，音高中等，标准普通话，语速中等，音量中等。周明开口说（现场对白，日常原声、干声、无回音）：“对了，” 周明，沉稳温和的成熟男声，音高中等，标准普通话，语速中等，音量中等。周明开口说（现场对白，日常原声、干声、无回音）：“顾总今天早上来得很早，六点多就到了。” 周明，沉稳温和的成熟男声，音高中等，标准普通话，语速中等，音量中等。周明开口说（现场对白，日常原声、干声、无回音）：“也不知道昨晚睡没睡好。” 音效：电梯运行的低沉嗡鸣、轿厢轻微的机械声、周明手指碰到咖啡杯盖的轻响。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、楼层数字、楼层指示屏、多余乘客",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，周一清晨，星澜文化写字楼电梯轿厢内，冷白顶光，金属轿厢壁柔和反光。近景双人同框：画面右侧，参考图2的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌）侧过头，目光看向林晚，嘴角带着随意温和的笑，手里拎着两杯带盖咖啡；画面左侧前景，参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）微垂着眼，双唇轻闭，安静听着，神情有些拘谨。背景是虚化的金属轿厢壁，无可读文字、无楼层数字。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、楼层数字、楼层指示屏、多余乘客",
+      "refs": [
+        "lin_cf",
+        "zhouming"
+      ],
+      "framePath": "assets/keyframes/ch11/seg02/u3_f.png",
+      "clipPath": "assets/renders/ch11/seg02/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 9-15 → u3：周明侧头像突然想起，两句现场对白 + 最后轻看林晚；林晚睫毛一颤、唇角僵住收钩。周明声音干声无回音；林晚不出声。（subtitleTimings 已按 STT + RMS 校正：10–13.06 / 13.46–14.86）"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch11/seg02/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "13f2dc84-71c6-4186-953c-fee868ec5f63",
+      "status": "accepted",
+      "createdAt": "2026-12-25T14:22:48.611Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e2eaf005",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s02-frame-u1",
+      "openTvRelativePath": "assets/images/s02-frame-u1-1-2b3434.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/周明_全身.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，周一清晨的冷调晨光。星澜文化写字楼楼下，玻璃幕墙与玻璃门前。中景双人同框：画面左侧，参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在台阶下，侧身面向玻璃门，双眼轻闭，右手捏着肩上的包带；画面右侧，参考图2的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌）手里拎着两杯带盖咖啡，从她身后大步走来，脸上挂着温和的笑，正看向林晚。背景是虚化的上班人流与街景，玻璃门与门楣上无可读文字。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch11/seg02/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "28503024-abe3-4a33-a21e-273fbaa46c0c",
+      "status": "accepted",
+      "createdAt": "2026-12-25T14:30:57.188Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e2eaf005",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s02-frame-u2",
+      "openTvRelativePath": "assets/images/s02-frame-u2-1-59b648.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/周明_全身.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，周一清晨，星澜文化写字楼电梯轿厢内，冷白顶光，金属轿厢壁柔和反光。中景双人同框：画面左侧，参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在轿厢里，微微垂眼，双唇轻闭，肩膀放松，右手握着包带；画面右侧，参考图2的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌）手里拎着两杯带盖咖啡，站姿松弛，嘴角带一点轻松的笑，望着前方。电梯轿厢里只有他们两个人，背景是金属轿厢门，无可读文字、无楼层数字。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、楼层数字、楼层指示屏、多余乘客",
+      "note": "v2 accepted（第 1 次 OpenDesign media generation timed out 无输出未扣费；同档重试第 2 次成功）"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch11/seg02/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0,
+      "jobId": "166134ad-41f5-496b-b28d-1e95dcc99ab7",
+      "status": "accepted",
+      "createdAt": "2026-12-25T14:28:03.143Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e2eaf005",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s02-frame-u3",
+      "openTvRelativePath": "assets/images/s02-frame-u3-1-61b586.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/周明_全身.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，周一清晨，星澜文化写字楼电梯轿厢内，冷白顶光，金属轿厢壁柔和反光。近景双人同框：画面右侧，参考图2的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌）侧过头，目光看向林晚，嘴角带着随意温和的笑，手里拎着两杯带盖咖啡；画面左侧前景，参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）微垂着眼，双唇轻闭，安静听着，神情有些拘谨。背景是虚化的金属轿厢壁，无可读文字、无楼层数字。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、楼层数字、楼层指示屏、多余乘客",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch11/seg02/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "ffd4ccf2-9cfd-4185-a92f-f1e983d5168c",
+      "status": "pass",
+      "createdAt": "2026-12-25T14:33:40.964Z",
+      "openTvProjectId": "proj-e2eaf005",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s02-video-u1",
+      "openTvRelativePath": "assets/videos/s02-video-u1-1-ff6b1c.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch11/seg02/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "18aa70ba-8fc0-4a18-b23a-640503964f17",
+      "status": "pass",
+      "createdAt": "2026-12-25T14:38:15.371Z",
+      "openTvProjectId": "proj-e2eaf005",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s02-video-u3",
+      "openTvRelativePath": "assets/videos/s02-video-u3-1-0c313d.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch11/seg02/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "c5ff6ab6-3a63-4ec9-bf32-9d6925c7f642",
+      "status": "pass",
+      "createdAt": "2026-12-25T14:44:45.433Z",
+      "openTvProjectId": "proj-e2eaf005",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s02-video-u2",
+      "openTvRelativePath": "assets/videos/s02-video-u2-1-46cff0.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "e4e382a2-9930-451a-b0b0-8113ceec4d07",
+      "status": "failed",
+      "costUsd": 0,
+      "startedAt": "2026-12-25T14:24:22.833Z",
+      "finishedAt": "2026-12-25T14:28:03.142Z",
+      "durationMs": 220309,
+      "error": "OpenDesign media generation timed out"
+    },
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "13f2dc84-71c6-4186-953c-fee868ec5f63",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-25T14:22:48.611Z",
+      "finishedAt": "2026-12-25T14:24:22.829Z",
+      "durationMs": 94217
+    },
+    {
+      "id": "att-frame-u2-2",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 2,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "28503024-abe3-4a33-a21e-273fbaa46c0c",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-25T14:30:57.188Z",
+      "finishedAt": "2026-12-25T14:32:55.377Z",
+      "durationMs": 118189
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "166134ad-41f5-496b-b28d-1e95dcc99ab7",
+      "status": "success",
+      "costUsd": 0,
+      "startedAt": "2026-12-25T14:28:03.143Z",
+      "finishedAt": "2026-12-25T14:30:45.308Z",
+      "durationMs": 162165
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "ffd4ccf2-9cfd-4185-a92f-f1e983d5168c",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-25T14:33:40.964Z",
+      "finishedAt": "2026-12-25T14:37:39.315Z",
+      "durationMs": 238350
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "18aa70ba-8fc0-4a18-b23a-640503964f17",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-25T14:38:15.371Z",
+      "finishedAt": "2026-12-25T14:41:09.598Z",
+      "durationMs": 174227
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "97c30296-2d01-4289-8734-73d47ccc72d1",
+      "status": "failed",
+      "costUsd": 0,
+      "startedAt": "2026-12-25T14:37:42.963Z",
+      "finishedAt": "2026-12-25T14:38:14.503Z",
+      "durationMs": 31540,
+      "reason": "content_policy_violation（未扣费，take 未入账；task vwt_18bc5f9b-ee66-4338-99b8-278fa0bc29e6）；第 1 次尝试"
+    },
+    {
+      "id": "att-clip-u2-2",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 2,
+      "model": "opendesign:happywan-lite",
+      "jobId": "c4eedbb2-1bc6-4494-a2e6-9e6142762817",
+      "status": "failed",
+      "costUsd": 0,
+      "startedAt": "2026-12-25T14:39:11.727Z",
+      "finishedAt": "2026-12-25T14:39:41.351Z",
+      "durationMs": 29624,
+      "reason": "content_policy_violation（未扣费，take 未入账；task vwt_bb9c4c08-a2ce-4c5b-b01f-aa170e832d00）；第 2 次（平台自动重试，同 prompt）"
+    },
+    {
+      "id": "att-clip-u2-3",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 3,
+      "model": "opendesign:happywan-lite",
+      "jobId": "c5ff6ab6-3a63-4ec9-bf32-9d6925c7f642",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-25T14:44:45.433Z",
+      "finishedAt": "2026-12-25T14:48:31.742Z",
+      "durationMs": 226308
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch11_seg02-my32x4xm",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-25T14:21:53.338Z",
+      "status": "pass",
+      "detail": "五节拍齐全（0-3/3-6/6-9/9-12/12-15）；按 ch_11.json 第 5–16 行新拆：周明喊早 + 楼下三句 → 电梯内林晚第一人称内心独白 + 周明试探；周明深灰西装按定妆图；对白逐字正文。"
+    },
+    {
+      "id": "prompts-ch11_seg02-my32x550",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-25T14:21:53.604Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 7 行（周明 5 句现场对白逐字正文 + 林晚「……早。」；林晚 1 条第一人称内心独白画外音 + 后期字幕）/ 共 65 字 ≤70 / 有音效段 / 负向词含背景音乐、配乐、BGM / 内心独白含更轻更内收 + 更重回音混响。"
+    },
+    {
+      "id": "units-ch11_seg02-my32x586",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-25T14:21:53.718Z",
+      "status": "pass",
+      "detail": "3×5s（0-5/5-10/10-15）连续；u1 楼下 周明 3 句 + 林晚 1 句现场对白（干声无回音）；u2 电梯 林晚第一人称内心独白 kind=inner，prompt 含固定声线 +「内心独白声线」原句（更轻更内收 + 更重回音／混响）+ 原文 + 嘴唇闭合不对口型，negative 含张嘴口型类；u3 电梯 周明 3 句现场对白；prompt 含音效、无背景音乐；budgetUsd $0.0315 / hardCapUsd $0.06；subtitleTimings 初排待 STT 校正。"
+    },
+    {
+      "id": "firstframe-ch11_seg02-u2-fail-my338si2",
+      "gate": "xl-firstframe",
+      "at": "2026-12-25T14:30:57.098Z",
+      "status": "fail",
+      "detail": "u2 首帧第 1 次尝试 job error：OpenDesign media generation timed out（220.3s）；节点无 lastCostUsd → 按 $0 记 attempts[]（未生成输出，不扣首帧费用）；同档重试第 2 次。"
+    },
+    {
+      "id": "firstframe-ch11_seg02-my33bhfr",
+      "gate": "xl-firstframe",
+      "at": "2026-12-25T14:33:02.727Z",
+      "status": "pass",
+      "detail": "3 张首帧 accepted（1344×756，16:9，nano-banana-3-lite，参考图 lin_cf + 周明_全身 两张）：u1 中景写字楼下林晚闭眼捏包带、周明拎两杯咖啡笑着走近；u2 电梯轿厢内双人中景（v2，第 1 次 timeout 无扣费，重试成功）；u3 电梯内近景周明侧头看林晚、林晚垂眼；无文字/水印。frames[] 与 attempts[] 回填，unit frame_ready → xl-video-gate。"
+    },
+    {
+      "id": "gate-u1-ch11_seg02-my33bxpl",
+      "gate": "xl-video-gate",
+      "at": "2026-12-25T14:33:23.817Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch11/seg02/u1_f.png），参考图 lin_cf+zhouming；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.002（首帧实际：u1 $0.001 + u2 $0.001 + u3 $0）+ $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；周明/林晚现场对白（固定声线短语 + 逐字原文，日常原声、干声、无回音）+ 音效；negativePrompt 含背景音乐、配乐、BGM 且不含回音／混响／回声或旁白。"
+    },
+    {
+      "id": "gate-u2-ch11_seg02-my33bxpn",
+      "gate": "xl-video-gate",
+      "at": "2026-12-25T14:33:23.819Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch11/seg02/u2_f.png），参考图 lin_cf+zhouming；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.002（首帧实际：u1 $0.001 + u2 $0.001 + u3 $0）+ $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；林晚第一人称内心独白（固定声线 + voice-cast「内心独白声线」原句：更轻更内收、气声更多；回音／混响明显更重；画外音、嘴唇闭合、不对口型）+ 音效；negativePrompt 含背景音乐、配乐、BGM 且不含回音／混响／回声或旁白。"
+    },
+    {
+      "id": "gate-u3-ch11_seg02-my33bxpn",
+      "gate": "xl-video-gate",
+      "at": "2026-12-25T14:33:23.819Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch11/seg02/u3_f.png），参考图 lin_cf+zhouming；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.002（首帧实际：u1 $0.001 + u2 $0.001 + u3 $0）+ $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；周明/林晚现场对白（固定声线短语 + 逐字原文，日常原声、干声、无回音）+ 音效；negativePrompt 含背景音乐、配乐、BGM 且不含回音／混响／回声或旁白。"
+    },
+    {
+      "id": "happywan-ch11_seg02-u2-fail-my33p6gy",
+      "gate": "xl-happywan",
+      "at": "2026-12-25T14:43:41.699Z",
+      "status": "fail",
+      "detail": "u2 视频两次 content_policy_violation（未扣费，costUsd 仍不含失败尝试）：第 1 次 14:37:42–14:38:14（job 97c30296…）、第 2 次 14:39:11–14:39:41（job c4eedbb2…，平台自动同 prompt 重试）仍失败。u1/u3 视频成功（各 $0.0095，已扣、已记）；u2 未生成，attemptCount=2，按规则还剩 1 次（改温和措辞 → 回 xl-unit-plan 改 u2 prompt → 复闸 → 同档重试）。"
+    },
+    {
+      "id": "units-ch11_seg02-u2-rework-my33q6j1",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-25T14:44:28.429Z",
+      "status": "pass",
+      "detail": "u2 回炉改词（content_policy 两次；$0）：u2 prompt 改温和同义措辞（去“气声更多/牙齿不外露”等，改“气息更柔、安静放松”），保留更轻更内收 + 更重回音混响 + 嘴唇闭合不对口型 + 独白原文；u1/u3 已生成不动；budgetUsd/hardCapUsd 不变。"
+    },
+    {
+      "id": "gate-u2-ch11_seg02-v2-my33qgzg",
+      "gate": "xl-video-gate",
+      "at": "2026-12-25T14:44:41.979Z",
+      "status": "pass",
+      "detail": "u2 改词后复闸（attempt 3/3，最后一个同档重试）：u2 prompt v2 已更温和措辞，仍含 固定声线 + voice-cast「内心独白声线」原句（更轻、更内收、气息更柔；回音明显更重、空灵空间混响）+ 画外内心独白 + 嘴唇闭合不对口型 + 原文；negative 含背景音乐、配乐、BGM 且不压回音/旁白，含闭嘴口型类；首帧 accepted 复用（1344×756）；已花 $0.021 + $0.0095 = $0.0305 ≤ hardCapUsd $0.06；subtitle-only 不设 generateAudio；u1/u3 已 generated 不动。"
+    },
+    {
+      "id": "clip-review-ch11_seg02-my33zdjr",
+      "gate": "xl-clip-review",
+      "at": "2026-12-25T14:51:37.430Z",
+      "status": "pass",
+      "detail": "u1 PASS（中景写字楼下，周明拎两杯咖啡从林晚身后大步走来，笑着喊早；林晚睁眼回头、回「……早。」；周明看楼上问「怎么不上去？电梯到了。」；三句 STT 逐字命中、口型对上、无文字）。u2 PASS（电梯内双人中景，林晚垂眼、手松包带；画外内心独白「我暗暗松了口气——至少不用独自面对那扇门后面的一切。」逐字命中，更轻更内收、慢；5fps 25 格放大复核：双唇闭合，无说话口型；手/肩放松）。u3 PASS（周明侧头看向林晚，语气随意说两句；STT 逐字命中；林晚双唇轻闭听完，睫毛/视线垂下；周明最后目光轻落她脸上）。3/3 PASS → xl-stitch；STT 3/3；无 BGM；u2 回音听感见 warn。"
+    },
+    {
+      "id": "clip-review-warn-echo-ch11_seg02-my33zdjr",
+      "gate": "xl-clip-review",
+      "at": "2026-12-25T14:51:37.430Z",
+      "status": "warn",
+      "detail": "内心独白声线实际听感（2026-12-25 晚新规）：u2 prompt 已按 voice-cast「内心独白声线」写「更轻、更内收、气息更柔；回音明显更重 / 空灵的空间混响 / 尾音余响」，生成音频为偏轻偏慢女声、文案逐字命中。回音/混响是否达到用户要的「更重」属听感项，自动 STT / 波形只能确认有人声与句尾短尾；请人耳复听确认（按新规「听不出区别或回音偏轻记 warn」），不单独 fail，不回退 stage/next。"
+    },
+    {
+      "id": "stitch-ch11_seg02-my340f5c",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T14:52:26.160Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480 / 24/1 / h264 + aac 2ch 48000Hz（保留 HappyWan 原带音轨，不另配乐）；1959121 B；烧 6 条 ASS（subtitleTimings STT+RMS 对齐：0.44–1.46 / 1.96–2.44 / 3.02–4.80 / 5.56–9.90 / 10.00–13.06 / 13.46–14.86）；preview 已抽字幕中点。"
+    },
+    {
+      "id": "stitch-audio-ch11_seg02-my340f5d",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-25T14:52:26.160Z",
+      "status": "warn",
+      "detail": "audio-qc（xl-stitch v9，保留原带 AAC；数值 = integrated LUFS / 真峰值 dBFS）：u1 clip              -18.5        -6.1；u2 clip              -18.7        -6.2；u3 clip              -18.6          -6；final 15s            -18.7        -6.1；⚠ 成片 integrated -18.7 LUFS 不在建议 -18 ~ -14（偏小）；结论：通过（警告 1 项）"
+    },
+    {
+      "id": "stitch-fix-ch11_seg02-my340wgk",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T14:52:48.596Z",
+      "status": "fail",
+      "detail": "stitch 初版自检发现 u2 subtitleTimings 误写成 unit 内相对秒（0.56–4.90）导致 ASS 与 u1 重叠 → 改全局 5.56–9.90；初版留档 _backup_wrong_subtitle_offset/；回 review 重跑 stitch（不重新生成、不花钱）。"
+    },
+    {
+      "id": "stitch-ch11_seg02-my3412wv",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T14:52:56.958Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480 / 24/1 / h264 + aac 2ch 48000Hz（保留 HappyWan 原带音轨，不另配乐）；1952388 B；烧 6 条 ASS（subtitleTimings STT+RMS 对齐：0.44–1.46 / 1.96–2.44 / 3.02–4.80 / 5.56–9.90 / 10.00–13.06 / 13.46–14.86）；preview 已抽字幕中点。"
+    },
+    {
+      "id": "stitch-audio-ch11_seg02-my3412wv",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-25T14:52:56.958Z",
+      "status": "warn",
+      "detail": "audio-qc（xl-stitch v9，保留原带 AAC；数值 = integrated LUFS / 真峰值 dBFS）：u1 clip              -18.5        -6.1；u2 clip              -18.7        -6.2；u3 clip              -18.6          -6；final 15s            -18.7        -6.1；⚠ 成片 integrated -18.7 LUFS 不在建议 -18 ~ -14（偏小）；结论：通过（警告 1 项）"
+    },
+    {
+      "id": "log-ch11_seg02-my344hlq",
+      "gate": "xl-production-log",
+      "at": "2026-12-25T14:55:35.966Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch11_seg02：$0.0305 = 首帧 $0.002（u1 .001 + u2 .001 + u3 0）+ 视频 3×$0.0095=$0.0285；3/3 pass；失败尝试未扣费（u2 首帧 timeout×1、u2 视频 content_policy×2）；warn：u2 回音听感未证、final −18.7 LUFS；PROGRESS.md 加行 + 备注；经验记忆 2026-12-25-012 + INDEX 追加；章节画布 s02-final 已挂。"
+    },
+    {
+      "id": "verify-ch11_seg02-my345ok6",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-25T14:56:31.636Z",
+      "status": "pass",
+      "detail": "validate-workorder 通过；verify-workorder 通过（0 警告，3 units=3×5s=15s / 成片 15.000s 854×480 24fps h264+AAC 48k；.ass 6 条；原带音轨保留）；3 张首帧 accepted（u2 1 次 timeout $0→重试成功）、3 条视频 pass（u2 content_policy×2 $0→改温和措辞复闸→第3次成功）；costUsd $0.0305 = attempts 合计 9 条，≤hardCap $0.06；新规 prompt 断言全过（u2：更轻更内收+气息更柔 + 更重回音/空灵混响 + 嘴唇闭合不对口型 + 独白原文）；STT 3/3、闭唇 5fps 25 格复核；warn：回音/混响听感未证、audio-qc final −18.7 LUFS 偏轻；初次 stitch 的 u2 字幕相对秒错位已修正并留档重做。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch11/ch11_seg02_15s.mp4",
+    "subtitlePath": "assets/renders/ch11/ch11_seg02_15s.ass",
+    "previewPath": "assets/renders/ch11/ch11_seg02_15s_preview.png",
+    "openTvProjectId": "proj-e2eaf005",
+    "openTvCanvasId": "canvas-1",
+    "openTvNodeId": "s02-final"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 25.6059,
+    "balanceAfterUsd": 25.5629,
+    "deltaUsd": 0.043,
+    "attemptsSumUsd": 0.0305,
+    "matched": false,
+    "checkedAt": "2026-12-25T14:56:31.636Z",
+    "note": "本段开工前平台读数 $25.6059 → 完成后 $25.5629，delta $0.043；同时间段另一 session 还在同账号重做 ch11_seg01 v2（该单 $0.06），差额不可归因本单。本单内部 attempts 9 条合计 $0.0305 = costUsd $0.0305（首帧实际 $0.002：u1 $0.001+u2 $0.001+u3 take $0；视频成功 3×$0.0095=$0.0285；u2 首帧 timeout 1 次、视频 content_policy 2 次均无扣费 $0），对平。故 matched=false（不伪造余额差）。"
+  }
+}

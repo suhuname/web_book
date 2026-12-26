@@ -1,0 +1,404 @@
+{
+  "schemaVersion": 1,
+  "id": "ch7_seg14",
+  "chapter": 7,
+  "segment": 14,
+  "title": "踩空",
+  "createdAt": "2026-12-24T19:07:38.029Z",
+  "updatedAt": "2026-12-25T11:55:32.777Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_7.json",
+    "composeFile": "data/xl/ch7/seg14/compose.md",
+    "storyboardRef": "data/storyboard_ch7.md",
+    "beatsFile": "data/xl/ch7/seg14/beats.md",
+    "promptsFile": "data/xl/ch7/seg14/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "仰拍（陡峭石阶，林晚）",
+      "camera": "缓慢上移",
+      "action": "仰拍几乎垂直的石阶，两侧密林，瀑布声越来越大；林晚一手抓着铁链，一步一步往上，鞋底在湿石上打滑。",
+      "dialogues": [],
+      "subtitle": "",
+      "subtitleTimings": [],
+      "prompt": "增城白水寨陡峭石阶，白天，密林树影，水汽，低饱和偏青，35mm 胶片质感，浅景深，都市电影实拍。仰拍：石阶几乎垂直向上，两侧是茂密的树林，瀑布的水声越来越大，空气中飘着水雾。林晚（28 岁，清瘦鹅蛋脸，中长黑发扎高马尾，白色速干短袖 T 恤，后背被汗浸透，浅灰色抽绳运动长裤，白色运动鞋）一只手紧紧抓着湿冷的铁链，一步一步往上爬，鞋底在湿滑的石阶上轻轻打滑。全片一个连续镜头，镜头缓慢上移，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨陡峭石阶，白天，密林树影，水汽。仰拍：石阶几乎垂直向上，两侧密林，水汽缭绕；参考图1的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤，白色运动鞋）正抓着铁链往上爬，后背被汗浸湿。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_sport"
+      ],
+      "framePath": "assets/keyframes/ch7/seg14/u1_f.png",
+      "clipPath": "assets/renders/ch7/seg14/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 0-3（仰拍石阶、密林、瀑布声）+ 3-6（手抓铁链往上、鞋底打滑）并入 u1。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "中景（林晚，石阶）",
+      "camera": "固定，轻微手持",
+      "action": "她咬牙抬头看山顶，汗从下巴滴下来，继续一步一步往上爬。",
+      "dialogues": [],
+      "subtitle": "",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "林晚咬着牙往上爬，汗水浸透了后背。",
+          "start": 5.3,
+          "end": 8.2
+        }
+      ],
+      "prompt": "增城白水寨陡峭石阶，白天，密林树影，水汽，低饱和偏青，35mm 胶片质感，浅景深，都市电影实拍。中景：林晚（28 岁，清瘦鹅蛋脸，中长黑发扎高马尾，白色速干短袖 T 恤，后背被汗浸透，浅灰色抽绳运动长裤，白色运动鞋）站在陡峭的石阶上，一手抓着铁链，咬着牙抬起头望向山顶，汗珠从下巴滑落，滴在石阶上；她深吸一口气，继续抬脚往上。全片一个连续镜头，镜头轻微手持，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨陡峭石阶，白天，密林树影，水汽。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤，白色运动鞋）一手抓着铁链停在陡峭石阶上，咬着牙抬头望向山顶，下巴挂着汗珠，后背汗湿。两侧是茂密树林，水汽弥漫。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_sport"
+      ],
+      "framePath": "assets/keyframes/ch7/seg14/u2_f.png",
+      "clipPath": "assets/renders/ch7/seg14/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 6-9（咬牙看山顶、汗从下巴滴下）归 u2；字幕为 ch_7 原文。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "中近景（林晚，踩空瞬间）",
+      "camera": "固定，慢动作",
+      "action": "她一脚踩空，整个人向后仰去——慢镜，她的手臂在空气里抓了一下。",
+      "dialogues": [],
+      "subtitle": "",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "快到山顶的时候，她一脚踩空，整个人向后仰去——",
+          "start": 10.4,
+          "end": 14.4
+        }
+      ],
+      "prompt": "增城白水寨陡峭石阶，白天，密林树影，水汽，低饱和偏青，35mm 胶片质感，浅景深，都市电影实拍。中近景，慢动作：林晚（28 岁，清瘦鹅蛋脸，中长黑发扎高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤，白色运动鞋）一脚踩空，鞋底从湿滑的石阶上滑开，整个人向后仰倒；她的手臂在空中徒劳地抓了一下，身旁是陡峭的石阶和茂密的树林，水雾在逆光里飞散。全片一个连续镜头，镜头固定，慢动作，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨陡峭石阶，白天，密林树影，水汽。中近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤，白色运动鞋）脚下一滑，整个人向后仰去，一只手本能地伸向空中；背景是陡峭石阶、铁链与茂密树林，水雾弥漫。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_sport"
+      ],
+      "framePath": "assets/keyframes/ch7/seg14/u3_f.png",
+      "clipPath": "assets/renders/ch7/seg14/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 9-12（一脚踩空、向后仰）+ 12-15（慢镜、手臂在空中抓了一下）并入 u3。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch7/seg14/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "61cfca19-2d8e-4021-b24d-51c74e4fdad0",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:19:24.444Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s14-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-ee5fbf.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_运动.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨陡峭石阶，白天，密林树影，水汽。仰拍：石阶几乎垂直向上，两侧密林，水汽缭绕；参考图1的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤，白色运动鞋）正抓着铁链往上爬，后背被汗浸湿。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch7/seg14/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "d68d9d0d-14eb-4a99-bb31-f653f202a6b9",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:19:24.444Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s14-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-8c25a3.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_运动.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨陡峭石阶，白天，密林树影，水汽。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤，白色运动鞋）一手抓着铁链停在陡峭石阶上，咬着牙抬头望向山顶，下巴挂着汗珠，后背汗湿。两侧是茂密树林，水汽弥漫。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch7/seg14/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "9b933f91-5005-45cd-95c9-a85ab5cee4a9",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:19:30.444Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s14-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-597e21.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_运动.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨陡峭石阶，白天，密林树影，水汽。中近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤，白色运动鞋）脚下一滑，整个人向后仰去，一只手本能地伸向空中；背景是陡峭石阶、铁链与茂密树林，水雾弥漫。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch7/seg14/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "f242be7a-d11b-4eb0-9485-9b1805285e5d",
+      "status": "pass",
+      "createdAt": "2026-12-24T19:44:55.723Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s14-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-86f974.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch7/seg14/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "41b63a51-b623-417c-8674-beb35b5c2e41",
+      "status": "pass",
+      "createdAt": "2026-12-24T19:45:13.764Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s14-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-5157a6.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch7/seg14/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "5ec58599-b66b-45e9-8f4c-8602f1acf68f",
+      "status": "pass",
+      "createdAt": "2026-12-24T19:45:41.807Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s14-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-c6639e.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "61cfca19-2d8e-4021-b24d-51c74e4fdad0",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:19:24.444Z",
+      "finishedAt": "2026-12-24T19:20:54.548Z",
+      "durationMs": 90104
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "d68d9d0d-14eb-4a99-bb31-f653f202a6b9",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:19:24.444Z",
+      "finishedAt": "2026-12-24T19:20:32.527Z",
+      "durationMs": 68083
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "9b933f91-5005-45cd-95c9-a85ab5cee4a9",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:19:30.444Z",
+      "finishedAt": "2026-12-24T19:20:26.505Z",
+      "durationMs": 56061
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "f242be7a-d11b-4eb0-9485-9b1805285e5d",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:44:55.723Z",
+      "finishedAt": "2026-12-24T19:49:32.062Z",
+      "durationMs": 276339,
+      "reason": "仰拍石阶陡峭、林晚抓着铁链一步步往上，湿石上脚步打滑，环境声氛围足。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "41b63a51-b623-417c-8674-beb35b5c2e41",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:45:13.764Z",
+      "finishedAt": "2026-12-24T19:49:46.073Z",
+      "durationMs": 272309,
+      "reason": "林晚咬牙抬头望山顶、汗珠滴落，继续往上；衣背汗湿，画面无文字。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "5ec58599-b66b-45e9-8f4c-8602f1acf68f",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:45:41.807Z",
+      "finishedAt": "2026-12-24T19:51:22.198Z",
+      "durationMs": 340391,
+      "reason": "她一脚踩空向后仰，手臂在空中乱抓，慢镜与吃痛表情到位；字幕用原文。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch7_seg14-my1xor7o",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T19:07:38.052Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_7.json；服装按定妆图；只读复用 data/storyboard_ch7.md 对应片段。"
+    },
+    {
+      "id": "prompts-ch7_seg14-my1xor7o",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T19:07:38.052Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 2 行逐字命中 ch_7.json / 台词 34 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch7_seg14-my1ynn2n",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:45.647Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch7/seg14/u1_f.png），参考图 lin_sport；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u2-ch7_seg14-my1ynn2n",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:45.647Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch7/seg14/u2_f.png），参考图 lin_sport；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u3-ch7_seg14-my1ynn2n",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:45.647Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch7/seg14/u3_f.png），参考图 lin_sport；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "clip-review-ch7_seg14-my1zahm3",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T19:52:31.658Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch7_seg14-my1zb55n",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T19:53:02.171Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac；3896549 B；烧 2 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch7_seg14-my1zbfo6",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T19:53:15.798Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch7_seg14 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-005-batch-ch7-06-18-ch8.md。"
+    },
+    {
+      "id": "verify-ch7_seg14-my1zbjix",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T19:53:20.793Z",
+      "status": "pass",
+      "detail": "validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264+aac / cost $0.0315 / attempts 6）；余额滚动差一致；无技能改动。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch7/ch7_seg14_15s.mp4",
+    "subtitlePath": "assets/renders/ch7/ch7_seg14_15s.ass",
+    "previewPath": "assets/renders/ch7/ch7_seg14_15s_preview.png"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 28.499,
+    "balanceAfterUsd": 28.4675,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T19:53:20.793Z",
+    "note": "批次滚动余额：期初 $28.753（opentv doctor 2026-12-25 02:52 实测）→ 定妆补充 $0.002 → 28.751；本段按 attempts 合计滚动扣减，批次结束 opentv doctor 余额实测复核一致。"
+  }
+}

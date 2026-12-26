@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "id": "ch15_seg03",
+  "chapter": 15,
+  "segment": 3,
+  "title": "弦松了",
+  "createdAt": "2026-12-26T08:47:13.337Z",
+  "updatedAt": "2026-12-26T19:23:03.057Z",
+  "stage": "gate",
+  "next": [
+    "xl-happywan"
+  ],
+  "source": {
+    "chapterFile": "data/chapters/ch_15.json",
+    "composeFile": "data/xl/ch15/seg03/compose.md",
+    "beatsFile": "data/xl/ch15/seg03/beats.md",
+    "promptsFile": "data/xl/ch15/seg03/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true,
+    "subtitleConvention": "v2"
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.003,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "特写（林晚的眼睛、松下来的肩线与轻轻呼出的那口气）",
+      "camera": "镜头从林晚的眼睛缓缓拉开，带到她松下来的肩膀",
+      "action": "林晚听见他的话，眼睛轻轻一动，绷紧的肩线松下来，长长呼出一口气，唇角浮起一点很淡的笑。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "我心里那根绷了许久的弦，就这么猝不及防地松了。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "（我心里那根绷了许久的弦，就这么猝不及防地松了。）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（我心里那根绷了许久的弦，就这么猝不及防地松了。）",
+          "start": 0.3,
+          "end": 4.75
+        }
+      ],
+      "prompt": "电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。傍晚的广州，沿珠江向西的滨江大道；车窗外是橘红色的晚霞与被余温烘暖的云，江面倒映着粼粼碎金；黑色轿车车内是浅暖色，车窗框住流动的江景。特写：副驾驶座上的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领短袖收腰中长连衣裙，裙摆及小腿，米白色平底单鞋，淡妆） 听见那句话，眼睛轻轻一动，眼底浮起一点暖意；她绷了许久的肩线慢慢松下来，轻轻呼出一口气，唇角有了一点自己都没察觉的笑。晚霞落在她的侧脸和白裙上。镜头从她的眼睛缓缓拉开到肩膀。全片一个连续镜头，不切镜。画面无任何文字、无字幕、无水印、无 logo。她全程嘴唇闭合、不对口型。 人物说话声：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚嘴唇闭合、不对口型，以画外内心独白缓慢说出清晰可闻的话，比现场对白更轻、更内收，气声更多，回音和空间混响明显更重：“我心里那根绷了许久的弦，就这么猝不及防地松了。” 音效：车厢里很轻的呼吸声、平稳的车行底噪、窗外细细的江风。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。傍晚的广州，沿珠江向西的滨江大道；车窗外是橘红色的晚霞与被余温烘暖的云，江面倒映着粼粼碎金；黑色轿车车内是浅暖色，车窗框住流动的江景。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领短袖收腰中长连衣裙，裙摆及小腿，米白色平底单鞋，淡妆） 坐在副驾驶座，眼睛望着前方，睫毛轻颤，唇边有一点很淡的笑，肩膀轻轻放松，晚霞的暖光照亮她白皙的侧脸。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "refs": [
+        "lin_white"
+      ],
+      "framePath": "assets/keyframes/ch15/seg03/u1_f.png",
+      "clipPath": "assets/renders/ch15/seg03/raw/u1.mp4",
+      "status": "gate_pass",
+      "attemptCount": 0,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 0-3 → u1：林晚心里绷了许久的弦松了；林晚第一人称内心独白。（subtitleTimings 为初排，出片后按实际出声校正） 首帧 attempt1 被上一轮批处理中断（节点 idle、无输出、未计费），重跑 attempt2。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "近景（林晚的手从包里抽回来，轻轻放在膝盖上）",
+      "camera": "镜头对着膝头的手，缓缓上移一点带到她的白裙",
+      "action": "林晚没说话，把手从膝上的包里慢慢抽回来，指尖放松，轻轻放在膝盖上；白色裙摆上，她的双手安静叠着。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "我没有说话，只把手从包里抽回来，放在膝盖上。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "（我没有说话，只把手从包里抽回来，放在膝盖上。）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（我没有说话，只把手从包里抽回来，放在膝盖上。）",
+          "start": 5.3,
+          "end": 9.75
+        }
+      ],
+      "prompt": "电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。傍晚的广州，沿珠江向西的滨江大道；车窗外是橘红色的晚霞与被余温烘暖的云，江面倒映着粼粼碎金；黑色轿车车内是浅暖色，车窗框住流动的江景。近景：副驾驶座上的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领短袖收腰中长连衣裙，裙摆及小腿，米白色平底单鞋，淡妆） 没有开口，把搭在膝上的包轻轻挪开，手从包里慢慢抽回来，指尖放松，轻轻放在白色裙摆覆盖的膝盖上。晚霞的光停在她的手背上，双手安安静静地叠着。镜头从手缓缓上移一点，带到白裙与腰线。全片一个连续镜头，不切镜。画面无任何文字、无字幕、无水印、无 logo。她全程嘴唇闭合、不对口型。 人物说话声：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚嘴唇闭合、不对口型，以画外内心独白缓慢说出清晰可闻的话，比现场对白更轻、更内收，气声更多，回音和空间混响明显更重：“我没有说话，只把手从包里抽回来，放在膝盖上。” 音效：手指擦过包面的轻响、衣料细细的摩擦声、平稳的车行底噪。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。傍晚的广州，沿珠江向西的滨江大道；车窗外是橘红色的晚霞与被余温烘暖的云，江面倒映着粼粼碎金；黑色轿车车内是浅暖色，车窗框住流动的江景。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领短袖收腰中长连衣裙，裙摆及小腿，米白色平底单鞋，淡妆） 坐在副驾驶座，双手从膝上的包里抽回来、轻轻放在膝头，白色连衣裙的裙摆铺在腿上，晚霞的暖光照在她的手指与裙面。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "refs": [
+        "lin_white"
+      ],
+      "framePath": "assets/keyframes/ch15/seg03/u2_f.png",
+      "clipPath": "assets/renders/ch15/seg03/raw/u2.mp4",
+      "status": "gate_pass",
+      "attemptCount": 0,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 3-9 → u2：林晚把手放回膝盖；林晚第一人称内心独白。（subtitleTimings 为初排，出片后按实际出声校正）"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "中近景（林晚把胳膊搭在窗沿，晚风吹起长发，白色裙摆轻晃）",
+      "camera": "镜头从窗沿上的手臂缓缓上移到她被风吹起的头发和侧脸",
+      "action": "林晚把胳膊轻轻搭在降下一半的窗沿上，任由江风把头发一缕一缕往后吹；她微仰脸，闭了闭眼睛，白色裙摆轻晃。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "我把胳膊搭在窗沿上，任由风把头发一缕一缕往后吹。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "（我把胳膊搭在窗沿上，任由风把头发一缕一缕往后吹。）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（我把胳膊搭在窗沿上，任由风把头发一缕一缕往后吹。）",
+          "start": 10.3,
+          "end": 14.75
+        }
+      ],
+      "prompt": "电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。傍晚的广州，沿珠江向西的滨江大道；车窗外是橘红色的晚霞与被余温烘暖的云，江面倒映着粼粼碎金；黑色轿车车内是浅暖色，车窗框住流动的江景。中近景：副驾驶座上的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领短袖收腰中长连衣裙，裙摆及小腿，米白色平底单鞋，淡妆） 把胳膊轻轻搭在降下一半的窗沿上，下巴微仰，由着江风把她的黑发一缕一缕往后吹，白色连衣裙的裙摆轻轻晃动。她闭了闭眼，唇角松开，晚霞的橘红铺在她的侧脸上。镜头从窗沿上的手臂缓缓上移到她被风吹起的发丝。全片一个连续镜头，不切镜。画面无任何文字、无字幕、无水印、无 logo。她全程嘴唇闭合、不对口型。 人物说话声：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚嘴唇闭合、不对口型，以画外内心独白缓慢说出清晰可闻的话，比现场对白更轻、更内收，气声更多，回音和空间混响明显更重：“我把胳膊搭在窗沿上，任由风把头发一缕一缕往后吹。” 音效：江风穿过车窗的风声、头发与衣料的细响、远处一声晚归的船鸣。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。傍晚的广州，沿珠江向西的滨江大道；车窗外是橘红色的晚霞与被余温烘暖的云，江面倒映着粼粼碎金；黑色轿车车内是浅暖色，车窗框住流动的江景。中近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领短袖收腰中长连衣裙，裙摆及小腿，米白色平底单鞋，淡妆） 坐在副驾驶座，胳膊搭在半开的窗沿上，晚风把她的黑发往后吹起，白色裙摆轻晃，暖橘晚霞落在她的侧脸与肩头。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "refs": [
+        "lin_white"
+      ],
+      "framePath": "assets/keyframes/ch15/seg03/u3_f.png",
+      "clipPath": "assets/renders/ch15/seg03/raw/u3.mp4",
+      "status": "gate_pass",
+      "attemptCount": 0,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 9-15 → u3：林晚胳膊搭窗沿、任晚风吹发；林晚第一人称内心独白。（subtitleTimings 为初排，出片后按实际出声校正）"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch15/seg03/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "0b043130-93a8-481a-8b00-20a7d439aee6",
+      "status": "accepted",
+      "createdAt": "2026-12-26T19:19:39.064Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-33753ecb",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s03-frame-u1",
+      "openTvRelativePath": "assets/images/s03-frame-u1-1-eaa81b.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_白裙.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。傍晚的广州，沿珠江向西的滨江大道；车窗外是橘红色的晚霞与被余温烘暖的云，江面倒映着粼粼碎金；黑色轿车车内是浅暖色，车窗框住流动的江景。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领短袖收腰中长连衣裙，裙摆及小腿，米白色平底单鞋，淡妆） 坐在副驾驶座，眼睛望着前方，睫毛轻颤，唇边有一点很淡的笑，肩膀轻轻放松，晚霞的暖光照亮她白皙的侧脸。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch15/seg03/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "1f8f59c6-83d5-46aa-8d65-afb4738a971a",
+      "status": "accepted",
+      "createdAt": "2026-12-26T08:49:01.023Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-33753ecb",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s03-frame-u2",
+      "openTvRelativePath": "assets/images/s03-frame-u2-1-f491a1.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_白裙.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。傍晚的广州，沿珠江向西的滨江大道；车窗外是橘红色的晚霞与被余温烘暖的云，江面倒映着粼粼碎金；黑色轿车车内是浅暖色，车窗框住流动的江景。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领短袖收腰中长连衣裙，裙摆及小腿，米白色平底单鞋，淡妆） 坐在副驾驶座，双手从膝上的包里抽回来、轻轻放在膝头，白色连衣裙的裙摆铺在腿上，晚霞的暖光照在她的手指与裙面。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch15/seg03/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "495262a8-cd13-49e6-8bee-c23a3acb5abc",
+      "status": "accepted",
+      "createdAt": "2026-12-26T08:49:11.226Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-33753ecb",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s03-frame-u3",
+      "openTvRelativePath": "assets/images/s03-frame-u3-1-9b25ed.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_白裙.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。傍晚的广州，沿珠江向西的滨江大道；车窗外是橘红色的晚霞与被余温烘暖的云，江面倒映着粼粼碎金；黑色轿车车内是浅暖色，车窗框住流动的江景。中近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领短袖收腰中长连衣裙，裙摆及小腿，米白色平底单鞋，淡妆） 坐在副驾驶座，胳膊搭在半开的窗沿上，晚风把她的黑发往后吹起，白色裙摆轻晃，暖橘晚霞落在她的侧脸与肩头。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    }
+  ],
+  "clips": [],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "ad95aa69-9a45-4a5a-b2fa-d55d6fd3fc46",
+      "status": "failed",
+      "costUsd": 0,
+      "reason": "interrupted: previous run stopped, node idle with no output asset",
+      "startedAt": "2026-12-26T19:16:27.276Z",
+      "finishedAt": "2026-12-26T19:19:35.710Z",
+      "durationMs": 188434
+    },
+    {
+      "id": "att-frame-u1-2",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 2,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "0b043130-93a8-481a-8b00-20a7d439aee6",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T19:19:39.064Z",
+      "finishedAt": "2026-12-26T19:20:33.194Z",
+      "durationMs": 54130
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "1f8f59c6-83d5-46aa-8d65-afb4738a971a",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T08:49:01.023Z",
+      "finishedAt": "2026-12-26T08:51:40.516Z",
+      "durationMs": 159493
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "495262a8-cd13-49e6-8bee-c23a3acb5abc",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T08:49:11.226Z",
+      "finishedAt": "2026-12-26T08:51:06.828Z",
+      "durationMs": 115602
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch15_seg03-my46elst",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-26T08:47:13.373Z",
+      "status": "pass",
+      "detail": "五节拍齐全（0-3/3-6/6-9/9-12/12-15）；按 ch_15.json 新拆；对白逐字正文、非对白叙事改林晚第一人称内心独白（画外音）；服装按既有定妆（白裙/浅灰衬衫/职场/深灰西装）；v2 独白字幕括号。"
+    },
+    {
+      "id": "prompts-ch15_seg03-my46elye",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-26T08:47:13.574Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 3 行（逐字正文对白 + 林晚第一人称内心独白）/ 共 62 字 ≤70 / 音效 / 负向词含背景音乐、配乐、BGM / 内心独白含更轻更内收 + 更重回音混响 / v2 独白字幕括号。"
+    },
+    {
+      "id": "units-ch15_seg03-my46em0o",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-26T08:47:13.656Z",
+      "status": "pass",
+      "detail": "3×5s（0-5/5-10/10-15）连续；台词/内心独白逐字入 prompt 与 subtitle（v2 独白字幕带全角括号）；固定声线短语 + 简化内心独白声线 + 原文 + 音效；negativePrompt 含背景音乐、配乐、BGM；subtitleTimings 初排。"
+    },
+    {
+      "id": "firstframe-ch15_seg03-my4t408e",
+      "gate": "xl-firstframe",
+      "at": "2026-12-26T19:22:50.030Z",
+      "status": "pass",
+      "detail": "首帧 3 张 accepted（u1:1344x756 u2:1344x756 u3:1344x756）：已看图检查脸部 / 服装 / 站位 / 光色 / 无字；frames[] 与 attempts[] 回填，unit frame_ready → xl-video-gate。"
+    },
+    {
+      "id": "gate-u1-ch15_seg03-my4t4a8g",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T19:23:02.992Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch15/seg03/u1_f.png），参考图 lin_white；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；画外第一人称内心独白（固定声线 + 简化内心独白声线 + 原文，嘴唇闭合、不对口型；字幕带全角括号）；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "gate-u2-ch15_seg03-my4t4a8g",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T19:23:02.992Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch15/seg03/u2_f.png），参考图 lin_white；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；画外第一人称内心独白（固定声线 + 简化内心独白声线 + 原文，嘴唇闭合、不对口型；字幕带全角括号）；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "gate-u3-ch15_seg03-my4t4a8g",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T19:23:02.992Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch15/seg03/u3_f.png），参考图 lin_white；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；画外第一人称内心独白（固定声线 + 简化内心独白声线 + 原文，嘴唇闭合、不对口型；字幕带全角括号）；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    }
+  ],
+  "route": [
+    "xl-happywan",
+    "xl-clip-review",
+    "xl-stitch",
+    "xl-production-log",
+    "xl-verify-evolve"
+  ]
+}

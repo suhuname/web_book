@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.60,0:00:04.40,Default,,0,0,0,,{\fad(120,120)}但那杯每天早上都会出现在她桌角的拿铁，今天没有出现。
+Dialogue: 0,0:00:06.10,0:00:07.70,Default,,0,0,0,,{\fad(120,120)}他在躲我。
+Dialogue: 0,0:00:07.80,0:00:10.00,Default,,0,0,0,,{\fad(120,120)}这个念头让她一整个上午都有点烦躁。
+Dialogue: 0,0:00:11.00,0:00:13.20,Default,,0,0,0,,{\fad(120,120)}午饭时间，她去茶水间接水。

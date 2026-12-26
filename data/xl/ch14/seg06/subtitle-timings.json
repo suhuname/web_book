@@ -1,0 +1,40 @@
+[
+  {
+    "speaker": "沈瑶",
+    "text": "你这几天气色不错啊。",
+    "start": 0.88,
+    "end": 3.1
+  },
+  {
+    "speaker": "林晚",
+    "text": "是吗？",
+    "start": 4.12,
+    "end": 4.66
+  },
+  {
+    "speaker": "沈瑶",
+    "text": "是啊。",
+    "start": 5,
+    "end": 5.88
+  },
+  {
+    "speaker": "沈瑶",
+    "text": "以前加班熬得跟鬼一样，现在倒是容光焕发。",
+    "start": 5.96,
+    "end": 9.9
+  },
+  {
+    "speaker": "沈瑶",
+    "text": "你们俩能不能收敛一点？",
+    "start": 12.06,
+    "end": 13.96,
+    "placement": "raised",
+    "style": "Elevated"
+  },
+  {
+    "speaker": "旁白",
+    "text": "【林晚的脸刷地一下就红了。】",
+    "start": 12.42,
+    "end": 14.65
+  }
+]

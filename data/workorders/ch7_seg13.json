@@ -1,0 +1,442 @@
+{
+  "schemaVersion": 1,
+  "id": "ch7_seg13",
+  "chapter": 7,
+  "segment": 13,
+  "title": "一起去跑步",
+  "createdAt": "2026-12-24T19:07:37.685Z",
+  "updatedAt": "2026-12-25T11:55:32.776Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_7.json",
+    "composeFile": "data/xl/ch7/seg13/compose.md",
+    "storyboardRef": "data/storyboard_ch7.md",
+    "beatsFile": "data/xl/ch7/seg13/beats.md",
+    "promptsFile": "data/xl/ch7/seg13/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "中近景（双人，顾深在前）",
+      "camera": "固定",
+      "action": "顾深看着前方，语气很平地开口；林晚愣住，转头看他，他没有看她。",
+      "dialogues": [
+        {
+          "speaker": "顾深",
+          "text": "那以后早上可以跟我一起去跑步。"
+        }
+      ],
+      "subtitle": "那以后早上可以跟我一起去跑步。",
+      "subtitleTimings": [
+        {
+          "speaker": "顾深",
+          "text": "那以后早上可以跟我一起去跑步。",
+          "start": 0.6,
+          "end": 4.4
+        }
+      ],
+      "prompt": "增城白水寨观景台，白天，逆光，水汽，低饱和偏青，35mm 胶片质感，浅景深，都市电影实拍。中近景双人：画面左侧的顾深（30 岁，轮廓分明，深灰色棒球帽，深灰色长袖运动上衣）坐在石头上，目光看着前方的山谷，语气平静自然；画面右侧的林晚（28 岁，清瘦鹅蛋脸，中长黑发扎高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤）闻言愣了一下，转过头看向他，有些意外。顾深，低沉克制的成熟男声，音高中低，标准普通话，语速偏慢，音量中等。顾深望着前方，平静地说：“那以后早上可以跟我一起去跑步。”全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨观景台，白天，逆光，水汽。中近景双人：画面左侧是参考图1的 30 岁顾深（深灰色棒球帽，深灰色长袖运动上衣），他坐在石头上，侧着脸望向前方的山谷，神情平静；画面右侧是参考图2的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤），她转过头看着他，眼神有些意外。背景是逆光的山谷。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "gu_sport",
+        "lin_sport"
+      ],
+      "framePath": "assets/keyframes/ch7/seg13/u1_f.png",
+      "clipPath": "assets/renders/ch7/seg13/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 0-3（顾深看着前方开口）+ 3-6（林晚愣住转头看他）并入 u1。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "中近景（双人，顾深转头）",
+      "camera": "固定，极缓慢推近",
+      "action": "顾深继续看着前方说“我每天早上在江边跑五公里。”随后转过头，目光平静地看着她：“你如果愿意，可以一起。”",
+      "dialogues": [
+        {
+          "speaker": "顾深",
+          "text": "我每天早上在江边跑五公里。"
+        },
+        {
+          "speaker": "顾深",
+          "text": "你如果愿意，可以一起。"
+        }
+      ],
+      "subtitle": "我每天早上在江边跑五公里。\n你如果愿意，可以一起。",
+      "subtitleTimings": [
+        {
+          "speaker": "顾深",
+          "text": "我每天早上在江边跑五公里。",
+          "start": 5.4,
+          "end": 7.9
+        },
+        {
+          "speaker": "顾深",
+          "text": "你如果愿意，可以一起。",
+          "start": 8.1,
+          "end": 9.85
+        }
+      ],
+      "prompt": "增城白水寨观景台，白天，逆光，水汽，低饱和偏青，35mm 胶片质感，浅景深，都市电影实拍。中近景双人：画面左侧的顾深（30 岁，轮廓分明，深灰色棒球帽，深灰色长袖运动上衣）起初还望着前方，语气很平；说到一半，他转过头来，目光平静地落在身旁的林晚脸上。画面右侧的林晚（28 岁，清瘦鹅蛋脸，中长黑发扎高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤）怔怔地看着他。顾深，低沉克制的成熟男声，音高中低，标准普通话，语速偏慢，音量中等。顾深说：“我每天早上在江边跑五公里。”他转过头看着她：“你如果愿意，可以一起。”全片一个连续镜头，镜头极缓慢推近，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨观景台，白天，逆光，水汽。中近景双人：画面左侧是参考图1的 30 岁顾深（深灰色棒球帽，深灰色长袖运动上衣），他转过头来看向林晚，目光平静；画面右侧是参考图2的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤），她怔怔地望着他。背景是逆光的山谷。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "gu_sport",
+        "lin_sport"
+      ],
+      "framePath": "assets/keyframes/ch7/seg13/u2_f.png",
+      "clipPath": "assets/renders/ch7/seg13/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 6-9（“我每天早上在江边跑五公里。”）+ 9-12（转头，“你如果愿意，可以一起。”）并入 u2。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（林晚，顾深在侧）",
+      "camera": "固定",
+      "action": "林晚低下头，假装看山下的风景，轻声说“我想想”，耳根红了。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "……我想想。"
+        }
+      ],
+      "subtitle": "……我想想。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚",
+          "text": "……我想想。",
+          "start": 11.2,
+          "end": 13.6
+        }
+      ],
+      "prompt": "增城白水寨观景台，白天，逆光，水汽，低饱和偏青，35mm 胶片质感，浅景深，都市电影实拍。近景，焦点在林晚：画面右侧的林晚（28 岁，清瘦鹅蛋脸，中长黑发扎高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤）低下头，假装去看山下的风景，手指轻轻攥着衣角，耳根慢慢红了，轻声开口；画面左侧是顾深（30 岁，深灰色棒球帽，深灰色长袖运动上衣）安静地看着她的侧脸。林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚低着头，声音很轻地说：“……我想想。”全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨观景台，白天，逆光，水汽。近景：画面右侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤），她低着头，目光落在山下的方向，耳根微微泛红，嘴唇微张；画面左侧是参考图2的 30 岁顾深（深灰色棒球帽，深灰色长袖运动上衣），他安静地看着她的侧脸。背景是逆光的山谷。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_sport",
+        "gu_sport"
+      ],
+      "framePath": "assets/keyframes/ch7/seg13/u3_f.png",
+      "clipPath": "assets/renders/ch7/seg13/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 12-15（她低头假装看山下，“……我想想。”耳根红了）归 u3。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch7/seg13/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "ff744eb8-f694-4c96-9593-33bc37aead5e",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:18:50.428Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s13-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-9d3a9c.jpg",
+      "referenceImages": [
+        "assets/role/顾深_全身_运动.png",
+        "assets/role/林晚_全身_运动.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨观景台，白天，逆光，水汽。中近景双人：画面左侧是参考图1的 30 岁顾深（深灰色棒球帽，深灰色长袖运动上衣），他坐在石头上，侧着脸望向前方的山谷，神情平静；画面右侧是参考图2的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤），她转过头看着他，眼神有些意外。背景是逆光的山谷。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch7/seg13/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "3f196109-765f-454b-a712-7b9c8f7fccda",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:31:50.174Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s13-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-8a94eb.jpg",
+      "referenceImages": [
+        "assets/role/顾深_全身_运动.png",
+        "assets/role/林晚_全身_运动.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨观景台，白天，逆光，水汽。中近景双人：画面左侧是参考图1的 30 岁顾深（深灰色棒球帽，深灰色长袖运动上衣），他转过头来看向林晚，目光平静；画面右侧是参考图2的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤），她怔怔地望着他。背景是逆光的山谷。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch7/seg13/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "479c415c-8a55-4594-9554-e6104c711515",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:19:06.409Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s13-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-66a236.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_运动.png",
+        "assets/role/顾深_全身_运动.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨观景台，白天，逆光，水汽。近景：画面右侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤），她低着头，目光落在山下的方向，耳根微微泛红，嘴唇微张；画面左侧是参考图2的 30 岁顾深（深灰色棒球帽，深灰色长袖运动上衣），他安静地看着她的侧脸。背景是逆光的山谷。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch7/seg13/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "a7b4d0cc-e788-4173-8917-a7420f4c8611",
+      "status": "pass",
+      "createdAt": "2026-12-24T19:42:31.696Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s13-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-f8852f.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch7/seg13/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "75841d7b-b671-498e-b561-9b2b10900948",
+      "status": "pass",
+      "createdAt": "2026-12-24T19:42:45.710Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s13-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-80ca6e.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch7/seg13/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "3f7da59d-15eb-415d-9015-36884ff98f47",
+      "status": "pass",
+      "createdAt": "2026-12-24T19:44:37.717Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s13-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-b6491f.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "ff744eb8-f694-4c96-9593-33bc37aead5e",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:18:50.428Z",
+      "finishedAt": "2026-12-24T19:19:52.500Z",
+      "durationMs": 62072
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "3f196109-765f-454b-a712-7b9c8f7fccda",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:31:50.174Z",
+      "finishedAt": "2026-12-24T19:32:28.219Z",
+      "durationMs": 38045
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "479c415c-8a55-4594-9554-e6104c711515",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:19:06.409Z",
+      "finishedAt": "2026-12-24T19:20:26.494Z",
+      "durationMs": 80085
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "a7b4d0cc-e788-4173-8917-a7420f4c8611",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:42:31.696Z",
+      "finishedAt": "2026-12-24T19:47:38.057Z",
+      "durationMs": 306361,
+      "reason": "顾深望向前方平静开口；林晚闻言转头看他，神情意外。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "75841d7b-b671-498e-b561-9b2b10900948",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:42:45.710Z",
+      "finishedAt": "2026-12-24T19:48:40.132Z",
+      "durationMs": 354422,
+      "reason": "顾深先看前方，随后转头看她并说出“你如果愿意，可以一起。”；林晚怔怔望着他。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "3f7da59d-15eb-415d-9015-36884ff98f47",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:44:37.717Z",
+      "finishedAt": "2026-12-24T19:49:26.053Z",
+      "durationMs": 288336,
+      "reason": "林晚低下头装作看山谷，轻声说“……我想想。”；顾深安静看着她的侧脸。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch7_seg13-my1xoqy0",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T19:07:37.704Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_7.json；服装按定妆图；只读复用 data/storyboard_ch7.md 对应片段。"
+    },
+    {
+      "id": "prompts-ch7_seg13-my1xoqy0",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T19:07:37.704Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 4 行逐字命中 ch_7.json / 台词 38 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch7_seg13-my1ynmvt",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:45.401Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch7/seg13/u1_f.png），参考图 gu_sport+lin_sport；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u2-ch7_seg13-my1ynmvt",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:45.401Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch7/seg13/u2_f.png），参考图 gu_sport+lin_sport；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u3-ch7_seg13-my1ynmvt",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:45.401Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch7/seg13/u3_f.png），参考图 lin_sport+gu_sport；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "clip-review-ch7_seg13-my1zahk2",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T19:52:31.586Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS（warn：耳根泛红不明显）；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch7_seg13-my1zb1vr",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T19:52:57.927Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac；2060626 B；烧 4 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch7_seg13-my1zbfm2",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T19:53:15.722Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch7_seg13 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-005-batch-ch7-06-18-ch8.md。"
+    },
+    {
+      "id": "verify-ch7_seg13-my1zbizt",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T19:53:20.105Z",
+      "status": "pass",
+      "detail": "validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264+aac / cost $0.0315 / attempts 6）；余额滚动差一致；无技能改动。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch7/ch7_seg13_15s.mp4",
+    "subtitlePath": "assets/renders/ch7/ch7_seg13_15s.ass",
+    "previewPath": "assets/renders/ch7/ch7_seg13_15s_preview.png"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 28.5305,
+    "balanceAfterUsd": 28.499,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T19:53:20.105Z",
+    "note": "批次滚动余额：期初 $28.753（opentv doctor 2026-12-25 02:52 实测）→ 定妆补充 $0.002 → 28.751；本段按 attempts 合计滚动扣减，批次结束 opentv doctor 余额实测复核一致。"
+  }
+}

@@ -1,0 +1,28 @@
+---
+name: xl-storyboard-beats
+description: 章节正文拆成15秒分镜总表。
+version: 1
+---
+
+# xl-storyboard-beats
+
+> 只做一件事：把本章正文拆成 15 秒片段的总表 + 本章视觉基调。
+
+## 接口卡
+- **读**：`data/chapters/ch{N}.json`、`data/outline.md`、`data/workorders/ch{N}_seg{SS}.json`（chapter / segment）
+- **写**：`data/xl/ch{N}/seg{SS}/beats.md`；`workorder.source.beatsFile`、`stage="beats"`、`next=["xl-storyboard-prompts"]`、`updatedAt`
+- **不做**：不改正文；不写 15 秒提示词；不写 5 秒单元；不做首帧。
+
+## 步骤
+1. 读工作单与章节 JSON，确认 `chapter` / `segment`。只读 `outline.md` 的本章定位。
+2. 粒度范本看 `data/storyboard_ch1.md`。若 `data/storyboard_ch{N}.md` 已存在，**只读复用**对应片段的内容（它是已验收的上游），抽成 `beats.md`，不要重写。
+3. `beats.md` 必须包含：片段号/片段名/时间码（`(seg-1)*15 → seg*15`）、场景·时间·人物·服装版本（写到 `assets/role/` 的实际文件）、剧情节点一句话、五个 3 秒节拍（`0-3秒` … `12-15秒`，每节拍有景别/机位 + 具体动作 + 情绪）、台词原文与归属、字幕文案、本章视觉基调、参考图映射。
+4. 更新工作单：`source.chapterFile`、`source.beatsFile`、`stage="beats"`、`next=["xl-storyboard-prompts"]`、`updatedAt`。
+5. 完成判定：五节拍齐全、总时长 15 秒、台词与正文逐字一致、服装版本与定妆图能对上。
+
+## 硬规则
+- 台词逐字照正文，不改写、不串人；正文的 `---` 是转场点。
+- 15 秒 = 5 个 3 秒节拍；一个节拍一个主动作；段尾落在钩子或情绪转折。
+- 新流程的产物只写 `data/xl/`；`data/storyboard_ch*.md` 只读。
+- 拿不准的写进 `beats.md` 末尾「存疑」，不脑补。
+- 细规范见 `references/beats-spec.md`。

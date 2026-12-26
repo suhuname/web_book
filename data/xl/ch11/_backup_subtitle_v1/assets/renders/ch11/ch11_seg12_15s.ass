@@ -1,0 +1,18 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:00.94,Default,,0,0,0,,{\fad(120,120)}还没走？
+Dialogue: 0,0:00:01.04,0:00:04.65,Default,,0,0,0,,{\fad(120,120)}我下意识回头，他办公室的灯还亮着。
+Dialogue: 0,0:00:05.30,0:00:05.90,Default,,0,0,0,,{\fad(120,120)}快了。你呢？
+Dialogue: 0,0:00:06.00,0:00:06.72,Default,,0,0,0,,{\fad(120,120)}快了。一起走？
+Dialogue: 0,0:00:06.82,0:00:09.69,Default,,0,0,0,,{\fad(120,120)}我打了『好』，删掉；打了『不用了』，又删掉。
+Dialogue: 0,0:00:10.30,0:00:14.75,Default,,0,0,0,,{\fad(120,120)}最后，我放下手机，站起来收拾东西。

@@ -1,0 +1,18 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:01.76,Default,,0,0,0,,{\fad(120,120)}不知道就慢慢来。
+Dialogue: 0,0:00:01.86,0:00:04.65,Default,,0,0,0,,{\fad(120,120)}但你得承认一个事实——你喜欢他。
+Dialogue: 0,0:00:05.30,0:00:07.00,Default,,0,0,0,,{\fad(120,120)}我盯着那三个字，手指悬在屏幕上方。
+Dialogue: 0,0:00:07.10,0:00:07.70,Default,,0,0,0,,{\fad(120,120)}别否认。
+Dialogue: 0,0:00:07.80,0:00:09.85,Default,,0,0,0,,{\fad(120,120)}你要是真的对他没感觉，你现在不会这么纠结。
+Dialogue: 0,0:00:10.30,0:00:14.75,Default,,0,0,0,,{\fad(120,120)}我承认。我确实动摇了。

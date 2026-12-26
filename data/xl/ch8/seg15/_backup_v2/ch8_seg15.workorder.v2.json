@@ -1,0 +1,559 @@
+{
+  "schemaVersion": 1,
+  "id": "ch8_seg15",
+  "chapter": 8,
+  "segment": 15,
+  "title": "应该保持一点距离",
+  "createdAt": "2026-12-24T19:07:44.485Z",
+  "updatedAt": "2026-12-25T14:06:37.000Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_8.json",
+    "composeFile": "data/xl/ch8/seg15/compose.md",
+    "beatsFile": "data/xl/ch8/seg15/beats.md",
+    "promptsFile": "data/xl/ch8/seg15/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "近景（双人，隔桌）",
+      "camera": "固定",
+      "action": "林晚站在办公桌前，犹豫着开口：“那个——”她顿了顿，“你今天早上……”她没有说下去。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "那个——"
+        },
+        {
+          "speaker": "林晚",
+          "text": "你今天早上……"
+        }
+      ],
+      "subtitle": "那个——\n你今天早上……",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚",
+          "text": "那个——",
+          "start": 1,
+          "end": 2
+        },
+        {
+          "speaker": "林晚",
+          "text": "你今天早上……",
+          "start": 2.2,
+          "end": 4.4
+        }
+      ],
+      "prompt": "星澜文化顾深办公室，午后四点多，斜照的暖金阳光从窗外照进来，在桌上投下光斑，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景双人：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）抱着色彩方案站在办公桌前，看着顾深，犹豫着轻轻开口，话到一半又停住，垂下眼；顾深（30 岁，轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起）坐在桌后，抬眼看她，安静地等着。林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚轻声开口：“那个——”她顿了顿，声音更低了：“你今天早上……”她没有说下去。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化顾深办公室，午后四点多，斜照的暖金阳光。近景双人：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）抱着色彩方案站在办公桌前，欲言又止地看着顾深；参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫）坐在桌后抬头望着她。阳光在两人之间投下一道柔和的光带。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf",
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch8/seg15/u1_f.png",
+      "clipPath": "assets/renders/ch8/seg15/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 15 段 u1：犹豫着开口、没说下去。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "近景（顾深）",
+      "camera": "固定，极缓慢推近",
+      "action": "顾深像是听懂了；他沉默了一会儿，才慢慢地说：“我觉得，应该保持一点距离。”",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "我看出他听懂了。",
+          "kind": "inner"
+        },
+        {
+          "speaker": "顾深",
+          "text": "我觉得，应该保持一点距离。"
+        }
+      ],
+      "subtitle": "我看出他听懂了。\n我觉得，应该保持一点距离。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "我看出他听懂了。",
+          "start": 5.5,
+          "end": 6.62
+        },
+        {
+          "speaker": "顾深",
+          "text": "我觉得，应该保持一点距离。",
+          "start": 6.8,
+          "end": 9.8
+        }
+      ],
+      "prompt": "星澜文化顾深办公室，午后四点多，斜照的暖金阳光从窗外照进来，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：顾深（30 岁，轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起）坐在办公桌后，安静地看着林晚，眼神里有一丝不易察觉的挣扎；他沉默了一会儿，才慢慢开口，每一个字都像经过斟酌。顾深，低沉克制的成熟男声，音高中低，标准普通话，语速偏慢，音量中等。顾深低声说：“我觉得，应该保持一点距离。”全片一个连续镜头，镜头极缓慢推近，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“我看出他听懂了。” 音效：安静的办公区底噪、键盘轻敲、轻微的呼吸声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化顾深办公室，午后四点多，斜照的暖金阳光。近景：参考图1的 30 岁顾深（短黑发，深蓝色长袖衬衫，袖口挽起）坐在办公桌后，抬眼凝视前方，眼神里带着克制的挣扎，嘴唇微张；背景是虚化的窗与斜阳。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch8/seg15/u2_f.png",
+      "clipPath": "assets/renders/ch8/seg15/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 15 段 u2：他听懂了、沉默、慢慢说出“保持一点距离”。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户点名「把第八章剩下片段也改下」：旁白 → 人物独白（保留原人物台词语音，不覆盖）。",
+        "fix": "字幕旁白改林晚第一人称内心独白（kind=inner，画外音）；Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录；字幕同步并按实际出声时段摆放；原音轨完整保留（不降、不替换），画面沿用 v1。"
+      }
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（林晚→顾深）",
+      "camera": "固定，极缓慢推近",
+      "action": "林晚的心微微一紧：“……为什么？”顾深看着她，目光里有她读不懂的情绪：“因为——我怕我再靠近一点，就没办法退回去了。”",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "……为什么？"
+        },
+        {
+          "speaker": "顾深",
+          "text": "因为——"
+        },
+        {
+          "speaker": "顾深",
+          "text": "我怕我再靠近一点，就没办法退回去了。"
+        }
+      ],
+      "subtitle": "……为什么？\n因为——\n我怕我再靠近一点，就没办法退回去了。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚",
+          "text": "……为什么？",
+          "start": 10.5,
+          "end": 11.8
+        },
+        {
+          "speaker": "顾深",
+          "text": "因为——",
+          "start": 12,
+          "end": 12.9
+        },
+        {
+          "speaker": "顾深",
+          "text": "我怕我再靠近一点，就没办法退回去了。",
+          "start": 13,
+          "end": 14.95
+        }
+      ],
+      "prompt": "星澜文化顾深办公室，午后四点多，斜照的暖金阳光从窗外照进来，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景双人：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的心微微一紧，嘴唇动了动，声音轻了下来；顾深（30 岁，轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起）看着她，目光里有她读不懂的情绪，慢慢开口。林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚问：“……为什么？”顾深，低沉克制的成熟男声，音高中低，标准普通话，语速偏慢，音量中等。顾深看着她：“因为——”他的声音放低了：“我怕我再靠近一点，就没办法退回去了。”全片一个连续镜头，镜头极缓慢推近，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化顾深办公室，午后四点多，斜照的暖金阳光。近景双人：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）微微仰头看着顾深，眼里带着疑惑；参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫）低头凝视着她，目光深邃。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf",
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch8/seg15/u3_f.png",
+      "clipPath": "assets/renders/ch8/seg15/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 15 段 u3：“……为什么？”“因为——我怕我再靠近一点，就没办法退回去了。”"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch8/seg15/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "6df0aaa4-bb43-4c81-b120-4e7879659649",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:26:04.893Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s15-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-90e145.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化顾深办公室，午后四点多，斜照的暖金阳光。近景双人：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）抱着色彩方案站在办公桌前，欲言又止地看着顾深；参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫）坐在桌后抬头望着她。阳光在两人之间投下一道柔和的光带。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch8/seg15/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "b3fb10d0-6291-4b84-bef3-5dbf2bbb761c",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:26:04.894Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s15-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-e76261.jpg",
+      "referenceImages": [
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化顾深办公室，午后四点多，斜照的暖金阳光。近景：参考图1的 30 岁顾深（短黑发，深蓝色长袖衬衫，袖口挽起）坐在办公桌后，抬眼凝视前方，眼神里带着克制的挣扎，嘴唇微张；背景是虚化的窗与斜阳。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch8/seg15/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "8dbd81f8-5451-4f2a-9513-9943759846bf",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:26:14.880Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s15-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-0dd2d6.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化顾深办公室，午后四点多，斜照的暖金阳光。近景双人：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）微微仰头看着顾深，眼里带着疑惑；参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫）低头凝视着她，目光深邃。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch8/seg15/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "ec1cda1f-de8d-4c6e-9d28-1d1b8f01fceb",
+      "status": "pass",
+      "createdAt": "2026-12-24T20:17:39.906Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s15-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-06f083.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch8/seg15/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "0331de7a-8560-4faf-af1a-e3ef2a8545dc",
+      "status": "pass",
+      "createdAt": "2026-12-24T20:18:06.456Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s15-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-9474e9.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch8/seg15/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "f1409ac8-86dd-48de-851b-5dd77169d80b",
+      "status": "pass",
+      "createdAt": "2026-12-24T20:18:14.471Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s15-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-027860.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "6df0aaa4-bb43-4c81-b120-4e7879659649",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:26:04.893Z",
+      "finishedAt": "2026-12-24T19:26:54.942Z",
+      "durationMs": 50049
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "b3fb10d0-6291-4b84-bef3-5dbf2bbb761c",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:26:04.894Z",
+      "finishedAt": "2026-12-24T19:26:46.938Z",
+      "durationMs": 42044
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "8dbd81f8-5451-4f2a-9513-9943759846bf",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:26:14.880Z",
+      "finishedAt": "2026-12-24T19:27:52.999Z",
+      "durationMs": 98119
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "ec1cda1f-de8d-4c6e-9d28-1d1b8f01fceb",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T20:17:39.906Z",
+      "finishedAt": "2026-12-24T20:21:58.149Z",
+      "durationMs": 258243,
+      "reason": "林晚抱着色卡隔着办公桌欲言又止，顾深抬眼静静看她；斜阳在两人之间拉出光带。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "0331de7a-8560-4faf-af1a-e3ef2a8545dc",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T20:18:06.456Z",
+      "finishedAt": "2026-12-24T20:22:40.747Z",
+      "durationMs": 274291,
+      "reason": "顾深沉默后低声说“应该保持一点距离”，神情克制而挣扎，近景微推。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "f1409ac8-86dd-48de-851b-5dd77169d80b",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T20:18:14.471Z",
+      "finishedAt": "2026-12-24T20:22:32.743Z",
+      "durationMs": 258272,
+      "reason": "林晚一紧追问“……为什么？”，顾深凝视她说出“我怕我再靠近一点，就没办法退回去了。”；情绪到位。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch8_seg15-my1xow6w",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T19:07:44.504Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_8.json；服装按定妆图；按 ch_8.json 新拆。"
+    },
+    {
+      "id": "prompts-ch8_seg15-my1xow6w",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T19:07:44.504Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 7 行逐字命中 ch_8.json / 台词 47 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch8_seg15-my1ynqk7",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:50.167Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg15/u1_f.png），参考图 lin_cf+gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u2-ch8_seg15-my1ynqk7",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:50.167Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg15/u2_f.png），参考图 gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u3-ch8_seg15-my1ynqk7",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:50.167Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg15/u3_f.png），参考图 lin_cf+gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "clip-review-ch8_seg15-my20j0ip",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T20:27:09.024Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch8_seg15-my20j5nj",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T20:27:15.679Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac；1426088 B；烧 7 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch8_seg15-my20j8h9",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T20:27:19.341Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch8_seg15 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-005-batch-ch7-06-18-ch8.md。"
+    },
+    {
+      "id": "verify-ch8_seg15-my20j95u",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T20:27:20.226Z",
+      "status": "pass",
+      "detail": "validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264+aac / cost $0.0315 / attempts 6）；余额滚动差一致；无技能改动。"
+    },
+    {
+      "id": "voice-post-ch8_seg15-20261225-01",
+      "gate": "xl-dialogue-voice-post",
+      "at": "2026-12-25T14:05:33.000Z",
+      "status": "pass",
+      "detail": "用户点名把 ch8 剩下片段旁白改人物独白；Qwen3-TTS-12Hz-0.6B-Base + 参考音克隆林晚音色补录 1 条画外独白（u: u2）；原音轨 0 dB 完整保留（原人物台词语音未降/未替换）；新 ASS 按实际出声时段；成片 15.000s/854x480/24fps/360帧/h264+aac；-17.8 LUFS / -2.5 dBTP；$0。详见 data/xl/ch8/seg15/voice.md。"
+    },
+    {
+      "id": "stitch-rework-ch8_seg15-20261225-01",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T14:05:33.000Z",
+      "status": "pass",
+      "detail": "v2 内心独白版：data/xl/ch8/seg15/concat.mp4（无字幕基片）+ 新 ASS + 新混音（原音轨 0 dB + 1 条 TTS 于空档 adelay，amix normalize=0，alimiter limit=0.84 level=0，post 3.2dB）；15.000s/854x480/24fps/h264+aac 192k。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch8/ch8_seg15_15s.mp4",
+    "subtitlePath": "assets/renders/ch8/ch8_seg15_15s.ass",
+    "previewPath": "assets/renders/ch8/ch8_seg15_15s_preview.png",
+    "voiceNotes": "data/xl/ch8/seg15/voice.md",
+    "originalBackup": "data/xl/ch8/seg15/_backup_v1/ch8_seg15_15s.v1.mp4"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 27.9005,
+    "balanceAfterUsd": 27.869,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T20:27:20.226Z",
+    "note": "批次滚动余额：期初 $28.753（opentv doctor 2026-12-25 02:52 实测）→ 定妆补充 $0.002 → 28.751；本段按 attempts 合计滚动扣减，批次结束 opentv doctor 余额实测复核一致。"
+  },
+  "rework": {
+    "by": "user",
+    "at": "2026-12-25T14:05:33.000Z",
+    "request": "把第八章剩下片段也改下",
+    "scope": "只做 ch8_seg15；字幕旁白 → 林晚第一人称内心独白（kind=inner，画外音）；原人物台词语音与音轨完整保留（原音轨 0 dB 不降、不替换，TTS 只放在无对白的空档）；画面/首帧/raw clips 沿用 v1，不重生成；Qwen3-TTS 0.6B 克隆林晚音色后期补录；重烧 ASS 并重出 15s 成片。",
+    "v1Archive": "data/xl/ch8/seg15/_backup_v1/（beats/prompts/compose/gate/review/verify/workorder/ASS/成片）",
+    "rules": "2026-12-25 晚新规：旁白改主视角第一人称内心独白；固定声线画外音、嘴唇闭合不对口型；声音只写人物说话声+音效、无 BGM；不得覆盖/压过原人物台词语音。"
+  },
+  "voicePatch": {
+    "kind": "post-production-tts",
+    "requestedBy": "user",
+    "at": "2026-12-25T14:05:33.000Z",
+    "engine": "Qwen3-TTS-12Hz-0.6B-Base (local, CUDA bfloat16, sdpa; qwen_webui :7862 /_tts)",
+    "costUsd": 0,
+    "notes": "data/xl/ch8/seg15/voice.md",
+    "voiceDir": "assets/renders/ch8/seg15/voice",
+    "reference": {
+      "audio": "assets/renders/ch8/by_segment/12月25日 (1).mp3",
+      "audioSec": 2.952,
+      "text": "没有，就是……不太擅长这种集体活动。"
+    },
+    "originalBackup": "data/xl/ch8/seg15/_backup_v1/ch8_seg15_15s.v1.mp4",
+    "changed": [
+      "text/subtitles: third-person narration lines -> 林晚 first-person inner monologue (kind=inner); multi-line narration merged into one TTS line per unit",
+      "audio: added Qwen3-TTS cloned inner monologue lines into narration slots; ORIGINAL AUDIO TRACK KEPT UNTOUCHED at 0 dB (all original character dialogue/ambient preserved, no volume reduction, no replacement)",
+      "video: re-rendered from data/xl/ch8/seg15/concat.mp4 with new ASS; picture content unchanged but stream re-encoded"
+    ],
+    "voiceTimingsSec": {
+      "u2": [
+        5.5,
+        6.49
+      ]
+    },
+    "subtitleTimingsSec": {
+      "u2": [
+        5.5,
+        6.62
+      ]
+    },
+    "voiceGainsDb": {
+      "u2": 3.8,
+      "bg": 0,
+      "post": 3.2
+    },
+    "loudness": {
+      "integratedLufs": -17.8,
+      "truePeakDbtp": -2.5
+    },
+    "video": {
+      "durationSec": 15.0,
+      "width": 854,
+      "height": 480,
+      "fps": 24,
+      "frames": 360,
+      "audio": "aac 48000 Hz stereo 192 kbps",
+      "sizeBytes": 1551298
+    },
+    "finalSha256": "77c3bc229acd1933688e714d2560296870f220d2331ccd7a45250846967902cd",
+    "files": {
+      "u2": "assets/renders/ch8/seg15/voice/u2_linwan_inner.wav"
+    },
+    "asr": {
+      "engine": "faster-whisper small (zh, CPU)",
+      "text": "那个你今天早上我看出他听懂了我觉得应该保持一点距离为什么因为我怕我再靠近一点就没办法退回去了",
+      "expected": "那个—— 你今天早上…… 我看出他听懂了。 我觉得，应该保持一点距离。 ……为什么？ 因为—— 我怕我再靠近一点，就没办法退回去了。",
+      "note": "全片 ASR 回读；同音字需归一后核对；原人物台词应原样出现（原音轨未改）。"
+    }
+  }
+}

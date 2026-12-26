@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "id": "ch8_seg23",
+  "chapter": 8,
+  "segment": 23,
+  "title": "晚安",
+  "createdAt": "2026-12-24T19:07:47.012Z",
+  "updatedAt": "2026-12-25T11:55:32.801Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_8.json",
+    "composeFile": "data/xl/ch8/seg23/compose.md",
+    "beatsFile": "data/xl/ch8/seg23/beats.md",
+    "promptsFile": "data/xl/ch8/seg23/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "中景（楼栋门口，林晚回头）",
+      "camera": "固定",
+      "action": "林晚下了车，站在楼栋门口，回头看了一眼——他的车还停在原地。",
+      "dialogues": [],
+      "subtitle": "",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "林晚下了车。她站在楼栋门口，回头看了一眼。",
+          "start": 0.6,
+          "end": 3.6
+        }
+      ],
+      "prompt": "广州老居民楼楼下，夜，暖黄路灯，居民楼门厅的灯亮着，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）刚从顾深的车上下来，站在楼栋门口，手里拿着通勤包，回头望向停在路边的车；暖黄的路灯和楼道灯把她的影子投在地上。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。广州老居民楼楼下，夜，暖黄路灯。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在楼栋门口，手里拎着通勤包，回头望向路边；不远处停着一辆车，亮着两点暖黄色的车灯。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch8/seg23/u1_f.png",
+      "clipPath": "assets/renders/ch8/seg23/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 23 段 u1：下车、站在楼栋门口、回头。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "远景（车灯，林晚挥手）",
+      "camera": "固定",
+      "action": "他的车还在那里，亮着暖黄色的车灯，像在确认她安全到家；她朝他挥了挥手，转身上楼。",
+      "dialogues": [],
+      "subtitle": "",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "她朝他挥了挥手，转身上楼。",
+          "start": 6,
+          "end": 9
+        }
+      ],
+      "prompt": "广州老居民楼楼下，夜，暖黄路灯，居民楼门厅的灯亮着，低饱和，35mm 胶片质感，浅景深，都市电影实拍。远景：路边的车里亮着暖黄色的车灯，一直停在那里；林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在楼栋门口，朝车子的方向轻轻挥了挥手，然后转过身，推开楼道的门走进去。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。广州老居民楼楼下，夜，暖黄路灯。远景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在楼栋门口朝路边挥手，路边的车亮着暖黄色车灯；楼道的门灯亮着。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch8/seg23/u2_f.png",
+      "clipPath": "assets/renders/ch8/seg23/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 23 段 u2：车灯还在、挥手、上楼。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（卧室，床上看手机）",
+      "camera": "固定，极缓慢推近",
+      "action": "晚上，林晚躺在床上翻来覆去睡不着；她拿起手机，打开和顾深的对话框，打了几行字又删掉，最后只发了“晚安。”",
+      "dialogues": [],
+      "subtitle": "晚安。",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "这天晚上，林晚躺在床上，翻来覆去睡不着。",
+          "start": 10.3,
+          "end": 13
+        },
+        {
+          "speaker": "林晚（消息）",
+          "text": "晚安。",
+          "start": 13.4,
+          "end": 14.7
+        }
+      ],
+      "prompt": "林晚出租屋卧室，夜，一盏暖黄台灯，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：林晚（28 岁，清瘦鹅蛋脸，中长黑发自然披散，白色纯棉圆领短袖 T 恤）躺在床上翻来覆去，最后仰面躺着，拿起枕边的手机；手机屏幕的微光照亮她的脸，屏幕上打开着一个对话框，她双手握着手机，拇指在屏幕上打了几个字，停住，又删掉，最后只留下短短的两个字，轻轻按了发送；她盯着屏幕，等了一会儿。手机屏幕内容虚化，不显示任何可读文字。全片一个连续镜头，镜头极缓慢推近，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。林晚出租屋卧室，夜，一盏暖黄台灯。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发自然披散，白色纯棉圆领短袖 T 恤）躺在床上，双手举着手机，屏幕的微光映在脸上，她的拇指停在屏幕上方，神情带着一点犹豫；手机屏幕内容虚化，无任何可读文字。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_home"
+      ],
+      "framePath": "assets/keyframes/ch8/seg23/u3_f.png",
+      "clipPath": "assets/renders/ch8/seg23/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 23 段 u3：卧室、翻来覆去、打几行删掉、发“晚安。”"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch8/seg23/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "3319fd3d-424e-47aa-8529-5e3d10205510",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:28:51.048Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s23-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-7c13c2.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。广州老居民楼楼下，夜，暖黄路灯。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在楼栋门口，手里拎着通勤包，回头望向路边；不远处停着一辆车，亮着两点暖黄色的车灯。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch8/seg23/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "4ba4d5da-bbca-4353-a2ee-5bf19a9eb2bb",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:33:06.265Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s23-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-2939b3.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。广州老居民楼楼下，夜，暖黄路灯。远景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在楼栋门口朝路边挥手，路边的车亮着暖黄色车灯；楼道的门灯亮着。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch8/seg23/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "66faba3d-bf6d-409f-a71a-8dec089b0704",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:28:58.987Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s23-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-6c91ef.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_居家.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。林晚出租屋卧室，夜，一盏暖黄台灯。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发自然披散，白色纯棉圆领短袖 T 恤）躺在床上，双手举着手机，屏幕的微光映在脸上，她的拇指停在屏幕上方，神情带着一点犹豫；手机屏幕内容虚化，无任何可读文字。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch8/seg23/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "b5116a6f-c97e-439a-ac73-ebd7387a5141",
+      "status": "pass",
+      "createdAt": "2026-12-24T20:30:56.699Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s23-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-23b2af.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch8/seg23/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "91c41b4e-0862-4868-a7bb-4b381ae0afa9",
+      "status": "pass",
+      "createdAt": "2026-12-24T20:31:55.295Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s23-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-350c62.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch8/seg23/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "c7dae0dc-5fd5-4793-9bc1-893805da2ce9",
+      "status": "pass",
+      "createdAt": "2026-12-24T20:32:13.285Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s23-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-79d496.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "3319fd3d-424e-47aa-8529-5e3d10205510",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:28:51.048Z",
+      "finishedAt": "2026-12-24T19:29:59.121Z",
+      "durationMs": 68073
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "4ba4d5da-bbca-4353-a2ee-5bf19a9eb2bb",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:33:06.265Z",
+      "finishedAt": "2026-12-24T19:33:48.311Z",
+      "durationMs": 42046
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "66faba3d-bf6d-409f-a71a-8dec089b0704",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:28:58.987Z",
+      "finishedAt": "2026-12-24T19:29:43.029Z",
+      "durationMs": 44042
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "b5116a6f-c97e-439a-ac73-ebd7387a5141",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T20:30:56.699Z",
+      "finishedAt": "2026-12-24T20:35:54.991Z",
+      "durationMs": 298292,
+      "reason": "林晚站在老楼门厅前回头，手里提着包；路边车灯亮着，居民楼夜景与第一帧一致。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "91c41b4e-0862-4868-a7bb-4b381ae0afa9",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T20:31:55.295Z",
+      "finishedAt": "2026-12-24T20:36:01.512Z",
+      "durationMs": 246217,
+      "reason": "远景里她朝车子挥手，随后转身进门上楼；楼体与车灯的构图连续。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "c7dae0dc-5fd5-4793-9bc1-893805da2ce9",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T20:32:13.285Z",
+      "finishedAt": "2026-12-24T20:36:35.513Z",
+      "durationMs": 262228,
+      "reason": "卧室里她躺在床头举着手机编辑消息，拇指悬在屏幕前、表情犹豫；屏幕虚化无字。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch8_seg23-my1xoy52",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T19:07:47.030Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_8.json；服装按定妆图；按 ch_8.json 新拆。"
+    },
+    {
+      "id": "prompts-ch8_seg23-my1xoy52",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T19:07:47.030Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 4 行逐字命中 ch_8.json / 台词 48 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch8_seg23-my1yns1d",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:52.081Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg23/u1_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u2-ch8_seg23-my1yns1d",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:52.081Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg23/u2_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u3-ch8_seg23-my1yns1d",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:52.081Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg23/u3_f.png），参考图 lin_home；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "clip-review-ch8_seg23-my2104j5",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T20:40:27.376Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch8_seg23-my210cky",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T20:40:37.810Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac；1748270 B；烧 4 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch8_seg23-my210csp",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T20:40:38.089Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch8_seg23 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-005-batch-ch7-06-18-ch8.md。"
+    },
+    {
+      "id": "verify-ch8_seg23-my210dyr",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T20:40:39.603Z",
+      "status": "pass",
+      "detail": "validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264+aac / cost $0.0315 / attempts 6）；余额滚动差一致；无技能改动。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch8/ch8_seg23_15s.mp4",
+    "subtitlePath": "assets/renders/ch8/ch8_seg23_15s.ass",
+    "previewPath": "assets/renders/ch8/ch8_seg23_15s_preview.png"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 27.6485,
+    "balanceAfterUsd": 27.617,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T20:40:39.603Z",
+    "note": "批次滚动余额：期初 $28.753（opentv doctor 2026-12-25 02:52 实测）→ 定妆补充 $0.002 → 28.751；本段按 attempts 合计滚动扣减，批次结束 opentv doctor 余额实测复核一致。"
+  }
+}

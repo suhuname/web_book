@@ -1,0 +1,18 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:01.98,Default,,0,0,0,,{\fad(120,120)}方案下午要过一遍。
+Dialogue: 0,0:00:02.08,0:00:04.43,Default,,0,0,0,,{\fad(120,120)}你有空的话，三点会议室见。
+Dialogue: 0,0:00:04.53,0:00:04.85,Default,,0,0,0,,{\fad(120,120)}好。
+Dialogue: 0,0:00:05.30,0:00:09.75,Default,,0,0,0,,{\fad(120,120)}他在我身边停了一秒，却什么也没说。
+Dialogue: 0,0:00:10.30,0:00:12.63,Default,,0,0,0,,{\fad(120,120)}我低头看着杯子，发现自己的手在微微发抖。
+Dialogue: 0,0:00:12.73,0:00:14.65,Default,,0,0,0,,{\fad(120,120)}不是害怕。可我说不清那是什么感觉。

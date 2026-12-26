@@ -1,0 +1,621 @@
+{
+  "schemaVersion": 1,
+  "id": "ch14_seg13",
+  "chapter": 14,
+  "segment": 13,
+  "title": "脸红了啊",
+  "createdAt": "2026-12-26T13:12:15.444Z",
+  "updatedAt": "2026-12-26T19:18:56.287Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_14.json",
+    "composeFile": "data/xl/ch14/seg13/compose.md",
+    "beatsFile": "data/xl/ch14/seg13/beats.md",
+    "promptsFile": "data/xl/ch14/seg13/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true,
+    "subtitleConvention": "v5"
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.041,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "近景双人（会议桌旁，周明侧身凑近林晚压着嗓子打趣，林晚转头瞪他）",
+      "camera": "镜头从林晚微红的脸颊缓缓横移到凑过来的周明",
+      "action": "周明侧过身凑近林晚，压低声音笑嘻嘻地开口打趣；林晚立刻转头瞪他，耳尖还红着，嘴唇抿紧不出声。",
+      "dialogues": [
+        {
+          "speaker": "周明",
+          "text": "林姐，脸红了啊？",
+          "kind": "spoken"
+        },
+        {
+          "speaker": "旁白",
+          "text": "周明凑过来，压着嗓子打趣林晚。",
+          "kind": "narration"
+        }
+      ],
+      "subtitle": "林姐，脸红了啊？\n【周明凑过来，压着嗓子打趣林晚。】",
+      "subtitleTimings": [
+        {
+          "speaker": "周明",
+          "text": "林姐，脸红了啊？",
+          "start": 1.4,
+          "end": 3.34,
+          "placement": "raised",
+          "style": "Elevated"
+        },
+        {
+          "speaker": "旁白",
+          "text": "【周明凑过来，压着嗓子打趣林晚。】",
+          "start": 1.71,
+          "end": 4.65
+        }
+      ],
+      "prompt": "星澜文化会议室，全员大会，下午，冷白顶灯，长会议桌坐满员工，前方讲台与投影幕虚化，低饱和，35mm 胶片质感，浅景深，都市电影实拍。 近景双人：28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在长会议桌一侧，手里还捧着文件夹，耳尖泛红。坐在她旁边的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌） 眼尖地瞥见，忍着笑侧身凑近她，肩膀微微前倾，手半掩在嘴边，压低声音开口打趣，嘴唇开合幅度很小，眼睛里满是促狭。林晚立刻转过头瞪他，眼睛睁圆，嘴唇却抿得紧紧的，没有出声，脸颊的红又深了一层。冷白顶灯落在两人身上，周围是虚化的同事与投影幕。镜头从她微红的脸颊缓缓横移到凑近的周明。全片一个连续镜头，缓慢横移，不切镜。画面无任何文字、无字幕、无水印、无 logo，桌面上的会议材料字迹完全虚化。周明开口说话，林晚全程嘴唇闭合、双唇静止、不对口型。 人物说话声：周明，沉稳温和的成熟男声，音高中等，标准普通话，语速中等，音量中等。周明开口说（现场对白，日常原声、干声、无回音）：“林姐，脸红了啊？” 音效：会议室空调送风的低噪、周明凑近时西装衣料摩擦的轻响、林晚短促的一声鼻息。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、投影幕文字、幻灯片文字、会议材料文字、工牌文字、桌牌文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。星澜文化会议室全员大会，下午冷白顶灯，长会议桌旁。近景双人：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在座位上，耳尖微红，转头瞪向旁边；参考图2的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌） 侧身凑近她，手半掩在嘴边，眼里满是促狭的笑意，正要压低声音开口。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、投影幕文字、PPT 文字、会议材料文字、工牌、桌牌",
+      "refs": [
+        "lin_cf",
+        "zhou"
+      ],
+      "framePath": "assets/keyframes/ch14/seg13/u1_f.png",
+      "clipPath": "assets/renders/ch14/seg13/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "v5（2026-12-26 由 v3 转换；原节拍备注存档 temp/xl-ch14-v5c/logs/prompts-before.txt）：现场对白 1 条保留原声线短语 + 逐字原文（干声无回音；字幕不加括号）：周明「林姐，脸红了啊？」；旁白 1 条只上字幕【…】、不念，prompt 已去旁白原文 / 声线句；其余时刻人物闭嘴唇安静听（subtitleTimings 已按 STT 词级时间戳校正；v5 旁白只上字幕不算出声）｜v5c STT/画面校时：最终 raw 的 STT（有效，avg_logprob -0.529、no_speech_prob 0.024）抽听到「林姐 脸红了」，词级 clip 1.40–3.34（全局同为 1.40–3.34）；尾音「啊？」未单独成词/可能吞进拖长尾音，听辨原文不改。PCM 人声段均值 -17.3dB、峰值 -2.2dB、相对底噪约 21.7dB。旁白只字幕不念，保留初排 1.71–4.65；周明 spoken 抬到 raised/Elevated。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "近景双人（林晚转头瞪周明，连声否认，抬手指了指头顶的空调风口）",
+      "camera": "镜头稳定在双人近景，随她抬手的动作微微上移",
+      "action": "林晚瞪了周明一眼，压低声音先硬邦邦地开口否认；接着一本正经地抬手指向头顶的空调风口再次开口解释；周明听得肩膀直抖，憋笑别开脸。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "没有！",
+          "kind": "spoken"
+        },
+        {
+          "speaker": "林晚",
+          "text": "空调开太足，热的。",
+          "kind": "spoken"
+        },
+        {
+          "speaker": "旁白",
+          "text": "林晚瞪了他一眼。",
+          "kind": "narration"
+        }
+      ],
+      "subtitle": "没有！\n空调开太足，热的。\n【林晚瞪了他一眼。】",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚",
+          "text": "没有！",
+          "start": 5,
+          "end": 5.82,
+          "placement": "raised",
+          "style": "Elevated"
+        },
+        {
+          "speaker": "林晚",
+          "text": "空调开太足，热的。",
+          "start": 6.44,
+          "end": 9.12,
+          "placement": "raised",
+          "style": "Elevated"
+        },
+        {
+          "speaker": "旁白",
+          "text": "【林晚瞪了他一眼。】",
+          "start": 7.95,
+          "end": 9.8
+        }
+      ],
+      "prompt": "星澜文化会议室，全员大会，下午，冷白顶灯，长会议桌坐满员工，前方讲台与投影幕虚化，低饱和，35mm 胶片质感，浅景深，都市电影实拍。 近景双人：28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 瞪着旁边的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌），眼睛睁得圆圆的，先压低声音硬邦邦地开口否认，眉头一皱；接着她抿了抿唇，一本正经地抬起手指了指头顶的空调出风口，再次开口解释，脸颊却红得更明显。周明听着，嘴角憋不住地往上翘，肩膀轻轻抖了两下，抬手捂住嘴别开了脸，镜片后的眼睛弯成一条缝。冷白顶灯下，两人的小动作压在满室的安静里。全片一个连续镜头，镜头微微上移跟住她抬起的手，不切镜。画面无任何文字、无字幕、无水印、无 logo，会议材料字迹虚化。林晚开口说话，周明全程嘴唇闭合、双唇静止、不对口型，只憋笑不出声。 人物说话声：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚开口说（现场对白，日常原声、干声、无回音）：“没有！” 林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚开口说（现场对白，日常原声、干声、无回音）：“空调开太足，热的。” 音效：空调送风的持续低噪、她抬手指向风口时衣袖轻擦的声响、周明没憋住的一声闷笑。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、投影幕文字、幻灯片文字、会议材料文字、工牌文字、桌牌文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。星澜文化会议室全员大会，下午冷白顶灯，长会议桌旁。近景双人：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 皱着眉瞪向一旁，嘴唇微张正要开口，手指抬起指向头顶的空调出风口；参考图2的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌） 坐在她身侧，忍笑忍得肩膀微抖，一只手已经抬到嘴边。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、投影幕文字、PPT 文字、会议材料文字、工牌、桌牌",
+      "refs": [
+        "lin_cf",
+        "zhou"
+      ],
+      "framePath": "assets/keyframes/ch14/seg13/u2_f.png",
+      "clipPath": "assets/renders/ch14/seg13/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "v5（2026-12-26 由 v3 转换；原节拍备注存档 temp/xl-ch14-v5c/logs/prompts-before.txt）：现场对白 2 条保留原声线短语 + 逐字原文（干声无回音；字幕不加括号）：林晚「没有！」 / 林晚「空调开太足，热的。」；旁白 1 条只上字幕【…】、不念，prompt 已去旁白原文 / 声线句；其余时刻人物闭嘴唇安静听（subtitleTimings 已按 STT 词级时间戳校正；v5 旁白只上字幕不算出声）｜v5c STT/画面校时：最终 raw 的 STT（有效，avg_logprob -0.461、no_speech_prob 0.004）抽听到「没有 空调开态足 热的」，同音「态→太」不改原文。林晚第一句「没有！」词级 5.00–5.82；第二句从首词「空」6.44 到末词「的」9.12（中间逗号停顿保留为一个字幕事件）。PCM 人声均值 -19.6dB、峰值 -3.7dB、相对底噪约 19.6dB。旁白只字幕不念，保留初排 7.95–9.80；两句 spoken 都抬到 raised/Elevated。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "中景（会议桌一侧，周明憋笑缩回座位，偷瞄主位上的顾深；顾深不动声色地翘起嘴角）",
+      "camera": "镜头从周明忍笑的侧脸缓缓推向远处主位上的顾深",
+      "action": "周明憋着笑扶了扶眼镜，识趣地把身子缩回座位，余光瞟向长桌尽头；主位上的顾深双手交叠，唇角极克制地翘了一下，又若无其事地压下去。",
+      "dialogues": [
+        {
+          "speaker": "旁白",
+          "text": "周明憋着笑缩回座位，林晚看见顾深也不动声色地翘着嘴角。",
+          "kind": "narration"
+        }
+      ],
+      "subtitle": "【周明憋着笑缩回座位，林晚看见顾深也不动声色地翘着嘴角。】",
+      "subtitleTimings": [
+        {
+          "speaker": "旁白",
+          "text": "【周明憋着笑缩回座位，林晚看见顾深也不动声色地翘着嘴角。】",
+          "start": 10.3,
+          "end": 14.75
+        }
+      ],
+      "prompt": "星澜文化会议室，全员大会，下午，冷白顶灯，长会议桌坐满员工，前方讲台与投影幕虚化，低饱和，35mm 胶片质感，浅景深，都市电影实拍。 中景：32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌） 憋着笑，抬手扶了扶眼镜，识趣地把身子缩回自己的座位，眼角余光偷偷瞟向长会议桌尽头的主位。主位上坐着 30 岁顾深（轮廓分明，剑眉，短黑发，深灰色修身西装，白色衬衫，暗蓝色领带，深灰色西裤，黑色皮鞋），他双手交叠在桌面，目光平静地望着前方，唇角的弧度却极克制地往上翘了一点，随即又不动声色地压下去，眼底留着一点纵容的暖意。周围的员工仍是虚化的人影，冷白顶灯匀匀地落下来。镜头从周明忍笑的侧脸缓缓推向远处的顾深。全片一个连续镜头，缓慢推近，不切镜。画面无任何文字、无字幕、无水印、无 logo，投影幕与桌面材料全部虚化。周明与顾深全程嘴唇闭合、双唇静止，都不开口说话。 全程无人物说话声，无人声。 音效：会议室空调的送风底噪、椅子被身躯压回的轻声、纸页被手肘碰动的轻响。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、投影幕文字、幻灯片文字、会议材料文字、工牌文字、桌牌文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。星澜文化会议室全员大会，下午冷白顶灯，长会议桌坐满虚化的员工。中景：参考图1的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌） 刚缩回座位，抬手扶着眼镜，憋着笑，眼角瞟向主位；会议桌尽头的主位上坐着参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深灰色修身西装，白色衬衫，暗蓝色领带，深灰色西裤，黑色皮鞋），双手交叠在桌面，唇角不动声色地微微上翘。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、投影幕文字、PPT 文字、会议材料文字、工牌、桌牌",
+      "refs": [
+        "zhou",
+        "gu_suit"
+      ],
+      "framePath": "assets/keyframes/ch14/seg13/u3_f.png",
+      "clipPath": "assets/renders/ch14/seg13/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 2,
+      "videoCostUsd": 0.0095,
+      "notes": "v5（2026-12-26 由 v3 转换；原节拍备注存档 temp/xl-ch14-v5c/logs/prompts-before.txt）：旁白 1 条只上字幕【…】、不念，prompt 已去旁白原文 / 声线句；本单元全程无人物说话声（仅画面 + 音效）（subtitleTimings 已按最终 raw 实测校核；v5 旁白只上字幕不算出声）｜v5c STT/画面校时：最终为 QC 拒收首版后的同档第 2 次尝试 raw。STT 给「字幕by索兰娅」（clip 2.76–4.16，avg_logprob -0.815、no_speech_prob 0.481≥0.45，无效；多字挤在同一尾时刻，是静音期信用词样幻听，并非画面文字）。voice-qc overall -30.3dB/峰值 -6.2dB/floor -35.7dB；VAD 0 段；2fps 表与 t0–t4 实帧无叠影、无烧字/水印。全 narration 只字幕不念；初排显示 10.30–14.75 原样保留。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch14/seg13/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "aebeea2f-0663-4aaa-8a00-446d205cd024",
+      "status": "accepted",
+      "createdAt": "2026-12-26T13:25:44.540Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s13-frame-u1",
+      "openTvRelativePath": "assets/images/s13-frame-u1-1-f17644.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/周明_全身.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。星澜文化会议室全员大会，下午冷白顶灯，长会议桌旁。近景双人：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在座位上，耳尖微红，转头瞪向旁边；参考图2的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌） 侧身凑近她，手半掩在嘴边，眼里满是促狭的笑意，正要压低声音开口。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、投影幕文字、PPT 文字、会议材料文字、工牌、桌牌",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch14/seg13/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "88daee40-52e9-456f-83d6-d6733c73c809",
+      "status": "accepted",
+      "createdAt": "2026-12-26T18:35:41.010Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s13-frame-u2",
+      "openTvRelativePath": "assets/images/s13-frame-u2-1-2a8baa.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/周明_全身.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。星澜文化会议室全员大会，下午冷白顶灯，长会议桌旁。近景双人：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 皱着眉瞪向一旁，嘴唇微张正要开口，手指抬起指向头顶的空调出风口；参考图2的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌） 坐在她身侧，忍笑忍得肩膀微抖，一只手已经抬到嘴边。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、投影幕文字、PPT 文字、会议材料文字、工牌、桌牌",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch14/seg13/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "2523ab1a-c89a-47ee-b9a4-818d4609ae0b",
+      "status": "accepted",
+      "createdAt": "2026-12-26T13:25:54.632Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s13-frame-u3",
+      "openTvRelativePath": "assets/images/s13-frame-u3-1-1c14ee.jpg",
+      "referenceImages": [
+        "assets/role/周明_全身.png",
+        "assets/role/顾深_全身_深灰西装.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。星澜文化会议室全员大会，下午冷白顶灯，长会议桌坐满虚化的员工。中景：参考图1的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌） 刚缩回座位，抬手扶着眼镜，憋着笑，眼角瞟向主位；会议桌尽头的主位上坐着参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深灰色修身西装，白色衬衫，暗蓝色领带，深灰色西裤，黑色皮鞋），双手交叠在桌面，唇角不动声色地微微上翘。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、投影幕文字、PPT 文字、会议材料文字、工牌、桌牌",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch14/seg13/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "ed3d9b3e-c690-42d8-9c55-6feff31649cc",
+      "status": "pass",
+      "createdAt": "2026-12-26T18:42:31.938Z",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s13-video-u2",
+      "openTvRelativePath": "assets/videos/s13-video-u2-1-edd020.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000",
+      "meanVolumeDb": -24.4
+    },
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch14/seg13/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "6a34cf97-6f8a-4064-a63e-3e180e962a77",
+      "status": "pass",
+      "createdAt": "2026-12-26T18:42:31.938Z",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s13-video-u1",
+      "openTvRelativePath": "assets/videos/s13-video-u1-1-b69ff5.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000",
+      "meanVolumeDb": -25.4
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch14/seg13/raw/u3.v1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "3a46d0ef-2e17-438b-8572-e0ad9a206308",
+      "status": "rejected",
+      "createdAt": "2026-12-26T18:44:02.069Z",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s13-video-u3",
+      "openTvRelativePath": "assets/videos/s13-video-u3-1-478b12.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000",
+      "reviewReason": "[other] 其他验收失败：最终 raw t≈3.0s 出现明显半透明叠影/穿帮：顾深头脸与桌椅背景重影、与旁座女同事身体叠穿（u3_t3.jpg 实看，非压缩伪影）；t≈2.6–3.4 过渡不可用，同档重试",
+      "reviewedAt": "2026-12-26T18:49:07.704Z"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch14/seg13/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "a95ea89a-9277-4379-ae28-96e6fa376e03",
+      "status": "pass",
+      "createdAt": "2026-12-26T18:49:17.034Z",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s13-video-u3",
+      "openTvRelativePath": "assets/videos/s13-video-u3-1-f1a3f1.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000",
+      "meanVolumeDb": -33.3
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "status": "failed",
+      "costUsd": 0,
+      "reason": "fetch failed",
+      "startedAt": "2026-12-26T13:25:54.480Z",
+      "finishedAt": "2026-12-26T13:26:02.509Z",
+      "durationMs": 8029,
+      "jobIdNote": "未分配 jobId：fetch failed（在收到任务 id 之前就失败）"
+    },
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "aebeea2f-0663-4aaa-8a00-446d205cd024",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T13:25:44.540Z",
+      "finishedAt": "2026-12-26T13:28:38.739Z",
+      "durationMs": 174199
+    },
+    {
+      "id": "att-frame-u2-2",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 2,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "88daee40-52e9-456f-83d6-d6733c73c809",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T18:35:41.010Z",
+      "finishedAt": "2026-12-26T18:36:39.157Z",
+      "durationMs": 58146
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "2523ab1a-c89a-47ee-b9a4-818d4609ae0b",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T13:25:54.632Z",
+      "finishedAt": "2026-12-26T13:28:08.798Z",
+      "durationMs": 134166
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "ed3d9b3e-c690-42d8-9c55-6feff31649cc",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T18:42:31.938Z",
+      "finishedAt": "2026-12-26T18:45:22.155Z",
+      "durationMs": 170217
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "6a34cf97-6f8a-4064-a63e-3e180e962a77",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T18:42:31.938Z",
+      "finishedAt": "2026-12-26T18:45:38.197Z",
+      "durationMs": 186259
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "3a46d0ef-2e17-438b-8572-e0ad9a206308",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T18:44:02.069Z",
+      "finishedAt": "2026-12-26T18:48:14.348Z",
+      "durationMs": 252279
+    },
+    {
+      "id": "att-clip-u3-2",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 2,
+      "model": "opendesign:happywan-lite",
+      "jobId": "a95ea89a-9277-4379-ae28-96e6fa376e03",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T18:49:17.034Z",
+      "finishedAt": "2026-12-26T18:53:31.399Z",
+      "durationMs": 254365
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch14_seg13-my4fvfz7",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-26T13:12:15.523Z",
+      "status": "pass",
+      "detail": "五节拍齐全（0-3/3-6/6-9/9-12/12-15）；按 ch_14.json 续拆；对白逐字正文；v3 按四问归属：只有心里话/念头为林晚内心独白，人物状态/动作/全知叙事为第三人称旁白；服装按定妆图；内心独白字幕（）、旁白字幕【】。"
+    },
+    {
+      "id": "prompts-ch14_seg13-my4fvg9n",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-26T13:12:15.899Z",
+      "status": "pass",
+      "detail": "check-prompts 通过（v3）：五时间码 / 台词表 6 行（逐字对白 + 林晚第一人称内心独白 + 第三人称旁白 + 顾深消息）/ 共 60 字 ≤70 / 音效 / 负向词含背景音乐、配乐、BGM / 内心独白含更轻更内收 + 更重回音混响 / 独白（）与旁白【】字幕括号。"
+    },
+    {
+      "id": "units-ch14_seg13-my4fvge3",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-26T13:12:16.059Z",
+      "status": "pass",
+      "detail": "3×5s（0-5/5-10/10-15）连续；v3 四类发声（spoken/inner/message/narration）入 prompt、subtitle 与 subtitleTimings（独白（）/旁白【】/对白消息无括号）；固定声线短语 + 内心独白或旁白声线原句 + 原文 + 音效；negativePrompt 含背景音乐、配乐、BGM；subtitleTimings 初排。"
+    },
+    {
+      "id": "firstframe-ch14_seg13-my4rhbpp",
+      "gate": "xl-firstframe",
+      "at": "2026-12-26T18:37:12.205Z",
+      "status": "pass",
+      "detail": "首帧 3 张 accepted（u1:1344x756 u2:1344x756 u3:1344x756）：已看图检查脸部 / 服装 / 站位 / 光色 / 无字；frames[] 与 attempts[] 回填，unit frame_ready → xl-video-gate。"
+    },
+    {
+      "id": "v5-convert-ch14_seg13-my4rj5jn",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-26T18:38:37.520Z",
+      "status": "pass",
+      "detail": "v5 转换（2026-12-26）：ch14_seg13 共旁白 3 条→只上字幕【…】不念（5 秒 prompt 去原文/声线句）、手机消息 0 条→只上字幕「顾深：原文」不念（消息卡，名字加粗；prompt 去原文/标签/声线）、现场对白 3 条照旧（干声逐字）；params.subtitleConvention=v3→v5；不写背景音乐、不设 generateAudio。u1(现场对白+旁白→仅字幕) u2(现场对白+旁白→仅字幕) u3(旁白→仅字幕)"
+    },
+    {
+      "id": "v5-gate-source-ch14_seg13-my4rj5jn",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T18:38:37.520Z",
+      "status": "pass",
+      "detail": "v5 转换：3 条首帧沿用 accepted（未重做、未改图）；subtitle-only；HappyWan Lite 480p 5s；已花 $0.003（首帧）+ 本次 3×$0.0095=$0.0285 → 合计 $0.0315 ≤ hardCapUsd $0.06。"
+    },
+    {
+      "id": "gate-v5-u1-ch14_seg13-my4rl11v",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T18:40:05.011Z",
+      "status": "pass",
+      "detail": "v5 复闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch14/seg13/u1_f.png），参考图 lin_cf+zhou；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + 本次计划 3×$0.0095 = $0.0315 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；现场对白（固定声线短语 + 逐字原文，干声无回音）：周明「林姐，脸红了啊？」 + 旁白 1 条只上字幕【…】、不念（v5：prompt 无旁白原文 / 声线句；不进 delivery / voiceCast）；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "gate-v5-u2-ch14_seg13-my4rl11v",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T18:40:05.011Z",
+      "status": "pass",
+      "detail": "v5 复闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch14/seg13/u2_f.png），参考图 lin_cf+zhou；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + 本次计划 3×$0.0095 = $0.0315 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；现场对白（固定声线短语 + 逐字原文，干声无回音）：林晚「没有！」 / 林晚「空调开太足，热的。」 + 旁白 1 条只上字幕【…】、不念（v5：prompt 无旁白原文 / 声线句；不进 delivery / voiceCast）；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "gate-v5-u3-ch14_seg13-my4rl11v",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T18:40:05.011Z",
+      "status": "pass",
+      "detail": "v5 复闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch14/seg13/u3_f.png），参考图 zhou+gu_suit；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + 本次计划 3×$0.0095 = $0.0315 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；旁白 1 条只上字幕【…】、不念（v5：prompt 无旁白原文 / 声线句；不进 delivery / voiceCast）；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "clip-review-reject-ch14_seg13-u3-att1",
+      "gate": "xl-clip-review",
+      "at": "2026-12-26T18:49:07.704Z",
+      "status": "fail",
+      "detail": "u3 REJECT（attempt 1）：[other] 其他验收失败：最终 raw t≈3.0s 出现明显半透明叠影/穿帮：顾深头脸与桌椅背景重影、与旁座女同事身体叠穿（u3_t3.jpg 实看，非压缩伪影）；t≈2.6–3.4 过渡不可用，同档重试。旧 clip 归档 assets/renders/ch14/seg13/raw/u3.v1.mp4；已付 attempts/cost 保留；只回退该 unit 为 gate_pass（同档同 prompt 同首帧重试），stage=gate、next=xl-happywan；剩余可重试 1 次（attemptCount<3）。"
+    },
+    {
+      "id": "stt-timing-v5c-ch14_seg13-u1-my4sewv9",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T19:03:19.269Z",
+      "status": "pass",
+      "detail": "v5c 字幕校时 ch14_seg13/u1：最终 raw 的 STT（有效，avg_logprob -0.529、no_speech_prob 0.024）抽听到「林姐 脸红了」，词级 clip 1.40–3.34（全局同为 1.40–3.34）；尾音「啊？」未单独成词/可能吞进拖长尾音，听辨原文不改。PCM 人声段均值 -17.3dB、峰值 -2.2dB、相对底噪约 21.7dB。旁白只字幕不念，保留初排 1.71–4.65；周明 spoken 抬到 raised/Elevated。"
+    },
+    {
+      "id": "stt-timing-v5c-ch14_seg13-u2-my4sewv9",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T19:03:19.269Z",
+      "status": "pass",
+      "detail": "v5c 字幕校时 ch14_seg13/u2：最终 raw 的 STT（有效，avg_logprob -0.461、no_speech_prob 0.004）抽听到「没有 空调开态足 热的」，同音「态→太」不改原文。林晚第一句「没有！」词级 5.00–5.82；第二句从首词「空」6.44 到末词「的」9.12（中间逗号停顿保留为一个字幕事件）。PCM 人声均值 -19.6dB、峰值 -3.7dB、相对底噪约 19.6dB。旁白只字幕不念，保留初排 7.95–9.80；两句 spoken 都抬到 raised/Elevated。"
+    },
+    {
+      "id": "stt-timing-v5c-ch14_seg13-u3-my4sewva",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T19:03:19.270Z",
+      "status": "pass",
+      "detail": "v5c 字幕校时 ch14_seg13/u3：最终为 QC 拒收首版后的同档第 2 次尝试 raw。STT 给「字幕by索兰娅」（clip 2.76–4.16，avg_logprob -0.815、no_speech_prob 0.481≥0.45，无效；多字挤在同一尾时刻，是静音期信用词样幻听，并非画面文字）。voice-qc overall -30.3dB/峰值 -6.2dB/floor -35.7dB；VAD 0 段；2fps 表与 t0–t4 实帧无叠影、无烧字/水印。全 narration 只字幕不念；初排显示 10.30–14.75 原样保留。"
+    },
+    {
+      "id": "clip-review-ch14_seg13-my4sj2ce",
+      "gate": "xl-clip-review",
+      "at": "2026-12-26T19:06:32.990Z",
+      "status": "pass",
+      "detail": "3/3 PASS：u1 5.042s 854x480 24/1 h264+aac/2ch/48000 mean -25.4dB；u2 5.042s 854x480 24/1 h264+aac/2ch/48000 mean -24.4dB；u3 5.042s 854x480 24/1 h264+aac/2ch/48000 mean -33.3dB；每条 clip 保留原带 AAC；ffprobe 规格复核 + volumedetect 非静音 + 2fps 10 格接触表已人工目视；v5/v5c：旁白只上字幕不念、手机消息只上字幕不念、只有实际 spoken 出声；字幕由 stitch 后期烧录。"
+    },
+    {
+      "id": "stitch-ch14_seg13-my4slrn9",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T19:08:39.093Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480 / 24/1 / h264 + aac 2ch 48000Hz（保留 HappyWan 原带音轨，不另配乐）；2063852 B；烧 6 条 ASS（v5：旁白【…】只上字幕、不念；现场对白不加括号；顾深手机消息后期 Message 卡只上字幕、不念，发送者前缀加粗；本批无内心独白；长字幕只在 ASS 显示层 \\N 换行）。"
+    },
+    {
+      "id": "stitch-audio-ch14_seg13-my4slrn9",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-26T19:08:39.093Z",
+      "status": "warn",
+      "detail": "audio-qc：u1 clip              -20.1        -4.6；u2 clip              -19.3        -6.7；u3 clip              -31.2        -9.1；final 15s            -21.4        -4.5；⚠ 成片 integrated -21.4 LUFS 不在建议 -18 ~ -14（偏小）；⚠ u2 → u3 响度差 11.9 LU > 3；结论：通过（警告 2 项）"
+    },
+    {
+      "id": "log-ch14_seg13-v5c",
+      "gate": "xl-production-log",
+      "at": "2026-12-26T19:15:05.229Z",
+      "status": "pass",
+      "detail": "ledger $0.0410 = attempts 合计（首帧 3 成功 $0.0030 + 首帧免费失败 1；视频 4 成功 $0.0380 + 平台失败 0 $0，其中含已付拒收重做 1 条）；3/3 PASS；成片 assets/renders/ch14/ch14_seg13_15s.mp4；画布 s13-final SHA-256 实配"
+    },
+    {
+      "id": "verify-ch14_seg13-finalize",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-26T19:18:56.287Z",
+      "status": "pass",
+      "detail": "xl-flow-run finalize：validate-workorder + verify-workorder exit0；cost $0.041 = attempts 合计 $0.041；attempts 8 条；hardCap $0.06。"
+    },
+    {
+      "id": "log-ch14_seg13-finalize",
+      "gate": "xl-production-log",
+      "at": "2026-12-26T19:18:56.287Z",
+      "status": "pass",
+      "detail": "finalize 记账：ledger/PROGRESS/verify.md 机械生成；frame $0.003 + video $0.038 = $0.041；costUsd $0.041；clips pass 3；attempts 8。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch14/ch14_seg13_15s.mp4",
+    "subtitlePath": "assets/renders/ch14/ch14_seg13_15s.ass",
+    "previewPath": "assets/renders/ch14/ch14_seg13_15s_preview.png",
+    "openTvProjectId": "proj-3fb6ed29",
+    "openTvCanvasId": "canvas-1",
+    "openTvNodeId": "s13-final"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 21.4925,
+    "balanceAfterUsd": 21.3385,
+    "deltaUsd": 0.154,
+    "attemptsSumUsd": 0.041,
+    "matched": true,
+    "checkedAt": "2026-12-26T19:18:56.287Z",
+    "balanceBeforeAt": "2026-12-26T17:32:00.307Z",
+    "balanceAfterAt": "2026-12-26T19:18:16.064Z",
+    "batchAttemptsSumUsd": 0.167,
+    "batchBalanceDeltaUsd": 0.154,
+    "batchMatched": false,
+    "frameAttemptsUsd": 0.003,
+    "clipAttemptsUsd": 0.038,
+    "clipSuccessAttempts": 4,
+    "clipFailedAttempts": 0,
+    "midSnapshot": {
+      "balanceUsd": 21.4525,
+      "at": "2026-12-26T18:45:11.892Z"
+    },
+    "note": "共享账号余额读数（v5c 批）：最近批前快照 $21.4925（2026-12-26T17:32:00.307Z，v5b 收尾）→ 核验前 $21.3385（2026-12-26T19:18:16.064Z），差 $0.154。v5c 中途读数 $21.4525（2026-12-26T18:45:11.892Z）到最终读数又降 $0.114，与批内 attempts 节奏不一一对应（共享账号并发扣费/延迟入账）；batchAttemptsSumUsd=$0.167（v5c 五段 attempts 合计）与余额差不等，matched=false。逐段成本只以 attempts 合计与 workorder.costUsd 为准（本段 $0.041：首帧 $0.003 + 视频 $0.038，含失败/拒收已付）；不拿余额差报单段花费。",
+    "attemptsCount": 8
+  }
+}

@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "id": "ch7_seg18",
+  "chapter": 7,
+  "segment": 18,
+  "title": "比从前更没有勇气",
+  "createdAt": "2026-12-24T19:07:39.361Z",
+  "updatedAt": "2026-12-25T11:55:32.780Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_7.json",
+    "composeFile": "data/xl/ch7/seg18/compose.md",
+    "storyboardRef": "data/storyboard_ch7.md",
+    "beatsFile": "data/xl/ch7/seg18/beats.md",
+    "promptsFile": "data/xl/ch7/seg18/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "中景（顾深，落地窗）",
+      "camera": "固定",
+      "action": "他站在整面落地窗前，手里端着半杯凉透的咖啡，一直没有喝；窗外万家灯火。",
+      "dialogues": [],
+      "subtitle": "",
+      "subtitleTimings": [],
+      "prompt": "顾深办公室，夜，没开灯，只有窗外城市光，人物近乎剪影，低饱和深蓝，35mm 胶片质感，浅景深，都市电影实拍。中景：整面落地窗外是广州的万家灯火，室内很暗；顾深（30 岁，轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤）站在窗前，身影像剪影一样映在玻璃上，手里端着半杯已经凉透的咖啡，垂着眼，一直没有喝。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。夜晚的顾深办公室，没开灯，只有窗外城市光，低饱和深蓝。中景：参考图1的 30 岁顾深（短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤）站在整面落地窗前，手里端着半杯咖啡，神情沉静，身影近乎剪影；窗外是灯火璀璨的广州夜景。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch7/seg18/u1_f.png",
+      "clipPath": "assets/renders/ch7/seg18/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 0-3（站在落地窗前、端半杯凉咖啡）归 u1。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "近景侧脸（顾深）",
+      "camera": "固定，极缓慢推近",
+      "action": "窗外万家灯火映在他眼里，模糊成一片；他闭上眼，额头抵在冰凉的玻璃上。",
+      "dialogues": [],
+      "subtitle": "",
+      "subtitleTimings": [],
+      "prompt": "顾深办公室，夜，没开灯，只有窗外城市光，人物近乎剪影，低饱和深蓝，35mm 胶片质感，浅景深，都市电影实拍。近景侧脸：顾深（30 岁，轮廓分明，剑眉，短黑发，深蓝色长袖衬衫）侧对着窗外，窗外的万家灯火映在他的眼睛里，模糊成一片细碎的光；他缓缓闭上眼睛，身体微微前倾，把额头轻轻抵在冰凉的玻璃上，睫毛在窗外的微光里投下一道影子。全片一个连续镜头，镜头极缓慢推近，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。夜晚的顾深办公室，没开灯，只有窗外城市光，低饱和深蓝。近景侧脸：参考图1的 30 岁顾深（短黑发，深蓝色长袖衬衫）站在落地窗前，侧脸对着窗外，万家灯火映在他的眼睛里；他微微前倾，额头靠近冰凉的玻璃，眼睛半闭。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch7/seg18/u2_f.png",
+      "clipPath": "assets/renders/ch7/seg18/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 3-6（近景侧脸、灯火映在眼里）+ 6-9（闭眼、额头抵玻璃）并入 u2。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（顾深与玻璃倒影）",
+      "camera": "固定，极缓慢推近",
+      "action": "落地窗玻璃上叠着三年前舞台的倒影：白裙高马尾的女孩眼睛亮得像有星星；倒影缓缓散去，他睁开眼看着远处广州塔，轻轻叹了口气。",
+      "dialogues": [],
+      "subtitle": "",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "有些人，你等了三年才重逢。重逢之后，却发现自己比从前更没有勇气。",
+          "start": 10.6,
+          "end": 14.7
+        }
+      ],
+      "prompt": "顾深办公室，夜，没开灯，只有窗外城市光，人物近乎剪影，低饱和深蓝，35mm 胶片质感，浅景深，都市电影实拍。近景：顾深（30 岁，轮廓分明，短黑发，深蓝色长袖衬衫）站在落地窗前，窗外的万家灯火与远处亮灯的广州塔映入玻璃。玻璃上缓缓浮现一层半透明的暖金色舞台倒影：三年前，一个穿白色连衣裙、扎高马尾的年轻女孩（25 岁，清瘦鹅蛋脸，眼睛亮得像有星星）站在聚光灯下微笑；倒影一闪而过，缓缓散去。顾深睁开眼，望着远处的广州塔，轻轻叹了口气。全片一个连续镜头，镜头极缓慢推近，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。夜晚的顾深办公室，没开灯，只有窗外城市光，低饱和深蓝。近景：参考图1的 30 岁顾深（短黑发，深蓝色长袖衬衫）站在整面落地窗前，侧身望着窗外亮着灯的广州塔；玻璃上叠着一层半透明的暖金色倒影——参考图2的 25 岁白裙女孩（高马尾，白色连衣裙）站在舞台追光里微笑，倒影柔淡不抢主体。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "gu_office",
+        "lin_white"
+      ],
+      "framePath": "assets/keyframes/ch7/seg18/u3_f.png",
+      "clipPath": "assets/renders/ch7/seg18/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 9-12（三年前舞台白裙女孩）+ 12-15（回到落地窗，睁眼看广州塔，轻叹）并入 u3；闪回以玻璃叠影呈现，不切镜。字幕为 ch_7 原文。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch7/seg18/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "d5c4a032-bc81-4af9-8dde-7afcf7c27de2",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:20:54.550Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s18-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-8ee640.jpg",
+      "referenceImages": [
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。夜晚的顾深办公室，没开灯，只有窗外城市光，低饱和深蓝。中景：参考图1的 30 岁顾深（短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤）站在整面落地窗前，手里端着半杯咖啡，神情沉静，身影近乎剪影；窗外是灯火璀璨的广州夜景。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch7/seg18/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "2aa66b6e-d916-4a7a-b45b-0a677951ca33",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:21:02.541Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s18-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-2091f9.jpg",
+      "referenceImages": [
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。夜晚的顾深办公室，没开灯，只有窗外城市光，低饱和深蓝。近景侧脸：参考图1的 30 岁顾深（短黑发，深蓝色长袖衬衫）站在落地窗前，侧脸对着窗外，万家灯火映在他的眼睛里；他微微前倾，额头靠近冰凉的玻璃，眼睛半闭。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch7/seg18/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "6b300d0b-93ff-472e-830c-20fdae8c5a1a",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:21:08.591Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s18-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-087226.jpg",
+      "referenceImages": [
+        "assets/role/顾深_全身_夜间办公.png",
+        "assets/role/林晚_全身_白裙.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。夜晚的顾深办公室，没开灯，只有窗外城市光，低饱和深蓝。近景：参考图1的 30 岁顾深（短黑发，深蓝色长袖衬衫）站在整面落地窗前，侧身望着窗外亮着灯的广州塔；玻璃上叠着一层半透明的暖金色倒影——参考图2的 25 岁白裙女孩（高马尾，白色连衣裙）站在舞台追光里微笑，倒影柔淡不抢主体。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch7/seg18/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "0af5b3e2-2331-4f19-a2b3-ce8b5e480a4d",
+      "status": "pass",
+      "createdAt": "2026-12-24T19:52:26.312Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s18-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-4e94ee.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch7/seg18/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "2e12f8eb-33ee-4a9a-b268-6a4e6d6752eb",
+      "status": "pass",
+      "createdAt": "2026-12-24T19:52:26.423Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s18-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-1f7fad.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch7/seg18/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "a99a683d-776b-4f89-85c6-e06e27273204",
+      "status": "pass",
+      "createdAt": "2026-12-24T19:53:34.500Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s18-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-339979.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "d5c4a032-bc81-4af9-8dde-7afcf7c27de2",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:20:54.550Z",
+      "finishedAt": "2026-12-24T19:22:20.635Z",
+      "durationMs": 86084
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "2aa66b6e-d916-4a7a-b45b-0a677951ca33",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:21:02.541Z",
+      "finishedAt": "2026-12-24T19:22:40.631Z",
+      "durationMs": 98090
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "6b300d0b-93ff-472e-830c-20fdae8c5a1a",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:21:08.591Z",
+      "finishedAt": "2026-12-24T19:21:42.642Z",
+      "durationMs": 34051
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "0af5b3e2-2331-4f19-a2b3-ce8b5e480a4d",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:52:26.312Z",
+      "finishedAt": "2026-12-24T19:57:18.647Z",
+      "durationMs": 292335,
+      "reason": "顾深站在整面落地窗前端着半杯凉咖啡，城市夜色与剪影氛围到位。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "2e12f8eb-33ee-4a9a-b268-6a4e6d6752eb",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:52:26.423Z",
+      "finishedAt": "2026-12-24T19:56:50.740Z",
+      "durationMs": 264317,
+      "reason": "侧脸近景，万家灯火映在玻璃与眼里；他闭眼把额头抵在玻璃上，动作到位。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "a99a683d-776b-4f89-85c6-e06e27273204",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:53:34.500Z",
+      "finishedAt": "2026-12-24T19:57:56.815Z",
+      "durationMs": 262315,
+      "reason": "玻璃上浮现白裙高马尾女孩的暖金倒影、随后散去；顾深望向广州塔轻叹，结尾钩子成立。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch7_seg18-my1xos9f",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T19:07:39.411Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_7.json；服装按定妆图；只读复用 data/storyboard_ch7.md 对应片段。"
+    },
+    {
+      "id": "prompts-ch7_seg18-my1xos9f",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T19:07:39.411Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 1 行逐字命中 ch_7.json / 台词 28 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch7_seg18-my1ynnu5",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:46.637Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch7/seg18/u1_f.png），参考图 gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u2-ch7_seg18-my1ynnu5",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:46.637Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch7/seg18/u2_f.png），参考图 gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u3-ch7_seg18-my1ynnu5",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:46.637Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch7/seg18/u3_f.png），参考图 gu_office+lin_white；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "clip-review-ch7_seg18-my1zk8b1",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T20:00:06.156Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch7_seg18-my1zkj6u",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T20:00:20.262Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac；1538062 B；烧 1 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch7_seg18-my1zkjj3",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T20:00:20.703Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch7_seg18 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-005-batch-ch7-06-18-ch8.md。"
+    },
+    {
+      "id": "verify-ch7_seg18-my1zkl6q",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T20:00:22.850Z",
+      "status": "pass",
+      "detail": "validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264+aac / cost $0.0315 / attempts 6）；余额滚动差一致；无技能改动。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch7/ch7_seg18_15s.mp4",
+    "subtitlePath": "assets/renders/ch7/ch7_seg18_15s.ass",
+    "previewPath": "assets/renders/ch7/ch7_seg18_15s_preview.png"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 28.373,
+    "balanceAfterUsd": 28.3415,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T20:00:22.850Z",
+    "note": "批次滚动余额：期初 $28.753（opentv doctor 2026-12-25 02:52 实测）→ 定妆补充 $0.002 → 28.751；本段按 attempts 合计滚动扣减，批次结束 opentv doctor 余额实测复核一致。"
+  }
+}

@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.35,0:00:02.99,Default,,0,0,0,,{\fad(120,120)}今天的事，不要放在心上。
+Dialogue: 0,0:00:03.17,0:00:04.75,Default,,0,0,0,,{\fad(120,120)}我相信你。
+Dialogue: 0,0:00:05.35,0:00:09.54,Default,,0,0,0,,{\fad(120,120)}就四个字。我盯着屏幕，眼眶湿了。
+Dialogue: 0,0:00:10.35,0:00:14.39,Default,,0,0,0,,{\fad(120,120)}不是委屈，而是这座城市里，有人无条件站在我这边。

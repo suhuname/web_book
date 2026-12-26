@@ -1,0 +1,533 @@
+{
+  "schemaVersion": 1,
+  "id": "ch11_seg09",
+  "chapter": 11,
+  "segment": 9,
+  "title": "你喜欢他",
+  "createdAt": "2026-12-25T15:32:04.862Z",
+  "updatedAt": "2026-12-25T21:41:58.461Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_11.json",
+    "composeFile": "data/xl/ch11/seg09/compose.md",
+    "beatsFile": "data/xl/ch11/seg09/beats.md",
+    "promptsFile": "data/xl/ch11/seg09/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "近景（便利店角落，林晚看手机）",
+      "camera": "缓慢推近",
+      "action": "苏漫的回复很快跳出来，劝她慢慢来；紧接着的一句，直白地戳破了她的心事。林晚看着屏幕，表情慢慢僵住。",
+      "dialogues": [
+        {
+          "speaker": "苏漫（消息）",
+          "text": "不知道就慢慢来。",
+          "kind": "spoken"
+        },
+        {
+          "speaker": "苏漫（消息）",
+          "text": "但你得承认一个事实——你喜欢他。",
+          "kind": "spoken"
+        }
+      ],
+      "subtitle": "不知道就慢慢来。\n但你得承认一个事实——你喜欢他。",
+      "subtitleTimings": [
+        {
+          "speaker": "苏漫（消息）",
+          "text": "不知道就慢慢来。",
+          "start": 0.3,
+          "end": 1.76,
+          "kind": "message",
+          "sender": "苏漫",
+          "render": true,
+          "style": "Message",
+          "displayText": "苏漫：不知道就慢慢来。",
+          "displayStart": 0.3,
+          "displayEnd": 1.76
+        },
+        {
+          "speaker": "苏漫（消息）",
+          "text": "但你得承认一个事实——你喜欢他。",
+          "start": 1.86,
+          "end": 4.65,
+          "kind": "message",
+          "sender": "苏漫",
+          "render": true,
+          "style": "Message",
+          "displayText": "苏漫：但你得承认一个事实——你喜欢他。",
+          "displayStart": 1.86,
+          "displayEnd": 4.65
+        }
+      ],
+      "prompt": "星澜文化楼下便利店休息区，周一中午，室内暖白灯光，浅木色桌椅，落地窗外街景明亮，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在便利店角落，低头看着手机，手机的光映在她脸上。她先是轻轻抿了下唇，随即眼神一滞，脸颊似乎有些发热，握着手机的手也停住了。全片一个连续镜头，镜头缓慢推近，不切镜。手机屏幕虚化，无可读文字。 手机消息：苏漫发来消息（后期字幕，无语音）：“不知道就慢慢来。” 苏漫发来消息（后期字幕，无语音）：“但你得承认一个事实——你喜欢他。” 音效：手机轻震提示音、便利店低嗡声、远处模糊人声。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、手机屏幕可读文字、聊天界面文字、包装袋文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，周一中午，星澜文化楼下便利店休息区，周一中午，室内暖白灯光，浅木色桌椅，落地窗外街景明亮。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）（低马尾，白 T 外搭米色亚麻衬衫）坐在便利店角落，双手拿着手机，低头看着屏幕，睫毛微垂，脸颊有点发红。手机屏幕虚化，无可读文字。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、手机屏幕可读文字、聊天界面文字、包装袋文字",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch11/seg09/u1_f.png",
+      "clipPath": "assets/renders/ch11/seg09/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 0-3 + 3-6 → u1：苏漫消息「不知道就慢慢来。」「但你得承认一个事实——你喜欢他。」以消息字幕呈现（无语音）；林晚看着屏幕，眼神一滞。（subtitleTimings 为初排，出片后按实际出声校正）"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "特写（林晚的手指与手机）→近景（林晚）",
+      "camera": "缓慢上移",
+      "action": "林晚盯着那三个字，手指悬在屏幕上方迟迟没有落下；苏漫又追来一句，她的眼睛轻轻眨了一下。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "我盯着那三个字，手指悬在屏幕上方。",
+          "kind": "inner"
+        },
+        {
+          "speaker": "苏漫（消息）",
+          "text": "别否认。",
+          "kind": "spoken"
+        },
+        {
+          "speaker": "苏漫（消息）",
+          "text": "你要是真的对他没感觉，你现在不会这么纠结。",
+          "kind": "spoken"
+        }
+      ],
+      "subtitle": "（我盯着那三个字，手指悬在屏幕上方。）\n别否认。\n你要是真的对他没感觉，你现在不会这么纠结。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（我盯着那三个字，手指悬在屏幕上方。）",
+          "start": 5.3,
+          "end": 7
+        },
+        {
+          "speaker": "苏漫（消息）",
+          "text": "别否认。",
+          "start": 7.1,
+          "end": 7.7,
+          "kind": "message",
+          "sender": "苏漫",
+          "render": false,
+          "embedded": "diegetic-bubble"
+        },
+        {
+          "speaker": "苏漫（消息）",
+          "text": "你要是真的对他没感觉，你现在不会这么纠结。",
+          "start": 7.8,
+          "end": 9.85,
+          "kind": "message",
+          "sender": "苏漫",
+          "render": false,
+          "embedded": "diegetic-bubble"
+        }
+      ],
+      "prompt": "星澜文化楼下便利店休息区，周一中午，室内暖白灯光，浅木色桌椅，落地窗外街景明亮，低饱和，35mm 胶片质感，浅景深，都市电影实拍。特写起幅：28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 的手指悬在手机屏幕上方，迟迟没有落下；镜头上移到她的脸，她盯着屏幕，眼神有些慌，轻轻咬着下唇。随后目光扫到新弹出来的消息，她的睫毛一颤。她全程嘴唇闭合、不对口型。全片一个连续镜头，镜头缓慢上移，不切镜。手机屏幕虚化，无可读文字。 人物说话声：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“我盯着那三个字，手指悬在屏幕上方。” 手机消息：苏漫发来消息（后期字幕，无语音）：“别否认。” 苏漫发来消息（后期字幕，无语音）：“你要是真的对他没感觉，你现在不会这么纠结。” 音效：手机轻震提示音、她轻轻屏住呼吸的声音、便利店低嗡声。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、手机屏幕可读文字、聊天界面文字、包装袋文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，周一中午，星澜文化楼下便利店休息区，周一中午，室内暖白灯光，浅木色桌椅，落地窗外街景明亮。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）（低马尾，白 T 外搭米色亚麻衬衫）低头看着手里的手机，手指悬在屏幕上方没有落下，睫毛微微颤动，脸颊泛红。手机屏幕虚化，无可读文字。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、手机屏幕可读文字、聊天界面文字、包装袋文字",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch11/seg09/u2_f.png",
+      "clipPath": "assets/renders/ch11/seg09/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 6-9 → u2 前半：林晚内心独白「我盯着那三个字，手指悬在屏幕上方。」；节拍 9-12 → u2 后半：苏漫消息「别否认。」「你要是真的对他没感觉，你现在不会这么纠结。」以消息字幕呈现（无语音）。（subtitleTimings 为初排，出片后按实际出声校正）"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（林晚，把手机扣在桌上）",
+      "camera": "缓慢推近",
+      "action": "林晚把手机翻了过去，屏幕朝下扣在桌上，轻轻呼出一口气，终于在心里承认。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "我承认。我确实动摇了。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "（我承认。我确实动摇了。）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（我承认。我确实动摇了。）",
+          "start": 10.3,
+          "end": 14.75
+        }
+      ],
+      "prompt": "星澜文化楼下便利店休息区，周一中午，室内暖白灯光，浅木色桌椅，落地窗外街景明亮，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 把手机翻过去，屏幕朝下轻轻扣在桌面上，手还搭在手机上；她垂着眼，轻轻呼出一口气，嘴角有一点点说不清的笑意。她全程嘴唇闭合、不对口型。全片一个连续镜头，镜头缓慢推近，不切镜。 人物说话声：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“我承认。我确实动摇了。” 音效：手机扣在桌面上的轻响、她轻轻呼出一口气的声音、便利店低嗡声。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、手机屏幕可读文字、聊天界面文字、包装袋文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，周一中午，星澜文化楼下便利店休息区，周一中午，室内暖白灯光，浅木色桌椅，落地窗外街景明亮。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）（低马尾，白 T 外搭米色亚麻衬衫）坐在便利店角落，把手机翻过去、屏幕朝下扣在桌面上，手还轻轻搭在手机上，垂着眼，神情有点认命又有点柔软。手机屏幕朝下，无可读文字。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、手机屏幕可读文字、聊天界面文字、包装袋文字",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch11/seg09/u3_f.png",
+      "clipPath": "assets/renders/ch11/seg09/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 12-15 → u3：林晚把手机翻面扣下，第一人称内心独白（画外音，嘴唇闭合不对口型，更轻更内收 + 更重回音）「我承认。我确实动摇了。」收束。（subtitleTimings 为初排，出片后按实际出声校正）"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch11/seg09/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "ed6c72aa-5e35-440c-94dc-78fb0d456fb1",
+      "status": "accepted",
+      "createdAt": "2026-12-25T15:36:54.748Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e2eaf005",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s09-frame-u1",
+      "openTvRelativePath": "assets/images/s09-frame-u1-1-0adf40.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，周一中午，星澜文化楼下便利店休息区，周一中午，室内暖白灯光，浅木色桌椅，落地窗外街景明亮。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）（低马尾，白 T 外搭米色亚麻衬衫）坐在便利店角落，双手拿着手机，低头看着屏幕，睫毛微垂，脸颊有点发红。手机屏幕虚化，无可读文字。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、手机屏幕可读文字、聊天界面文字、包装袋文字",
+      "note": "v1 accepted（首帧 QC 通过）"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch11/seg09/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "3c1fb539-6df3-4f34-a5c1-57017b70b214",
+      "status": "accepted",
+      "createdAt": "2026-12-25T15:36:58.747Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e2eaf005",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s09-frame-u2",
+      "openTvRelativePath": "assets/images/s09-frame-u2-1-0b137b.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，周一中午，星澜文化楼下便利店休息区，周一中午，室内暖白灯光，浅木色桌椅，落地窗外街景明亮。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）（低马尾，白 T 外搭米色亚麻衬衫）低头看着手里的手机，手指悬在屏幕上方没有落下，睫毛微微颤动，脸颊泛红。手机屏幕虚化，无可读文字。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、手机屏幕可读文字、聊天界面文字、包装袋文字",
+      "note": "v1 accepted（首帧 QC 通过）"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch11/seg09/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "dd27aa3a-7134-46e0-a364-8d85dc18dfa6",
+      "status": "accepted",
+      "createdAt": "2026-12-25T15:37:36.776Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e2eaf005",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s09-frame-u3",
+      "openTvRelativePath": "assets/images/s09-frame-u3-1-4eb380.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，周一中午，星澜文化楼下便利店休息区，周一中午，室内暖白灯光，浅木色桌椅，落地窗外街景明亮。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）（低马尾，白 T 外搭米色亚麻衬衫）坐在便利店角落，把手机翻过去、屏幕朝下扣在桌面上，手还轻轻搭在手机上，垂着眼，神情有点认命又有点柔软。手机屏幕朝下，无可读文字。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、手机屏幕可读文字、聊天界面文字、包装袋文字",
+      "note": "v1 accepted（首帧 QC 通过）"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch11/seg09/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "079b9a93-c045-42c8-955f-f599580e9f8d",
+      "status": "pass",
+      "createdAt": "2026-12-25T16:01:26.592Z",
+      "openTvProjectId": "proj-e2eaf005",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s09-video-u1",
+      "openTvRelativePath": "assets/videos/s09-video-u1-1-c58a56.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch11/seg09/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "6e781baf-2d39-43a1-a1d2-6a8b3b16c769",
+      "status": "pass",
+      "createdAt": "2026-12-25T16:02:28.661Z",
+      "openTvProjectId": "proj-e2eaf005",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s09-video-u2",
+      "openTvRelativePath": "assets/videos/s09-video-u2-1-3b0e23.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch11/seg09/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "61b0bc7f-9cb7-4f95-92e4-b54fe63196a1",
+      "status": "pass",
+      "createdAt": "2026-12-25T16:02:48.694Z",
+      "openTvProjectId": "proj-e2eaf005",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s09-video-u3",
+      "openTvRelativePath": "assets/videos/s09-video-u3-1-5a5d8b.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "ed6c72aa-5e35-440c-94dc-78fb0d456fb1",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-25T15:36:54.748Z",
+      "finishedAt": "2026-12-25T15:39:00.965Z",
+      "durationMs": 126217
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "3c1fb539-6df3-4f34-a5c1-57017b70b214",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-25T15:36:58.747Z",
+      "finishedAt": "2026-12-25T15:39:23.001Z",
+      "durationMs": 144254
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "dd27aa3a-7134-46e0-a364-8d85dc18dfa6",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-25T15:37:36.776Z",
+      "finishedAt": "2026-12-25T15:39:26.988Z",
+      "durationMs": 110212
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "079b9a93-c045-42c8-955f-f599580e9f8d",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-25T16:01:26.592Z",
+      "finishedAt": "2026-12-25T16:06:18.911Z",
+      "durationMs": 292319
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "6e781baf-2d39-43a1-a1d2-6a8b3b16c769",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-25T16:02:28.661Z",
+      "finishedAt": "2026-12-25T16:08:49.070Z",
+      "durationMs": 380409
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "61b0bc7f-9cb7-4f95-92e4-b54fe63196a1",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-25T16:02:48.694Z",
+      "finishedAt": "2026-12-25T16:08:19.032Z",
+      "durationMs": 330338
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch11_seg09-my35felu",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-25T15:32:04.914Z",
+      "status": "pass",
+      "detail": "五节拍齐全（0-3/3-6/6-9/9-12/12-15）；按 ch_11.json 续拆；对白逐字正文、非对白叙事改林晚第一人称内心独白（画外音）；服装按定妆图；短信用消息字幕。"
+    },
+    {
+      "id": "prompts-ch11_seg09-my35fes5",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-25T15:32:05.141Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 6 行（逐字正文对白 + 林晚第一人称内心独白 + 消息字幕）/ 共 66 字 ≤70 / 音效 / 负向词含背景音乐、配乐、BGM / 内心独白含更轻更内收 + 更重回音混响。"
+    },
+    {
+      "id": "units-ch11_seg09-my35fevp",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-25T15:32:05.269Z",
+      "status": "pass",
+      "detail": "3×5s（0-5/5-10/10-15）连续；台词/内心独白逐字入 prompt 与 subtitle；固定声线短语 + 内心独白声线原句 + 原文 + 音效；短信为消息字幕；negativePrompt 含背景音乐、配乐、BGM；subtitleTimings 初排。"
+    },
+    {
+      "id": "firstframe-ch11_seg09-my3690e4",
+      "gate": "xl-firstframe",
+      "at": "2026-12-25T15:55:06.172Z",
+      "status": "pass",
+      "detail": "首帧 3 张 accepted（1344×756，16:9，nano-banana-3-lite 1K）：已检查脸部 / 服装 / 站位 / 光色 / 无字；frames[] 与 attempts[] 回填，unit frame_ready → xl-video-gate。"
+    },
+    {
+      "id": "gate-u1-ch11_seg09-my3694ec",
+      "gate": "xl-video-gate",
+      "at": "2026-12-25T15:55:11.364Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch11/seg09/u1_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；短信消息字幕（无语音）；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "gate-u2-ch11_seg09-my3694ec",
+      "gate": "xl-video-gate",
+      "at": "2026-12-25T15:55:11.364Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch11/seg09/u2_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；画外第一人称内心独白（固定声线 + 内心独白声线原句 + 原文，嘴唇闭合、不对口型） + 短信消息字幕（无语音）；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "gate-u3-ch11_seg09-my3694ec",
+      "gate": "xl-video-gate",
+      "at": "2026-12-25T15:55:11.364Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch11/seg09/u3_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；画外第一人称内心独白（固定声线 + 内心独白声线原句 + 原文，嘴唇闭合、不对口型）；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "clip-review-ch11_seg09-my37lk0o",
+      "gate": "xl-clip-review",
+      "at": "2026-12-25T16:32:51.096Z",
+      "status": "pass",
+      "detail": "3/3 PASS：u1 5.042s 854x480 24/1 h264+aac/2ch；u2 5.042s 854x480 24/1 h264+aac/2ch；u3 5.042s 854x480 24/1 h264+aac/2ch；原带 AAC 保留；画面按抽帧接触表（2fps 10 格/单元）复核，字幕由 xl-stitch 后期烧。"
+    },
+    {
+      "id": "stitch-ch11_seg09-my37mezk",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T16:33:31.232Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480 / 24/1 / h264 + aac 2ch 48000Hz（保留 HappyWan 原带音轨，不另配乐）；2000976 B；烧 6 条 ASS（subtitleTimings 为 EST 初排，未逐句 STT）；preview 已抽 6 条字幕中点。"
+    },
+    {
+      "id": "stitch-audio-ch11_seg09-my37mezk",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-25T16:33:31.232Z",
+      "status": "warn",
+      "detail": "audio-qc：u1 clip              -18.9        -5.2；u2 clip              -19.2        -8.2；u3 clip              -20.4        -7.3；final 15s            -19.4        -5.4；⚠ 成片 integrated -19.4 LUFS 不在建议 -18 ~ -14（偏小）；结论：通过（警告 1 项）"
+    },
+    {
+      "id": "log-ch11_seg09-my38ne59",
+      "gate": "xl-production-log",
+      "at": "2026-12-25T17:02:16.413Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch11_seg09：frame $0.003 + video $0.0285 = $0.0315（attempts 合计一致）；PROGRESS.md 行已追加；经验记忆 2026-12-25-014-ch11-seg04-23-batch.md；章节画布 s09-final 已挂。"
+    },
+    {
+      "id": "verify-ch11_seg09-my38nmuc",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-25T17:02:27.684Z",
+      "status": "pass",
+      "detail": "validate-workorder + verify-workorder 通过；3×5s→15.000s / 854×480 / 24fps / h264+AAC 48k stereo / 原带音轨保留；cost $0.0315 = attempts 合计；frames 3 accepted + clip 3 success；subtitleTimings ×6。"
+    },
+    {
+      "id": "resubtitle-ch11-message-cards-v1",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T02:56:00+08:00",
+      "status": "pass",
+      "detail": "仅字幕重烧（$0，不重新生成；clips/首帧/音轨均未动）：消息 4 条 → 消息卡 2 条（浅底深字、发信人加粗前缀、覆盖原画面悬空文字）；手机气泡已有画面 2 条不再叠字幕；对白/独白保留原样式。候选 ffprobe 15.000s / 854x480 / 24/1 / h264 + AAC，音轨流 hash 与旧成片一致。"
+    },
+    {
+      "id": "resubtitle-inner-parens-v1",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T21:41:58.461Z",
+      "status": "pass",
+      "detail": "仅字幕重烧（$0，不重新生成）：本段新增 2 条 kind=inner 内心独白字幕加全角圆括号（原有 0 条已带括号未重复，本段独白共 2 条）；同段对白/手机消息/旧旁白原样不加，dialogues 原文、prompt、clips、首帧、音频、costUsd、attempts 未动。从 data/xl/ch11/seg09/concat.mp4 取无字幕视频 + 旧成片 AAC 直拷（-c:a copy，音轨流 SHA-256 同旧成片）重烧；15.000s / 854x480 / 24fps / h264 + aac；ASS 4 条；workorder.subtitle/subtitleTimings[].text、ASS、成片、预览已更新。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch11/ch11_seg09_15s.mp4",
+    "subtitlePath": "assets/renders/ch11/ch11_seg09_15s.ass",
+    "previewPath": "assets/renders/ch11/ch11_seg09_15s_preview.png",
+    "openTvProjectId": "proj-e2eaf005",
+    "openTvCanvasId": "canvas-1",
+    "openTvNodeId": "s09-final",
+    "openTvAssetId": "asset-2f2c93ba",
+    "openTvAssetRelativePath": "assets/videos/ch11_seg09_15s-7a3d6d.mp4",
+    "openTvAssetSha256": "ec0c4d320b67ffcc77d910fb5853573140fc7f73914b1f2da2cf3e98eb3d5432"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 25.402,
+    "balanceAfterUsd": 24.765,
+    "deltaUsd": 0.637,
+    "attemptsSumUsd": 0.0315,
+    "matched": false,
+    "checkedAt": "2026-12-25T17:03:22.082Z",
+    "note": "全批 20 段共用同一账号读数（开工前 $25.402 → 全批完成后 $24.765，总差 $0.637，全批入账 $0.189，差 $0.448）。单段 attempts 合计 = 本单 costUsd $0.0315；余额差无法逐段归因（账号同期别会话/延迟入账），不做 matched 假对账。"
+  }
+}

@@ -1,0 +1,452 @@
+{
+  "schemaVersion": 1,
+  "id": "ch9_seg02",
+  "chapter": 9,
+  "segment": 2,
+  "title": "这位是程昱",
+  "createdAt": "2026-12-24T21:21:22.658Z",
+  "updatedAt": "2026-12-25T11:55:32.806Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_9.json",
+    "composeFile": "data/xl/ch9/seg02/compose.md",
+    "beatsFile": "data/xl/ch9/seg02/beats.md",
+    "promptsFile": "data/xl/ch9/seg02/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "中景（林晚工位旁，周明引荐程昱）",
+      "camera": "固定",
+      "action": "周明领着程昱走到林晚工位旁，侧身抬手向林晚介绍；林晚从工位后站起身，礼貌地看向两人；程昱站在一旁微笑。周明开口说“林晚，这位是程昱，程总。”",
+      "dialogues": [
+        {
+          "speaker": "周明",
+          "text": "林晚，这位是程昱，程总。"
+        }
+      ],
+      "subtitle": "林晚，这位是程昱，程总。",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "像是戴着一张精致的面具。",
+          "start": 0.35,
+          "end": 2.67
+        },
+        {
+          "speaker": "周明",
+          "text": "林晚，这位是程昱，程总。",
+          "start": 2.85,
+          "end": 4.75
+        }
+      ],
+      "prompt": "星澜文化开放办公区，晴日上午，阳光透过落地窗洒进来，冷暖混合光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景：林晚的工位旁，周明（32 岁，棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌）侧身抬手，向林晚介绍身边的程昱（35 岁，轮廓分明，剑眉，短黑发整齐后梳，深蓝色西装，白衬衫，深色领带）；林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）刚从工位后站起身，礼貌地看向两人。周明，沉稳温和的成熟男声，音高中等，标准普通话，语速中等，音量中等。周明笑着开口说：“林晚，这位是程昱，程总。”程昱站在一旁，嘴角带笑，目光落在林晚脸上。背景是虚化的办公区和落地窗。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，晴日上午，阳光透过落地窗。中景：参考图1的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌）侧身抬手介绍；参考图2的 35 岁程昱（轮廓分明，剑眉，短黑发整齐后梳，深蓝色西装，白衬衫，深色领带）站在他身旁，嘴角带笑看向工位后的林晚；参考图3的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在工位旁，礼貌地看向两人。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "zhou",
+        "chengyu",
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg02/u1_f.png",
+      "clipPath": "assets/renders/ch9/seg02/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 2 段 u1：周明带程昱到林晚工位前介绍。参考图1=周明，参考图2=程昱，参考图3=林晚。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "中景（周明与程昱）",
+      "camera": "固定",
+      "action": "周明侧身向林晚补充介绍，抬了抬下巴指了指程昱；程昱站在一旁，含笑微微颔首。周明说“IDEA大奖的评委之一，也是顾总的大学同学。”",
+      "dialogues": [
+        {
+          "speaker": "周明",
+          "text": "IDEA大奖的评委之一，也是顾总的大学同学。"
+        }
+      ],
+      "subtitle": "IDEA大奖的评委之一，也是顾总的大学同学。",
+      "subtitleTimings": [
+        {
+          "speaker": "周明",
+          "text": "IDEA大奖的评委之一，也是顾总的大学同学。",
+          "start": 5.35,
+          "end": 9.75
+        }
+      ],
+      "prompt": "星澜文化开放办公区，晴日上午，阳光透过落地窗洒进来，冷暖混合光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景：周明（32 岁，棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌）侧身站着，抬手向画外的林晚介绍身旁的人；程昱（35 岁，轮廓分明，剑眉，短黑发整齐后梳，深蓝色西装，白衬衫，深色领带）站在他身侧，嘴角含笑，微微颔首。周明，沉稳温和的成熟男声，音高中等，标准普通话，语速中等，音量中等。周明语气自然地开口说：“IDEA大奖的评委之一，也是顾总的大学同学。”背景是虚化的办公区。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，晴日上午。中景：参考图1的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌）侧身抬手介绍身边人；参考图2的 35 岁程昱（轮廓分明，剑眉，短黑发整齐后梳，深蓝色西装，白衬衫，深色领带）站在他身侧，含笑微微颔首。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "zhou",
+        "chengyu"
+      ],
+      "framePath": "assets/keyframes/ch9/seg02/u2_f.png",
+      "clipPath": "assets/renders/ch9/seg02/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 2 段 u2：周明介绍程昱的头衔。参考图1=周明，参考图2=程昱。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（程昱伸手，林晚）",
+      "camera": "固定",
+      "action": "程昱向林晚伸出手，笑容温和地说“你好，林小姐。久仰大名。”林晚看着他的手和脸，迟疑了一瞬，眼里浮起不解。",
+      "dialogues": [
+        {
+          "speaker": "程昱",
+          "text": "你好，林小姐。久仰大名。"
+        }
+      ],
+      "subtitle": "你好，林小姐。久仰大名。",
+      "subtitleTimings": [
+        {
+          "speaker": "程昱",
+          "text": "你好，林小姐。久仰大名。",
+          "start": 10.35,
+          "end": 11.81
+        },
+        {
+          "speaker": "字幕",
+          "text": "\"久仰大名\"这四个字让林晚觉得有些奇怪。",
+          "start": 11.99,
+          "end": 14.75
+        }
+      ],
+      "prompt": "星澜文化开放办公区，晴日上午，阳光透过落地窗洒进来，冷暖混合光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：程昱（35 岁，轮廓分明，剑眉，短黑发整齐后梳，深蓝色西装，白衬衫，深色领带）站在画面左侧，身体微微前倾，向林晚伸出一只手，脸上是温和得体的笑容；林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在画面右侧，看着他伸出的手，眼神里有一丝迟疑和不解。程昱，温润圆滑的成熟男声，音高中低，标准普通话，语速适中，语气带笑。程昱看着林晚，笑着说：“你好，林小姐。久仰大名。”背景是虚化的开放式办公区。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，晴日上午。近景：参考图1的 35 岁程昱（轮廓分明，剑眉，短黑发整齐后梳，深蓝色西装，白衬衫，深色领带）微微前倾，向林晚伸出一只手，笑容温和得体；参考图2的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在对面，看着那只手，眼神里带着一丝迟疑和不解。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "chengyu",
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg02/u3_f.png",
+      "clipPath": "assets/renders/ch9/seg02/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 2 段 u3：程昱握手 + 台词；林晚的疑惑用眼神与后期字幕。参考图1=程昱，参考图2=林晚。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch9/seg02/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "dfc4cec9-ea82-4d5d-a714-044481a9ce58",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:22:36.999Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s02-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-69dffe.jpg",
+      "referenceImages": [
+        "assets/role/周明_全身.png",
+        "assets/role/程昱_全身_商务.png",
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，晴日上午，阳光透过落地窗。中景：参考图1的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌）侧身抬手介绍；参考图2的 35 岁程昱（轮廓分明，剑眉，短黑发整齐后梳，深蓝色西装，白衬衫，深色领带）站在他身旁，嘴角带笑看向工位后的林晚；参考图3的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在工位旁，礼貌地看向两人。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch9/seg02/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "c0f4dc4f-b76a-4932-89dc-1df7762733e9",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:23:37.098Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s02-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-5c0dfc.jpg",
+      "referenceImages": [
+        "assets/role/周明_全身.png",
+        "assets/role/程昱_全身_商务.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，晴日上午。中景：参考图1的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌）侧身抬手介绍身边人；参考图2的 35 岁程昱（轮廓分明，剑眉，短黑发整齐后梳，深蓝色西装，白衬衫，深色领带）站在他身侧，含笑微微颔首。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch9/seg02/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "333a1912-eb4e-427c-9755-242bd81c21cb",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:23:45.105Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s02-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-cbd83c.jpg",
+      "referenceImages": [
+        "assets/role/程昱_全身_商务.png",
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，晴日上午。近景：参考图1的 35 岁程昱（轮廓分明，剑眉，短黑发整齐后梳，深蓝色西装，白衬衫，深色领带）微微前倾，向林晚伸出一只手，笑容温和得体；参考图2的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在对面，看着那只手，眼神里带着一丝迟疑和不解。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch9/seg02/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "2b41bf56-ce01-489e-a163-4f835a87aed0",
+      "status": "pass",
+      "createdAt": "2026-12-24T21:42:55.142Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s02-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-85fbbb.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch9/seg02/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "8c486f15-4a5a-49d7-a7cf-dfd0256f79d2",
+      "status": "pass",
+      "createdAt": "2026-12-24T21:42:55.142Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s02-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-107b56.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch9/seg02/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "8a77480e-fc16-4b34-a972-a7116a6385e0",
+      "status": "pass",
+      "createdAt": "2026-12-24T21:42:55.143Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s02-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-a5e3f3.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "dfc4cec9-ea82-4d5d-a714-044481a9ce58",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:22:36.999Z",
+      "finishedAt": "2026-12-24T21:23:55.117Z",
+      "durationMs": 78118
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "c0f4dc4f-b76a-4932-89dc-1df7762733e9",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:23:37.098Z",
+      "finishedAt": "2026-12-24T21:24:13.135Z",
+      "durationMs": 36037
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "333a1912-eb4e-427c-9755-242bd81c21cb",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:23:45.105Z",
+      "finishedAt": "2026-12-24T21:24:21.147Z",
+      "durationMs": 36042
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "2b41bf56-ce01-489e-a163-4f835a87aed0",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T21:42:55.142Z",
+      "finishedAt": "2026-12-24T21:47:47.489Z",
+      "durationMs": 292347,
+      "reason": "周明引荐、程昱在侧、林晚起身，三人站位与目光关系清楚；服装一致。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "8c486f15-4a5a-49d7-a7cf-dfd0256f79d2",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T21:42:55.142Z",
+      "finishedAt": "2026-12-24T21:47:41.482Z",
+      "durationMs": 286340,
+      "reason": "周明抬手介绍程昱，程昱含笑颔首，头衔台词口型段落可信。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "8a77480e-fc16-4b34-a972-a7116a6385e0",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T21:42:55.143Z",
+      "finishedAt": "2026-12-24T21:45:15.346Z",
+      "durationMs": 140203,
+      "reason": "程昱伸手、林晚迟疑看向他，握手前的僵持感到位；无文字。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch9_seg02-my22gr1w",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T21:21:22.675Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_9.json；服装按定妆图；按 ch_9.json 新拆 35 段。"
+    },
+    {
+      "id": "prompts-ch9_seg02-my22gr1w",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T21:21:22.675Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 5 行逐字命中 ch_9.json / 台词 66 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch9_seg02-my238256",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:36.762Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg02/u1_f.png），参考图 zhou+chengyu+lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u2-ch9_seg02-my238256",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:36.762Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg02/u2_f.png），参考图 zhou+chengyu；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u3-ch9_seg02-my238256",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:36.762Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg02/u3_f.png），参考图 chengyu+lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "clip-review-ch9_seg02-my25qgcz",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T22:52:54.226Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch9_seg02-my25qr9r",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T22:53:08.367Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac 48k stereo（2026-12-25 音频修复：保留 HappyWan 原带音轨，不另配乐）；1533691 B；烧 5 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch9_seg02-my25uwgt",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T22:56:21.725Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch9_seg02 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-006-batch-ch9.md。"
+    },
+    {
+      "id": "verify-ch9_seg02-my25v32y",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T22:56:30.297Z",
+      "status": "pass",
+      "detail": "2026-12-25 音频修复后复验：validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264 + AAC 48k stereo 保留原带音轨 / cost $0.0315 / attempts 6）；余额滚动差一致；xl-stitch v7 与 xl-verify-evolve v4 已按用户纠偏更新。"
+    },
+    {
+      "id": "stitch-audio-ch9_seg02-my2s8yg5",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-25T09:23:09.028Z",
+      "status": "warn",
+      "detail": "audio-qc（xl-stitch v7，保留原带音轨）：u1 -20.2/-6；u2 -19.1/-4.5；u3 -18.8/-5.1；final 15s -19.5/-4.6（LUFS/真峰值dBFS）；⚠ 成片 integrated -19.5 LUFS 不在建议 -18 ~ -14（偏小）"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch9/ch9_seg02_15s.mp4",
+    "subtitlePath": "assets/renders/ch9/ch9_seg02_15s.ass",
+    "previewPath": "assets/renders/ch9/ch9_seg02_15s_preview.png"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 27.5215,
+    "balanceAfterUsd": 27.49,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T22:56:30.297Z",
+    "note": "ch9 批次滚动余额：期初 $27.554（opentv doctor 2026-12-25 05:13 实测）→ 程昱商务定妆 $0.001 → 27.553；本段按 attempts 合计滚动扣减。批次末 opentv doctor 实测 $26.437，较滚动值 $26.438 差 $0.001（余额仅 3 位小数显示取整；见 data/xl/ch9/BATCH_REPORT.md）。"
+  }
+}

@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:00.90,Default,,0,0,0,,{\fad(120,120)}到了。
+Dialogue: 0,0:00:01.00,0:00:04.76,Default,,0,0,0,,{\fad(120,120)}我解开安全带，却没有立刻下车。
+Dialogue: 0,0:00:05.30,0:00:06.68,Default,,0,0,0,,{\fad(120,120)}今天的咖啡……谢谢。
+Dialogue: 0,0:00:06.78,0:00:09.65,Default,,0,0,0,,{\fad(120,120)}他侧过头看着我，车内的灯光很暗。
+Dialogue: 0,0:00:10.30,0:00:14.75,Default,,0,0,0,,{\fad(120,120)}我看到他的眼睛里有一层温柔的光。

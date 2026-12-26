@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 1,
+  "id": "ch9_seg20",
+  "chapter": 9,
+  "segment": 20,
+  "title": "晚霞和夜空",
+  "createdAt": "2026-12-24T21:21:28.815Z",
+  "updatedAt": "2026-12-25T11:55:32.821Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_9.json",
+    "composeFile": "data/xl/ch9/seg20/compose.md",
+    "beatsFile": "data/xl/ch9/seg20/beats.md",
+    "promptsFile": "data/xl/ch9/seg20/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "近景（沈瑶）",
+      "camera": "固定",
+      "action": "沈瑶的目光从角落收回来，声音不大，却清楚地把林晚的色彩选择说出来：“林晚用的是暖橙和靛蓝——这是广州的晚霞和夜空。”",
+      "dialogues": [
+        {
+          "speaker": "沈瑶",
+          "text": "林晚用的是暖橙和靛蓝——这是广州的晚霞和夜空。"
+        }
+      ],
+      "subtitle": "林晚用的是暖橙和靛蓝——这是广州的晚霞和夜空。",
+      "subtitleTimings": [
+        {
+          "speaker": "沈瑶",
+          "text": "林晚用的是暖橙和靛蓝——这是广州的晚霞和夜空。",
+          "start": 0.35,
+          "end": 4.75
+        }
+      ],
+      "prompt": "星澜文化会议室，下午三点，冷白顶光，长条会议桌，投影仪亮着，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：沈瑶（28 岁，高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）坐在会议桌另一端，双臂交抱，目光从画外角落收回来，落向林晚的方向，声音不大，却清楚地把话说完。沈瑶，清冷偏低的年轻女声，标准普通话，语速偏慢，音量偏小。沈瑶说：“林晚用的是暖橙和靛蓝——这是广州的晚霞和夜空。”她身后的投影幕上浮着虚化的暖橙色块。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。近景：参考图1的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）坐在会议桌另一端，双臂交抱，目光落向一侧；身后投影幕上是虚化的暖橙色块，无任何可读文字。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "shen"
+      ],
+      "framePath": "assets/keyframes/ch9/seg20/u1_f.png",
+      "clipPath": "assets/renders/ch9/seg20/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 20 段 u1：沈瑶说“林晚用的是暖橙和靛蓝——这是广州的晚霞和夜空。”"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "中景（会议室，一片寂静）",
+      "camera": "固定",
+      "action": "会议室里一片寂静；顾深坐在主位，目光若有所思地落在林晚身上；林晚站在桌前，被这突如其来的辩护怔住。",
+      "dialogues": [],
+      "subtitle": "会议室里一片寂静。",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "会议室里一片寂静。",
+          "start": 5.35,
+          "end": 9.75
+        }
+      ],
+      "prompt": "星澜文化会议室，下午三点，冷白顶光，长条会议桌，投影仪亮着，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景：会议室里一片寂静，没有人说话；顾深（30 岁，轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤）坐在主位，目光落在林晚身上；林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在桌前，微张着嘴，像是被这突如其来的辩护怔住了。背景是虚化的同事身影。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。中景：参考图1的 30 岁顾深（深蓝色长袖衬衫，袖口挽起，深色西裤）坐在主位，目光落在林晚身上；参考图2的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在桌前，微张着嘴，神情意外；会议室里安静无声。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "gu_office",
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg20/u2_f.png",
+      "clipPath": "assets/renders/ch9/seg20/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 20 段 u2：会议室一片寂静。参考图1=顾深，参考图2=林晚。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "特写（林晚）",
+      "camera": "固定，极缓慢推近",
+      "action": "林晚张了张嘴，想说点什么，喉咙却像被堵住了；她的眼眶悄悄红了，手指把文件夹边缘捏得发白。",
+      "dialogues": [],
+      "subtitle": "林晚张了张嘴，想说点什么，但喉咙像被堵住了。",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "林晚张了张嘴，想说点什么，但喉咙像被堵住了。",
+          "start": 10.35,
+          "end": 14.75
+        }
+      ],
+      "prompt": "星澜文化会议室，下午三点，冷白顶光，长条会议桌，投影仪亮着，低饱和，35mm 胶片质感，浅景深，都市电影实拍。特写：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的脸，她张了张嘴，想说点什么，喉咙却像被堵住了，一个字也没说出来；眼眶悄悄红了，睫毛在轻轻发颤，手指把文件夹边缘捏得发白。背景是虚化的会议室。全片一个连续镜头，镜头极缓慢推近，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的脸，张了张嘴，眼眶发红，睫毛轻颤，像想说什么却说不出来。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg20/u3_f.png",
+      "clipPath": "assets/renders/ch9/seg20/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 20 段 u3：林晚想说点什么，喉咙像被堵住。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch9/seg20/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "1631a643-9337-4948-ad59-bba8133c1897",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:32:45.656Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s20-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-09799c.jpg",
+      "referenceImages": [
+        "assets/role/沈瑶_全身.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。近景：参考图1的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）坐在会议桌另一端，双臂交抱，目光落向一侧；身后投影幕上是虚化的暖橙色块，无任何可读文字。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch9/seg20/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "59167d65-bd0b-4fd3-ba7a-c7090f3cfdc9",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:32:55.664Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s20-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-0db3cc.jpg",
+      "referenceImages": [
+        "assets/role/顾深_全身_夜间办公.png",
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。中景：参考图1的 30 岁顾深（深蓝色长袖衬衫，袖口挽起，深色西裤）坐在主位，目光落在林晚身上；参考图2的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在桌前，微张着嘴，神情意外；会议室里安静无声。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch9/seg20/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "b17608ea-c82d-47ff-916a-de91678c1b3e",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:32:59.669Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s20-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-5fd78c.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的脸，张了张嘴，眼眶发红，睫毛轻颤，像想说什么却说不出来。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch9/seg20/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "df29c294-d455-47b7-8c07-f633ca087fe4",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:11:34.875Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s20-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-94bacc.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch9/seg20/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "c51dbe72-07b5-4516-8092-afe229061a26",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:13:00.651Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s20-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-3f3a76.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch9/seg20/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "1d3858fd-88d6-45cf-9978-8b80b21ceec4",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:13:06.961Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s20-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-a87255.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "1631a643-9337-4948-ad59-bba8133c1897",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:32:45.656Z",
+      "finishedAt": "2026-12-24T21:33:27.698Z",
+      "durationMs": 42042
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "59167d65-bd0b-4fd3-ba7a-c7090f3cfdc9",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:32:55.664Z",
+      "finishedAt": "2026-12-24T21:33:37.712Z",
+      "durationMs": 42048
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "b17608ea-c82d-47ff-916a-de91678c1b3e",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:32:59.669Z",
+      "finishedAt": "2026-12-24T21:33:51.724Z",
+      "durationMs": 52055
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "df29c294-d455-47b7-8c07-f633ca087fe4",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:11:34.875Z",
+      "finishedAt": "2026-12-24T22:16:43.140Z",
+      "durationMs": 308265,
+      "reason": "沈瑶靠椅说出“暖橙和靛蓝——广州的晚霞和夜空”，身后投影幕暖橙色块呼应。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "c51dbe72-07b5-4516-8092-afe229061a26",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:13:00.651Z",
+      "finishedAt": "2026-12-24T22:17:24.872Z",
+      "durationMs": 264222,
+      "reason": "顾深主位侧望林晚、林晚立于桌边，静默构图工整。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "1d3858fd-88d6-45cf-9978-8b80b21ceec4",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:13:06.961Z",
+      "finishedAt": "2026-12-24T22:17:47.198Z",
+      "durationMs": 280237,
+      "reason": "林晚特写：张了张嘴、说不出话、眼眶红，哽咽可读。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch9_seg20-my22gvsy",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T21:21:28.834Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_9.json；服装按定妆图；按 ch_9.json 新拆 35 段。"
+    },
+    {
+      "id": "prompts-ch9_seg20-my22gvsy",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T21:21:28.834Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 3 行逐字命中 ch_9.json / 台词 47 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch9_seg20-my2384yt",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:40.421Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg20/u1_f.png），参考图 shen；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u2-ch9_seg20-my2384yt",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:40.421Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg20/u2_f.png），参考图 gu_office+lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u3-ch9_seg20-my2384yt",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:40.421Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg20/u3_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "clip-review-ch9_seg20-my25qha1",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T22:52:55.417Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch9_seg20-my25ruyz",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T22:53:59.819Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac 48k stereo（2026-12-25 音频修复：保留 HappyWan 原带音轨，不另配乐）；1196373 B；烧 3 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch9_seg20-my25uxeg",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T22:56:22.936Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch9_seg20 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-006-batch-ch9.md。"
+    },
+    {
+      "id": "verify-ch9_seg20-my25vbng",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T22:56:41.404Z",
+      "status": "pass",
+      "detail": "2026-12-25 音频修复后复验：validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264 + AAC 48k stereo 保留原带音轨 / cost $0.0315 / attempts 6）；余额滚动差一致；xl-stitch v7 与 xl-verify-evolve v4 已按用户纠偏更新。"
+    },
+    {
+      "id": "stitch-audio-ch9_seg20-my2s8yg5",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-25T09:23:09.028Z",
+      "status": "warn",
+      "detail": "audio-qc（xl-stitch v7，保留原带音轨）：u1 -19.6/-6.9；u2 -32.3/-19.1；u3 -26.3/-10；final 15s -24.1/-6.9（LUFS/真峰值dBFS）；⚠ 成片 integrated -24.1 LUFS 不在建议 -18 ~ -14（偏小）；u1 → u2 响度差 12.7 LU > 3；u2 → u3 响度差 6.0 LU > 3"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch9/ch9_seg20_15s.mp4",
+    "subtitlePath": "assets/renders/ch9/ch9_seg20_15s.ass",
+    "previewPath": "assets/renders/ch9/ch9_seg20_15s_preview.png"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 26.9525,
+    "balanceAfterUsd": 26.921,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T22:56:41.404Z",
+    "note": "ch9 批次滚动余额：期初 $27.554（opentv doctor 2026-12-25 05:13 实测）→ 程昱商务定妆 $0.001 → 27.553；本段按 attempts 合计滚动扣减。批次末 opentv doctor 实测 $26.437，较滚动值 $26.438 差 $0.001（余额仅 3 位小数显示取整；见 data/xl/ch9/BATCH_REPORT.md）。"
+  }
+}

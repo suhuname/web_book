@@ -1,0 +1,39 @@
+# ch9_seg15 全链验证（xl-verify-evolve）
+
+> 2026-12-25 音频修复：以下为初次验收记录（当时 subtitle-only 被误做成 -an 静音）。已按 xl-stitch v7 重拼，保留 HappyWan 原带 AAC 人声／环境声；最新状态见 data/workorders/ch9_seg15.json 的 checks 与 data/xl/ch9/AUDIO_FIX.md。
+
+- 验证时间：2026-12-24T22:56:38.326Z
+- 工作单：`data/workorders/ch9_seg15.json`
+- 结论：**PASS**（3/3 PASS；自动检查 validate-workorder + verify-workorder 均通过）
+
+## 对照契约
+
+| 项 | 结果 | 证据 |
+|---|---|---|
+| 3×5s=15s，时间码连续 | PASS | 0-5 / 5-10 / 10-15 |
+| 成片 15.000s / 854×480 / 24fps / h264 无音轨（subtitle-only -an 静音） | PASS | `assets/renders/ch9/ch9_seg15_15s.mp4`（943,415 B，sha256 a16914cc65db37e1…） |
+| 价格档（最低） | PASS | opendesign:happywan-lite / 480p / 5s / 16:9 |
+| 成本 / 预算 | PASS | costUsd $0.0315 = attempts 合计 $0.0315；≤ budgetUsd $0.0315 ≤ hardCapUsd $0.06；批次滚动余额 27.11 → 27.0785 |
+| attempts | PASS | 6 条；frames 3 / clips 3 |
+| 首帧 | PASS | 3 张 accepted 1344×756 16:9（见工作单 frames[]） |
+| 片段 | PASS | 3/3 pass（warn 见 review.md） |
+| 字幕 | PASS | 5 条 ASS（subtitleTimings，后期字幕） |
+| 主画布 | PASS | `proj-722ea1b9 / node-de179527`（09-15 我没有看过 · 15s 成片，y=16952） |
+
+## 备注
+
+- 完整自动检查输出见 temp/xl-batch 的 verify 运行记录（validate/verify 退出码 0）。
+- 画面文字 / 手机屏幕均用虚化 + 后期字幕，不生成可读文字。
+- 声线短语为 prompt 软约束（subtitle-only，不启用 generateAudio）。
+- subtitle-only 成片按 2026-12-25 决定静音：-an 丢掉 HappyWan 自带 AAC，无 BGM、无音轨。
+- 未改技能 / 模型 / 价格策略。
+
+
+## v2 返工（2026-12-25 晚，用户「把第九章里面的旁白也换成角色的内心独白」）
+
+- 文本：u1：林晚的脸色一白。 → 我脸一下白了。；u2：男设计师的语气不算尖锐， → 我听他语气不算尖锐。；u3：但话里的意思每个人都听得明白。 → 但话里的意思，我听得很明白。。
+- 成片：`assets/renders/ch9/ch9_seg15_15s.mp4` 覆盖为 v2（15.000s / 854×480 / 24fps / 360 帧 / h264 + AAC 48k stereo；1,336,478 B；sha256 `997c35031178…`）；从 `data/xl/ch9/seg15/concat.mp4` 重烧，画面沿用 v1。
+- 语音：Qwen3-TTS 0.6B 克隆林晚参考音后期补录 2 条（u1,u3），$0；**原音轨 0 dB 保留，原人物台词语音未降/未替换**。
+- 响度：-17.8 LUFS / -3.2 dBTP。
+- ASR：`我脸一下白了我没有看过那个作品没看过那这个配色的相似度也太巧了吧但话里的意思我听得很明白`。
+- 自动校验：validate-workorder / verify-workorder 通过（0 警告）。细则见 `data/xl/ch9/seg15/voice.md`。

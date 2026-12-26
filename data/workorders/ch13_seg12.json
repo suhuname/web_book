@@ -1,0 +1,534 @@
+{
+  "schemaVersion": 1,
+  "id": "ch13_seg12",
+  "chapter": 13,
+  "segment": 12,
+  "title": "银奖得主",
+  "createdAt": "2026-12-26T11:21:53.572Z",
+  "updatedAt": "2026-12-26T14:19:46.507Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_13.json",
+    "composeFile": "data/xl/ch13/seg12/compose.md",
+    "beatsFile": "data/xl/ch13/seg12/beats.md",
+    "promptsFile": "data/xl/ch13/seg12/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true,
+    "subtitleConvention": "v3"
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0335,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "中景（主持人站在舞台话筒前，舞台追光）",
+      "camera": "镜头从台下缓缓推向舞台上的主持人",
+      "action": "主持人站在舞台话筒前，声音通过宴会厅音响传出来；林晚屏住了呼吸。",
+      "dialogues": [
+        {
+          "speaker": "主持人",
+          "text": "——银奖得主——",
+          "kind": "spoken"
+        },
+        {
+          "speaker": "旁白",
+          "text": "主持人的声音通过音响传遍整个宴会厅。林晚屏住了呼吸。",
+          "kind": "narration"
+        }
+      ],
+      "subtitle": "——银奖得主——\n【主持人的声音通过音响传遍整个宴会厅。林晚屏住了呼吸。】",
+      "subtitleTimings": [
+        {
+          "speaker": "主持人",
+          "text": "——银奖得主——",
+          "start": 0,
+          "end": 0.82
+        },
+        {
+          "speaker": "旁白",
+          "text": "【主持人的声音通过音响传遍整个宴会厅。林晚屏住了呼吸。】",
+          "start": 1.04,
+          "end": 4.9
+        }
+      ],
+      "prompt": "广州珠江新城五星级酒店宴会厅，暖金色灯光，正中是舞台与话筒，台下一排排圆桌与盛装宾客，灯光如星。中景：一位约 35 岁的女性主持人（盘发，酒红色露肩晚礼服，容貌与林晚不同，不是林晚）站在舞台中央的话筒前，舞台上的一束暖金追光落在她身上，台下一排排圆桌昏暗。主持人开口宣布银奖即将揭晓；画面近侧 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 坐在靠前的桌位，屏住呼吸，双手在膝上攥紧。镜头缓缓推向舞台上的主持人。全片一个连续镜头，不切镜。画面无任何文字、无字幕、无水印。林晚全程嘴唇闭合、不对口型。 声音：主持人，明亮端庄的成熟女声，音高中等偏亮，标准普通话，语速适中，音量清晰洪亮。主持人开口说（现场对白，日常原声、干声、无回音）：“——银奖得主——” 旁白，沉稳清晰的叙述声，音高中等，标准普通话，语速平稳，音量中等。画外旁白，叙述者声音，不是任何角色；画面中人物嘴唇闭合、不对口型：“主持人的声音通过音响传遍整个宴会厅。林晚屏住了呼吸。” 音效：主持人通过宴会厅音响传来的清晰人声、宾客渐静的底噪、杯盏停下轻碰。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、舞台背景板文字、大屏幕文字、桌牌文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，舞台一束暖金追光，台下一排排圆桌昏暗。中景：舞台中央的话筒前站着一位约 35 岁的女性主持人（盘发，酒红色露肩晚礼服，容貌与林晚不同，不是林晚），身影被追光照亮；画面近侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 的侧影，她坐在靠前的桌位，双手攥紧，屏住呼吸。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、舞台背景板文字、大屏幕文字、桌牌文字",
+      "refs": [
+        "lin_gala"
+      ],
+      "framePath": "assets/keyframes/ch13/seg12/u1_f.png",
+      "clipPath": "assets/renders/ch13/seg12/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 0-6 → u1 → u1：主持人「——银奖得主——」；旁白「主持人的声音通过音响传遍整个宴会厅。林晚屏住了呼吸。」。主持人现场对白（固定声线、干声无回音）；旁白（第三人称、独立旁白声线画外念出、不对口型、字幕【…】）。（subtitleTimings 已按 STT 词级时间戳校正）｜首帧 v1 QC 不通过（归因 frame）→ 记 frame attempt 1（$0.001 已花）→ 改 framePrompt → 重出。｜STT 校时：本地 faster-whisper small 词级时间戳校正 subtitleTimings 起止。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "中景（主持人抬手示意，念出获奖名单）",
+      "camera": "缓慢推近",
+      "action": "主持人抬高声音，念出银奖得主——星澜文化，参赛作品《星落之城》。",
+      "dialogues": [
+        {
+          "speaker": "主持人",
+          "text": "——星澜文化，参赛作品——「星落之城」！",
+          "kind": "spoken"
+        }
+      ],
+      "subtitle": "——星澜文化，参赛作品——「星落之城」！",
+      "subtitleTimings": [
+        {
+          "speaker": "主持人",
+          "text": "——星澜文化，参赛作品——「星落之城」！",
+          "start": 5.76,
+          "end": 9.08
+        }
+      ],
+      "prompt": "广州珠江新城五星级酒店宴会厅，暖金色灯光，正中是舞台与话筒，台下一排排圆桌与盛装宾客，灯光如星。中景：一位约 35 岁的女性主持人（盘发，酒红色露肩晚礼服，容貌与林晚不同，不是林晚）站在舞台话筒前，抬起手，语气郑重地念出银奖得主的名字。舞台的暖金追光落在她身上，台下一片安静，随即响起掌声。镜头缓慢推近。全片一个连续镜头，不切镜。画面无任何文字、无字幕、无水印。 声音：主持人，明亮端庄的成熟女声，音高中等偏亮，标准普通话，语速适中，音量清晰洪亮。主持人开口说（现场对白，日常原声、干声、无回音）：“——星澜文化，参赛作品——「星落之城」！” 音效：主持人通过音响念出名字的清晰人声、短暂的安静、随后响起的掌声。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、舞台背景板文字、大屏幕文字、桌牌文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，舞台暖金追光。中景：一位约 35 岁的女性主持人（盘发，酒红色露肩晚礼服，容貌与林晚不同，不是林晚）站在舞台中央的话筒前，抬起一只手，神情郑重；台下圆桌昏暗，虚化的宾客们抬头望向舞台。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、舞台背景板文字、大屏幕文字、桌牌文字",
+      "refs": [],
+      "framePath": "assets/keyframes/ch13/seg12/u2_f.png",
+      "clipPath": "assets/renders/ch13/seg12/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 6-9 → u2 → u2：主持人「——星澜文化，参赛作品——「星落之城」！」。主持人现场对白（固定声线、干声无回音）。（subtitleTimings 已按 STT 词级时间戳校正）｜首帧 v1 QC 不通过：主持人被画成林晚本人（同脸同裙）→ 去掉 lin_gala 参考边 + framePrompt 写明约 35 岁女性主持人（盘发、酒红露肩晚礼服，不是林晚）→ 重出。｜首帧 v1 QC 不通过（归因 frame）→ 记 frame attempt 1（$0.001 已花）→ 改 framePrompt → 重出。｜STT 校时：本地 faster-whisper small 词级时间戳校正 subtitleTimings 起止。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "中景→特写（舞台灯光聚焦，全场掌声雷动；林晚仍坐在原地）",
+      "camera": "镜头从掌声四起的厅内缓缓推向林晚",
+      "action": "舞台灯光聚焦，全场掌声雷动；林晚仍坐在原地，整个人愣住了。",
+      "dialogues": [
+        {
+          "speaker": "旁白",
+          "text": "灯光聚焦，全场掌声雷动。林晚仍坐在原地。",
+          "kind": "narration"
+        }
+      ],
+      "subtitle": "【灯光聚焦，全场掌声雷动。林晚仍坐在原地。】",
+      "subtitleTimings": [
+        {
+          "speaker": "旁白",
+          "text": "【灯光聚焦，全场掌声雷动。林晚仍坐在原地。】",
+          "start": 10,
+          "end": 14.74
+        }
+      ],
+      "prompt": "广州珠江新城五星级酒店宴会厅内，暖金色灯光，天花板上垂下满天星般的灯饰，圆桌铺着白桌布，座无虚席的盛装宾客，靠前的桌位。中景：舞台的灯光聚焦，台下掌声四起，宾客们的脸转向星澜文化所在的桌位。28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 仍坐在原地，眼睛睁得很大，一动不动，深蓝礼服的肩线僵着。镜头从厅内缓缓推向林晚。全片一个连续镜头，不切镜。画面无任何文字、无字幕、无水印。林晚全程嘴唇闭合、嘴唇静止、不对口型。 声音：旁白，沉稳清晰的叙述声，音高中等，标准普通话，语速平稳，音量中等。画外旁白，叙述者声音，不是任何角色；画面中人物嘴唇闭合、不对口型：“灯光聚焦，全场掌声雷动。林晚仍坐在原地。” 音效：全场雷动的掌声、椅脚挪动声、林晚轻声的呼吸。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、舞台背景板文字、大屏幕文字、桌牌文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，舞台灯光聚焦，台下掌声四起。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 坐在靠前的桌位，深蓝礼服，整个人愣住，眼睛睁大，一动不动；周围宾客在鼓掌。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、舞台背景板文字、大屏幕文字、桌牌文字",
+      "refs": [
+        "lin_gala"
+      ],
+      "framePath": "assets/keyframes/ch13/seg12/u3_f.png",
+      "clipPath": "assets/renders/ch13/seg12/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 9-15 → u3 → u3：旁白「灯光聚焦，全场掌声雷动。林晚仍坐在原地。」。旁白（第三人称、独立旁白声线画外念出、不对口型、字幕【…】）。（subtitleTimings 已按 STT 词级时间戳校正）｜STT 校时：本地 faster-whisper small 词级时间戳校正 subtitleTimings 起止。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch13/seg12/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "0cc85e5a-6aff-44aa-920c-9442c274cc7b",
+      "status": "accepted",
+      "createdAt": "2026-12-26T11:47:15.950Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s12-frame-u1",
+      "openTvRelativePath": "assets/images/s12-frame-u1-1-688d26.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_深蓝礼服.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，舞台一束暖金追光，台下一排排圆桌昏暗。中景：舞台中央的话筒前站着一位约 35 岁的女性主持人（盘发，酒红色露肩晚礼服，容貌与林晚不同，不是林晚），身影被追光照亮；画面近侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 的侧影，她坐在靠前的桌位，双手攥紧，屏住呼吸。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、舞台背景板文字、大屏幕文字、桌牌文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch13/seg12/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "6bd38de8-00bd-4084-bb00-1dcc1bb7b2f1",
+      "status": "accepted",
+      "createdAt": "2026-12-26T11:49:19.339Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s12-frame-u2",
+      "openTvRelativePath": "assets/images/s12-frame-u2-1-1d7fd8.jpg",
+      "referenceImages": [],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，舞台暖金追光。中景：一位约 35 岁的女性主持人（盘发，酒红色露肩晚礼服，容貌与林晚不同，不是林晚）站在舞台中央的话筒前，抬起一只手，神情郑重；台下圆桌昏暗，虚化的宾客们抬头望向舞台。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、舞台背景板文字、大屏幕文字、桌牌文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch13/seg12/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "801bd107-8bac-439e-aea1-3558bf32d91b",
+      "status": "accepted",
+      "createdAt": "2026-12-26T11:22:33.533Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s12-frame-u3",
+      "openTvRelativePath": "assets/images/s12-frame-u3-1-b29b9a.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_深蓝礼服.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，舞台灯光聚焦，台下掌声四起。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 坐在靠前的桌位，深蓝礼服，整个人愣住，眼睛睁大，一动不动；周围宾客在鼓掌。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、舞台背景板文字、大屏幕文字、桌牌文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch13/seg12/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "a8956380-b2bd-4fc6-9a5f-2277f9c0cf98",
+      "status": "pass",
+      "createdAt": "2026-12-26T11:51:09.296Z",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s12-video-u1",
+      "openTvRelativePath": "assets/videos/s12-video-u1-1-2e53fd.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch13/seg12/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "2ae365f6-69f7-4491-91a4-58cbb914bdbe",
+      "status": "pass",
+      "createdAt": "2026-12-26T11:51:09.297Z",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s12-video-u2",
+      "openTvRelativePath": "assets/videos/s12-video-u2-1-ae1215.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch13/seg12/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "52b97b12-cb57-4360-bde9-34ba650c69d3",
+      "status": "pass",
+      "createdAt": "2026-12-26T11:53:49.557Z",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s12-video-u3",
+      "openTvRelativePath": "assets/videos/s12-video-u3-1-c7d20f.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "790b00dd-d0ee-4f5e-833b-709330bead50",
+      "status": "failed",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T11:22:25.477Z",
+      "finishedAt": "2026-12-26T11:25:03.708Z",
+      "durationMs": 158231,
+      "reason": "首帧 QC 不通过（归因 frame）：女主持人被画成穿黑西装的男性（与声线「成熟女声」及原文「落在她身上」不符）。旧候选 temp/xl-ch13-rem/rejected/ch13_seg12_u1_frame_v1.jpg。",
+      "note": "已付费 $0.001，计入 costUsd"
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "ab1f2c43-af88-4ce2-9073-08a208f3ac34",
+      "status": "failed",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T11:22:25.477Z",
+      "finishedAt": "2026-12-26T11:24:23.661Z",
+      "durationMs": 118184,
+      "reason": "首帧 QC 不通过（归因 frame）：主持人被画成林晚本人（同一张脸、同一条深蓝礼服）——主持人应是陌生女性。旧候选 temp/xl-ch13-rem/rejected/ch13_seg12_u2_frame_v1.jpg。",
+      "note": "已付费 $0.001，计入 costUsd"
+    },
+    {
+      "id": "att-frame-u2-2",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 2,
+      "model": "opendesign:nano-banana-3-lite",
+      "status": "failed",
+      "costUsd": 0,
+      "reason": "图生图需要连接上游图片节点或上传原图。",
+      "startedAt": "2026-12-26T11:47:15.976Z",
+      "finishedAt": "2026-12-26T11:47:18.030Z",
+      "durationMs": 2054
+    },
+    {
+      "id": "att-frame-u1-2",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 2,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "0cc85e5a-6aff-44aa-920c-9442c274cc7b",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T11:47:15.950Z",
+      "finishedAt": "2026-12-26T11:48:36.150Z",
+      "durationMs": 80199
+    },
+    {
+      "id": "att-frame-u2-3",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 3,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "6bd38de8-00bd-4084-bb00-1dcc1bb7b2f1",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T11:49:19.339Z",
+      "finishedAt": "2026-12-26T11:50:27.525Z",
+      "durationMs": 68186
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "801bd107-8bac-439e-aea1-3558bf32d91b",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T11:22:33.533Z",
+      "finishedAt": "2026-12-26T11:23:39.642Z",
+      "durationMs": 66109
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "a8956380-b2bd-4fc6-9a5f-2277f9c0cf98",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T11:51:09.296Z",
+      "finishedAt": "2026-12-26T11:56:33.705Z",
+      "durationMs": 324409
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "2ae365f6-69f7-4491-91a4-58cbb914bdbe",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T11:51:09.297Z",
+      "finishedAt": "2026-12-26T11:53:49.554Z",
+      "durationMs": 160257
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "52b97b12-cb57-4360-bde9-34ba650c69d3",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T11:53:49.557Z",
+      "finishedAt": "2026-12-26T11:56:59.794Z",
+      "durationMs": 190237
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch13_seg12-my4bxih5",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-26T11:21:53.609Z",
+      "status": "pass",
+      "detail": "五节拍齐全（0-3/3-6/6-9/9-12/12-15）；按 ch_13.json 续拆；对白逐字正文；v3 归属四问：状态 / 动作描述为旁白（第三人称、【…】），人物心里的话为内心独白（第一人称、（））；服装按定妆图。"
+    },
+    {
+      "id": "prompts-ch13_seg12-my4bxiky",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-26T11:21:53.747Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 4 行（现场对白逐字 + v3 内心独白（）/ 旁白【】）/ 共 59 字 ≤70 / 音效 / 负向词含背景音乐、配乐、BGM / 内心独白含更轻更内收 + 更重回音混响 / 旁白含旁白声线 + 叙述者 + 不对口型。"
+    },
+    {
+      "id": "units-ch13_seg12-my4bximw",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-26T11:21:53.816Z",
+      "status": "pass",
+      "detail": "3×5s（0-5/5-10/10-15）连续；v3 归属：现场对白 kind:spoken、内心独白 kind:inner（）+ 内心独白声线原句、旁白 kind:narration（speaker 旁白、【】、旁白声线画外念出）；固定声线短语 + 原文 + 音效；negativePrompt 含背景音乐、配乐、BGM，不压旁白 / 回音；subtitleTimings 初排。"
+    },
+    {
+      "id": "firstframe-reject-ch13_seg12-u1-my4cu0tm",
+      "gate": "xl-firstframe",
+      "at": "2026-12-26T11:47:10.378Z",
+      "status": "fail",
+      "detail": "u1 首帧 v1 拒收（归因 frame）：女主持人被画成穿黑西装的男性（与声线「成熟女声」及原文「落在她身上」不符）；frame attempt 1 记 $0.001；已改 framePrompt 并重出。"
+    },
+    {
+      "id": "firstframe-reject-ch13_seg12-u2-my4cu0ym",
+      "gate": "xl-firstframe",
+      "at": "2026-12-26T11:47:10.558Z",
+      "status": "fail",
+      "detail": "u2 首帧 v1 拒收（归因 frame）：主持人被画成林晚本人（同一张脸、同一条深蓝礼服）——主持人应是陌生女性；frame attempt 1 记 $0.001；已改 framePrompt 并重出。"
+    },
+    {
+      "id": "firstframe-ch13_seg12-my4cyigy",
+      "gate": "xl-firstframe",
+      "at": "2026-12-26T11:50:39.874Z",
+      "status": "pass",
+      "detail": "首帧 3 张 accepted（u1:1344x756 u2:1344x756 u3:1344x756）：已看图检查脸部 / 服装 / 站位 / 光色 / 无字；frames[] 与 attempts[] 回填，unit frame_ready → xl-video-gate。"
+    },
+    {
+      "id": "gate-u1-ch13_seg12-my4cyxaw",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T11:50:59.096Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch13/seg12/u1_f.png），参考图 lin_gala；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.005 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；旁白（第三人称、独立旁白声线画外念出、不是角色声线、字幕【…】） + 现场对白（固定声线短语 + 逐字原文，干声无回音）；negativePrompt 含背景音乐、配乐、BGM、不回压回音 / 旁白。"
+    },
+    {
+      "id": "gate-u2-ch13_seg12-my4cyxaw",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T11:50:59.096Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch13/seg12/u2_f.png），参考图 ；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.005 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；现场对白（固定声线短语 + 逐字原文，干声无回音）；negativePrompt 含背景音乐、配乐、BGM、不回压回音 / 旁白。"
+    },
+    {
+      "id": "gate-u3-ch13_seg12-my4cyxaw",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T11:50:59.096Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch13/seg12/u3_f.png），参考图 lin_gala；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.005 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；旁白（第三人称、独立旁白声线画外念出、不是角色声线、字幕【…】）；negativePrompt 含背景音乐、配乐、BGM、不回压回音 / 旁白。"
+    },
+    {
+      "id": "stt-timing-ch13_seg12-my4i0w0l",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T14:12:28.821Z",
+      "status": "pass",
+      "detail": "STT 校时（faster-whisper small 本地 CPU，词级时间戳）：4 条 dialogue 全覆盖、顺序一致；subtitleTimings 入点/出点按实际出声词级校正；旁白与内心独白、现场对白都有人声；同音误识不计。"
+    },
+    {
+      "id": "clip-review-ch13_seg12-my4i1rq3",
+      "gate": "xl-clip-review",
+      "at": "2026-12-26T14:13:09.915Z",
+      "status": "pass",
+      "detail": "3/3 PASS：u1 5.042s 854x480 24/1 h264+aac/2ch/48000；u2 5.042s 854x480 24/1 h264+aac/2ch/48000；u3 5.042s 854x480 24/1 h264+aac/2ch/48000；原带 AAC 保留；画面按 2fps 10 格接触表（每单元 10 帧）+ ffprobe 规格复核；对白 / 内心独白 / 旁白逐字与 prompt / 字幕一致由静态闸与 STT 复听核对；subtitleTimings 已按词级时间戳校正。v3 归属：u1：现场对白（主持人）+旁白；u2：现场对白（主持人）；u3：旁白。"
+    },
+    {
+      "id": "stitch-ch13_seg12-my4i2cfe",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T14:13:36.746Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480 / 24/1 / h264 + aac 2ch 48000Hz（保留 HappyWan 原带音轨，不另配乐）；2228440 B；烧 4 条 ASS（v2 独白带全角括号）。"
+    },
+    {
+      "id": "stitch-audio-ch13_seg12-my4i2cfe",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-26T14:13:36.746Z",
+      "status": "pass",
+      "detail": "audio-qc：u1 clip              -17.5          -5；u2 clip                -17        -5.8；u3 clip              -18.3          -5；final 15s            -17.6          -5；结论：通过（警告 0 项）"
+    },
+    {
+      "id": "log-ch13_seg12-my4i6wen",
+      "gate": "xl-production-log",
+      "at": "2026-12-26T14:17:09.263Z",
+      "status": "pass",
+      "detail": "入账：frame $0.005 + video $0.0285 = $0.0335（= attempts 合计）；retries(视频 sum(max(0,attemptCount-1))) 0；失败尝试 3 次（frame 失败含 $0.001 已计；video 失败 $0）；ledger/PROGRESS 已记；下一 xl-verify-evolve。"
+    },
+    {
+      "id": "verify-ch13_seg12-my4i8iqg",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-26T14:18:24.856Z",
+      "status": "pass",
+      "detail": "validate-workorder + verify-workorder 通过；3×5s→15.000s / 854×480 / 24fps / h264+AAC 48k stereo；cost $0.0335 = attempts 合计 $0.0335（frame $0.005 + video $0.0285）；frames success 3、clip success 3；STT 校时 4 条；v3 旁白【】/内心独白（）/现场对白无括号；原带 AAC。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch13/ch13_seg12_15s.mp4",
+    "subtitlePath": "assets/renders/ch13/ch13_seg12_15s.ass",
+    "previewPath": "assets/renders/ch13/ch13_seg12_15s_preview.png",
+    "openTvProjectId": "proj-04fd4431",
+    "openTvCanvasId": "canvas-1",
+    "openTvNodeId": "s12-final"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 23.504,
+    "balanceAfterUsd": 21.83,
+    "deltaUsd": 1.674,
+    "attemptsSumUsd": 0.0335,
+    "matched": false,
+    "checkedAt": "2026-12-26T14:18:23.552Z",
+    "note": "余额为共享账号读数：开工前快照 $23.5040（2026-12-26T11:22:19Z）→ 收尾 $21.8300，差 $1.6740。本批 seg11–38 workorder attempts 合计 $1.3415；余额差比 workorder 多 $0.3325，为同账号并行其他项目（ch14 等）消耗，未能逐项归因；单段 matched 仅按本段 costUsd 对整批余额差比较，因此 false，仅作参考；单段 attempts 合计 = costUsd。本轮重生成可核对：重试窗口起点 $21.9440 → 收尾 $21.8300，差 $0.1140 = 12 次成功新生成 × $0.0095，逐条一致。",
+    "sharedAccount": true
+  }
+}

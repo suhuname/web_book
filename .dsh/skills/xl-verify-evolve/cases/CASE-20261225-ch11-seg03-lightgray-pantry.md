@@ -1,0 +1,11 @@
+# CASE-20261225 · ch11_seg03《茶水间的那声早》：顾深浅灰衬衫新定妆 + u1 content_policy 温和改词
+
+- 主题：用户「生成第十一章的第3个片段」。3×5s HappyWan Lite 480P；workorder.costUsd $0.0315；另补顾深浅灰衬衫定妆 $0.001（另记）。3/3 PASS / verified。
+- 故事：正文 --- 转场起，上午十点茶水间：林晚端杯进入，看见顾深穿浅灰衬衫袖口挽到小臂在饮水机旁接热水；四目相对→顾深「早。」→林晚「……早。」→她低头假装研究咖啡机，顾深目光仍落在她脸上。u1/u3 林晚第一人称内心独白（更轻更内收/气息更柔 + 更重回音/空间混响原句，画外音、闭唇），u2 两句现场对白逐字干声。
+- **新定妆**：旧顾深 lock 均深蓝衬衫；正文明确「浅灰色的衬衫，袖子挽到小臂」→ xl-role-lock 生成 `assets/role/顾深_全身_浅灰衬衫.png`（864×1152 真 PNG；nano-banana-3-lite 1K 3:4；参考 lock_face + 夜间办公全身只借身形/发型/裤鞋；项目 proj-5e383166 / 节点 lock-gu-lightgray / job 3f2a4a80… / $0.001）；check-role PASS；manifest 增 variant「浅灰衬衫」。失败留痕：首次 job 5e13d04c… error image_i2i_missing_source（上传资产结果误用 job 对象致 outputAssets 空，$0）；取 result.asset 回填 ref 节点后重试成功。
+- **首帧异常**：首轮 u1/u2 fetch failed、u3 timeout（$0）→ 同档重试成功（u2 job 3923273d、u3 59669cda 各 $0.001；u1 最终 ebbb381b $0.001）。并行期间出现非本流程额外重试，u1 被改成未授权 nano-banana-2 text-to-image（1K/2K，违反最低价档）→ 取消/还原为 nano-banana-3-lite image-to-image 1K（checks[firstframe-anomaly-ch11_seg03] warn；未入本单 attempts/成本）。教训：run 前后核 model/mode/res/jobId，先按 gate 锁定配置再提交。
+- **u1 content_policy**：视频 attempt 1 content_policy_violation（$0，task vwt_def1dbed…）→ 回 xl-unit-plan 温和同义改写（去「气声更多/牙齿不外露/双唇从始至终紧合、嘴唇静止」，改「气息更柔」「嘴唇闭合、不对口型、全程不张嘴」；保留更轻更内收 + 更重回音/空灵空间混响 + 独白原文 + 固定声线）→ 备份 _backup_v1/u1-prompt-v1.txt、同步 canvas s03-video-u1.prompt、复闸 → attempt 2 成功 $0.0095（184s，job 48456190…）。u2/u3 已生成不动。attempts 10 条合计 $0.0315 自洽。
+- **验收**：STT small 3/3（u1「他→它」同音；u2 两句「早。」命中且 1.16s 顾深张口/2.96s 林晚张口；u3 逐字命中）；u1/u3 5fps 25 格嘴部放大闭合、无对口型；无文字水印、无 BGM；原带 AAC。warn：回音/混响听感无法量化（尾音无明显长 tail）；audio-qc final −18.7 LUFS 偏轻，u1→u2 3.6 LU、u2→u3 3.7 LU。字幕全局秒 0.36–4.86 / 6.08–6.70 / 7.86–8.50 / 10.80–12.50 / 13.36–14.66。
+- **对账**：开工 25.5639 → 完工 25.4020，delta $0.1619；本单 attemptsSum $0.0315 → matched=false（同时段 ch11_seg04 等并行花费不可归因，不伪造）；新定妆 $0.001 另记，本任务可归因 $0.0325。
+- **产物**：`data/workorders/ch11_seg03.json`；`data/xl/ch11/seg03/verify.md` 等；成片 `assets/renders/ch11/ch11_seg03_15s.mp4` 15.000s / 854×480 / 24fps / h264 + AAC 48k stereo / 1,753,211 B；章节画布 `proj-e2eaf005 / canvas-1` 的 ref-gu_lightgray + s03-frame/u/video + s03-final（assets/videos/ch11_seg03_15s-79a02b.mp4）；memory 2026-12-25-013。
+- 演化：未改任何 skill（不改模型/价格/硬规则）；经验仅入 memory + case，待同类复现再提案（如：角色参考输出 asset 回填、单字应答字幕最短可读时长）。

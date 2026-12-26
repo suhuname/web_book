@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "rubricVersion": "xl-flow-qc-2026-12-27.2",
+  "note": "固定阈值只改这里；改 rubricVersion 会让 temp/xl-flow/qc-cache.json 的旧结论自动失效。数值沿用 ch14 seg07–11 v5b 实测通过的门槛。",
+  "clip": {
+    "durationMinSec": 4.99,
+    "truePeakMaxDbfs": -1.0,
+    "integratedLufsWarn": [-35, -14],
+    "adjacentLoudnessWarnLu": 3.0,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "audioChannels": 2,
+    "audioSampleRate": 48000
+  },
+  "final": {
+    "durationSec": 15,
+    "durationToleranceSec": 0.05,
+    "fps": "24/1",
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "audioChannels": 2,
+    "audioSampleRate": 48000,
+    "truePeakMaxDbfs": -1.0,
+    "integratedLufsWarn": [-18, -14],
+    "adjacentLoudnessWarnLu": 3.0
+  },
+  "voice": {
+    "language": "zh",
+    "avgLogprobMin": -1.0,
+    "noSpeechProbMax": 0.45,
+    "voicedCharCoverageMin": 0.75,
+    "voicedCharPrecisionMin": 0.75,
+    "narrationValidSegmentsMax": 0,
+    "narrationVadSegmentsMax": 0
+  }
+}

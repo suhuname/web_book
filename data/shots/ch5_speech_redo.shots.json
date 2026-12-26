@@ -1,0 +1,411 @@
+{
+  "project": "星落之城 ch5 台词重做",
+  "style": "cinematic",
+  "model": "MiniMax-H3-Lite",
+  "resolution": "480P",
+  "ratio": "16:9",
+  "duration": 4,
+  "shots": [
+    {
+      "id": "s04-u2",
+      "title": "一碟肠粉",
+      "description": "过肩中景，大姐站在不锈钢台后一边擦手一边说话，把一碟肠粉推到她面前，碟边的酱油晃了一下，画面前景是她的肩背",
+      "soundscape": "瓷碟推过不锈钢台面的刮擦声、蒸汽、吊扇、店外街道的人声；林晚（28岁女性，声音温和克制，普通话，语速偏慢）：\"老板娘，你在广州住了多久了？\"",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "过肩中景",
+          "action": "大姐擦手、低头看碟子"
+        },
+        {
+          "at": 3.0,
+          "camera": "固定",
+          "action": "把碟子推过来，汤水晃了一下"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s04_u2_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_010944_s04-u2_一碟肠粉.mp4",
+      "task_id": "464414221263472",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s04-u3",
+      "title": "眼角的纹",
+      "description": "近景，大姐笑了一下，手在围裙上又擦了一遍，眼角的纹路挤在一起，身后是腾起的白汽，开口说话",
+      "soundscape": "围裙布料的摩擦声、蒸汽、她喉咙里一声很轻的笑；大姐（55岁女性，湖南口音的普通话，声音厚，语速慢）：\"我啊？\"",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景固定",
+          "action": "她笑起来，眼睛眯成一条缝"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s04_u3_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_011021_s04-u3_眼角的纹.mp4",
+      "task_id": "464414181048939",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s05-u1",
+      "title": "过肩中景",
+      "description": "过肩中景，大姐靠着台面往巷子外看，手在围裙上擦了一下，前景的林晚安静听着，开口说话",
+      "soundscape": "抽油烟机、蒸汽、巷子远处的人声；大姐（55岁女性，湖南口音的普通话，声音厚，语速慢）：\"二十三年了。从湖南过来的，那时候才二十出头，什么都冇（没有），就一个人。\"",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "过肩中景",
+          "action": "过肩中景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s05_u1_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_011053_s05-u1_过肩中景.mp4",
+      "task_id": "464415010832925",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s05-u2",
+      "title": "特写",
+      "description": "特写，她的手背和腕上的红绳，手指慢慢握紧又松开，开口说话",
+      "soundscape": "蒸汽的嘶声、碟子轻碰；大姐（55岁女性，湖南口音的普通话，声音厚，语速慢）：\"现在好啦，儿子都上大学了。\"",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "特写",
+          "action": "特写"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s05_u2_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_011134_s05-u2_特写.mp4",
+      "task_id": "464414309777971",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s06-u1",
+      "title": "中景",
+      "description": "中景，大姐掀开蒸笼盖，白汽腾起来，她隔着汽说话",
+      "soundscape": "蒸汽喷出、铁盖碰撞；林晚（28岁女性，声音温和克制，普通话，语速偏慢）：\"想家吗？\"；大姐（55岁女性，湖南口音的普通话，声音厚，语速慢）：\"想啊，怎么不想。\"",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景",
+          "action": "中景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s06_u1_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_011227_s06-u1_中景.mp4",
+      "task_id": "464415153041953",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s06-u2",
+      "title": "特写",
+      "description": "特写，她用手指把碟边的酱汁抹净，指尖在碟沿停了停，开口说话",
+      "soundscape": "碟子刮擦、蒸汽；大姐（55岁女性，湖南口音的普通话，声音厚，语速慢）：\"但这里也是家啊。\"",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "特写",
+          "action": "特写"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s06_u2_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_011303_s06-u2_特写.mp4",
+      "task_id": "464415648231942",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s06-u3",
+      "title": "近景",
+      "description": "近景，她低头吃了一口，筷子停在半空，开口说话",
+      "soundscape": "筷子轻碰、咀嚼声；大姐（55岁女性，湖南口音的普通话，声音厚，语速慢）：\"住了二十三年，早就把根扎下来了。\"",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景",
+          "action": "近景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s06_u3_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_011355_s06-u3_近景.mp4",
+      "task_id": "464415453688350",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s10-u2",
+      "title": "近景侧脸",
+      "description": "近景侧脸，她轻声开口，玻璃反光扫过脸",
+      "soundscape": "风噪、远处电梯提示音；林晚（28岁女性，声音温和克制，普通话，语速偏慢）：\"从这个角度看，每个人都好小啊。\"",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景侧脸",
+          "action": "近景侧脸"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s10_u2_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_011447_s10-u2_近景侧脸.mp4",
+      "task_id": "464415597773409",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s10-u3",
+      "title": "过肩",
+      "description": "过肩，男生贴着玻璃往下看，转头对她说话",
+      "soundscape": "人群、快门；男生（22岁男性，年轻清亮，语速偏快，带点笑）：\"是啊。\"；男生（22岁男性，年轻清亮，语速偏快，带点笑）：\"我第一次上来，你呢？\"",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "过肩",
+          "action": "过肩"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s10_u3_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_011524_s10-u3_过肩.mp4",
+      "task_id": "464415296696954",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s10-u4",
+      "title": "近景",
+      "description": "近景，她笑了一下，眼睛弯起来，开口说话",
+      "soundscape": "人群、风；林晚（28岁女性，声音温和克制，普通话，语速偏慢）：\"我也是第一次。\"",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景",
+          "action": "近景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s10_u4_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_011605_s10-u4_近景.mp4",
+      "task_id": "464416360829521",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s11-u1",
+      "title": "近景",
+      "description": "近景，他笑得露出虎牙，单反在胸前轻晃，开口说话",
+      "soundscape": "人群、快门；男生（22岁男性，年轻清亮，语速偏快，带点笑）：\"哈哈，那我们都一样。\"",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景",
+          "action": "近景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s11_u1_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_011642_s11-u1_近景.mp4",
+      "task_id": "464416479068752",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s11-u2",
+      "title": "中景",
+      "description": "中景，他转身指着玻璃外的城，开口说话",
+      "soundscape": "风、人群；男生（22岁男性，年轻清亮，语速偏快，带点笑）：\"我来广州两年了，一直没上来过。今天终于下定决心了——来都来了，总得看一眼吧。\"",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景",
+          "action": "中景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s11_u2_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_011719_s11-u2_中景.mp4",
+      "task_id": "464416513614364",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s12-u1",
+      "title": "中景",
+      "description": "中景，她侧头问了一句，他转过来，开口说话",
+      "soundscape": "人群、风；林晚（28岁女性，声音温和克制，普通话，语速偏慢）：\"你从哪里来的？\"；男生（22岁男性，年轻清亮，语速偏快，带点笑）：\"西安。\"",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景",
+          "action": "中景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s12_u1_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_011755_s12-u1_中景.mp4",
+      "task_id": "464416558871142",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s12-u2",
+      "title": "近景",
+      "description": "近景，他望着远处，眼睛亮了一下，开口说话",
+      "soundscape": "风、快门；男生（22岁男性，年轻清亮，语速偏快，带点笑）：\"西安也是好城市，但广州不一样。西安是那种'你站在那里就能感受到历史'的城市，但广州是'你站在那里就能感受到未来'的城市。\"",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景",
+          "action": "近景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s12_u2_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_011832_s12-u2_近景.mp4",
+      "task_id": "464417121112584",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s13-u1",
+      "title": "近景",
+      "description": "近景，他收起笑，认真看着窗外，开口说话",
+      "soundscape": "风、远处电梯提示音；林晚（28岁女性，声音温和克制，普通话，语速偏慢）：\"那你为什么选择来广州？\"；男生（22岁男性，年轻清亮，语速偏快，带点笑）：\"因为我想看看自己到底能走多远。\"",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景",
+          "action": "近景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s13_u1_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_011908_s13-u1_近景.mp4",
+      "task_id": "464416505037358",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s13-u2",
+      "title": "中景",
+      "description": "中景，他侧身，手掌撑在玻璃上，开口说话",
+      "soundscape": "风、人群；男生（22岁男性，年轻清亮，语速偏快，带点笑）：\"西安很好，但那里有太多熟悉的东西了——熟悉的人、熟悉的路、熟悉的生活方式。\"",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景",
+          "action": "中景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s13_u2_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_011945_s13-u2_中景.mp4",
+      "task_id": "464417440117257",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s14-u1",
+      "title": "近景",
+      "description": "近景，他挠头笑，窗外泛起橘色，开口说话",
+      "soundscape": "风、快门；男生（22岁男性，年轻清亮，语速偏快，带点笑）：\"我怕待久了，就不敢走了。\"；男生（22岁男性，年轻清亮，语速偏快，带点笑）：\"这样说是不是很矫情？\"",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景",
+          "action": "近景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s14_u1_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_012023_s14-u1_近景.mp4",
+      "task_id": "464417034768925",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s14-u2",
+      "title": "中景",
+      "description": "中景，她摇头，轻声说了句什么，开口说话",
+      "soundscape": "风、人群；林晚（28岁女性，声音温和克制，普通话，语速偏慢）：\"不会。\"；林晚（28岁女性，声音温和克制，普通话，语速偏慢）：\"我懂的。\"",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景",
+          "action": "中景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s14_u2_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_012059_s14-u2_中景.mp4",
+      "task_id": "464416923718249",
+      "cost": 0.96,
+      "error": ""
+    }
+  ]
+}

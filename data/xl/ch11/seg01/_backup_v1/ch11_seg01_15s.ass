@@ -1,0 +1,15 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.42,0:00:04.80,Default,,0,0,0,,{\fad(120,120)}周一早上，我站在公司楼下，迟迟没有迈出脚步。
+Dialogue: 0,0:00:05.86,0:00:09.82,Default,,0,0,0,,{\fad(120,120)}昨晚我几乎一夜没睡，脑子里反复回放那句话。
+Dialogue: 0,0:00:10.26,0:00:14.90,Default,,0,0,0,,{\fad(120,120)}他说，我找了你三年。每一个字都刻在我脑海里。

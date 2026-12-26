@@ -1,0 +1,18 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:01.98,Default,,0,0,0,,{\fad(120,120)}后来我找了你三年。
+Dialogue: 0,0:00:02.08,0:00:04.65,Default,,0,0,0,,{\fad(120,120)}我去过盛远传媒的公开活动，
+Dialogue: 0,0:00:05.30,0:00:09.75,Default,,0,0,0,,{\fad(120,120)}关注过他们的招聘信息，甚至想过要不要直接去你们公司楼下等——
+Dialogue: 0,0:00:10.30,0:00:10.97,Default,,0,0,0,,{\fad(120,120)}但我没有。
+Dialogue: 0,0:00:11.07,0:00:12.90,Default,,0,0,0,,{\fad(120,120)}因为我不知道怎么解释——
+Dialogue: 0,0:00:13.00,0:00:14.64,Default,,0,0,0,,{\fad(120,120)}我看着顾深低下了头。

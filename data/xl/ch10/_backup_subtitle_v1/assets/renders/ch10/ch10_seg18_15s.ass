@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:04.75,Default,,0,0,0,,{\fad(120,120)}照片拍得不算好，可我看得出，拍照的人看得很认真。
+Dialogue: 0,0:00:05.30,0:00:06.41,Default,,0,0,0,,{\fad(120,120)}三年前……
+Dialogue: 0,0:00:06.51,0:00:09.65,Default,,0,0,0,,{\fad(120,120)}我那天紧张得要死。
+Dialogue: 0,0:00:10.30,0:00:12.87,Default,,0,0,0,,{\fad(120,120)}演讲前躲在洗手间里背了八遍稿子。
+Dialogue: 0,0:00:12.97,0:00:14.65,Default,,0,0,0,,{\fad(120,120)}他看着我，嘴角微微扬起。

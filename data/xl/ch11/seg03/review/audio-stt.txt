@@ -1,0 +1,5 @@
+ch11_seg03 抽听（faster-whisper small, CPU int8, language=zh）
+u1 上午十点,我端着杯子走进茶水间, 它已经在里面了。
+u2 早。 / 早。
+u3 他的目光还落在我脸上 / 像在等我再说点什么。
+RMS activity (local seconds): u1 0.36-3.22 3.92-4.76; u2 1.12-1.32 2.92-3.10; u3 0.86-2.42 3.42-4.44

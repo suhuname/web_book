@@ -1,0 +1,26 @@
+{
+  "id": "xl-accept-2026-12-27.1",
+  "version": 1,
+  "note": "验收判决的固定规则。改 id → 视觉判决缓存全部失效。阈值不在这里：机械项沿用 qc-spec.json（rubricVersion）。",
+  "visual": {
+    "owner": "model",
+    "scope": "raw clip（5 秒 生成片；判一次，按 clipSha 缓存）",
+    "sheet": {
+      "frames": 4,
+      "columns": 4,
+      "frameStep": 30,
+      "tileWidth": 400,
+      "tileHeight": 225,
+      "specVersion": "contact-4x1-v1",
+      "how": "每 unit 1 张 contact sheet：从左到右第 1–4 帧（约 0.0s / 1.25s / 2.5s / 3.75s，源 24fps 每 30 帧取 1）。"
+    },
+    "hardFails": {
+      "character_mismatch": "脸 / 发型 / 服装一眼就明显不是该角色或该换装版本（光线、角度、轻微相似度差异不算）",
+      "key_action_missing": "该 unit 的关键动作 / 核心节拍没有发生（不是「幅度略弱」或「不够好看」）",
+      "ghosting": "明显叠影、重影、多手多脚、身体扭曲穿帮",
+      "watermark_text": "水印、乱码、错误烧字、画面里出现不该有的文字"
+    },
+    "rule": "只对 hardFails 里列出的 4 类硬失败判 reject：<code>@<帧号 1-4>。没有拒绝项就是 pass。其余疑点、轻微瑕疵、听感/声线都不在这里（声学归机器 QC），不拒绝、不写保留项、不阻断交付。拿不准就不拒绝。",
+    "afterStitch": "成片后默认不再目视：机械项 + stitch 自检够了。只有字体/布局规则变了（改本文件 sheet 的 specVersion 或 id）或机械项 fail，才看 1 张该批抽检拼图。"
+  }
+}

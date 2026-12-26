@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.28,Default,,0,0,0,,{\fad(120,120)}电梯里只有我们两个人，安静得能听见呼吸。
+Dialogue: 0,0:00:03.38,0:00:04.65,Default,,0,0,0,,{\fad(120,120)}你晚上吃东西了吗？
+Dialogue: 0,0:00:05.30,0:00:08.32,Default,,0,0,0,,{\fad(120,120)}吃了……一个三明治。
+Dialogue: 0,0:00:08.42,0:00:09.66,Default,,0,0,0,,{\fad(120,120)}中午的？

@@ -1,0 +1,18 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.43,Default,,0,0,0,,{\fad(120,120)}但已经晚了，我看到了。
+Dialogue: 0,0:00:02.53,0:00:04.66,Default,,0,0,0,,{\fad(120,120)}那是……什么时候的照片？
+Dialogue: 0,0:00:05.30,0:00:08.66,Default,,0,0,0,,{\fad(120,120)}顾深没有回答。我见他握手机的手指收紧，指节泛白。
+Dialogue: 0,0:00:08.76,0:00:09.65,Default,,0,0,0,,{\fad(120,120)}是你在偷拍我？
+Dialogue: 0,0:00:10.30,0:00:12.70,Default,,0,0,0,,{\fad(120,120)}你——你从那个时候就在——
+Dialogue: 0,0:00:12.80,0:00:14.65,Default,,0,0,0,,{\fad(120,120)}不是你想的那样。

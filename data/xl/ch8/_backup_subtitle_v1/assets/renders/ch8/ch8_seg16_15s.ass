@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.50,0:00:04.82,Default,,0,0,0,,{\fad(120,120)}办公室安静了几秒，挂钟嘀嗒响。我看着窗外的灯。
+Dialogue: 0,0:00:05.50,0:00:07.27,Default,,0,0,0,,{\fad(120,120)}我不知道自己哪来的勇气。
+Dialogue: 0,0:00:07.60,0:00:09.50,Default,,0,0,0,,{\fad(120,120)}那就不退。
+Dialogue: 0,0:00:10.40,0:00:13.63,Default,,0,0,0,,{\fad(120,120)}我看着他，顾深愣了一下。

@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+Style: Elevated,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,92,1
+Style: Message,Microsoft YaHei,26,&H001B1B1B,&H000000FF,&H00F4F1EA,&H00000000,0,0,0,0,100,100,0,0,3,15,0,2,32,32,24,1
+Style: MessageLeft,Microsoft YaHei,26,&H001B1B1B,&H000000FF,&H00F4F1EA,&H00000000,0,0,0,0,100,100,0,0,3,15,0,1,32,32,59,1
+Style: MessageTop,Microsoft YaHei,28,&H001B1B1B,&H000000FF,&H00F4F1EA,&H00000000,0,0,0,0,100,100,0,0,3,34,0,7,44,44,334,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.30,0:00:01.76,Message,,0,0,0,,{\b1}苏漫：{\b0}不知道就慢慢来。
+Dialogue: 1,0:00:01.86,0:00:04.65,Message,,0,0,0,,{\b1}苏漫：{\b0}但你得承认一个事实——你喜欢他。
+Dialogue: 0,0:00:05.30,0:00:07.00,Default,,0,0,0,,{\fad(120,120)}我盯着那三个字，手指悬在屏幕上方。
+Dialogue: 0,0:00:10.30,0:00:14.75,Default,,0,0,0,,{\fad(120,120)}我承认。我确实动摇了。

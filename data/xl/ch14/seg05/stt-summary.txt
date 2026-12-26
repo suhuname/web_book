@@ -1,0 +1,25 @@
+# ch14_seg05 STT 抽检摘要（v5）
+
+- 模型：faster-whisper small（本地 CPU int8），无 initial_prompt，词级时间戳；以下时间已加 unit.startSec 转为全局秒。
+- v5 口径：旁白只上字幕、不念（STT 应 0 命中）；只有现场对白应有人声。
+
+## u1
+- 期望 spoken（1）：周明「深哥，下午三点的客户会议材料我放桌上了。」；旁白 0 条只上字幕。
+- STT：0.44–0.98「申哥」 avg_logprob -0.26 / nsp 0.013
+- STT：1.44–3.08「下午三点的客户会议材料」 avg_logprob -0.26 / nsp 0.013
+- STT：3.08–3.94「我放桌上了」 avg_logprob -0.26 / nsp 0.013
+- 判定：spoken 命中「申哥…下午三点的客户会议材料…我放桌上了」(0.44–3.94)；「申哥」=「深哥」同音误识，逐字正文不改 ✓
+
+## u2
+- 期望 spoken（1）：顾深「知道了。」；旁白 0 条只上字幕。
+- STT：5.00–7.86「知道了」 avg_logprob -0.726 / nsp 0.005
+- 判定：spoken 命中「知道了」(5.00–7.86) ✓
+
+## u3
+- 期望 spoken（0）：无（纯旁白）；旁白 1 条只上字幕。
+- STT：0 segments（静音/无语音）。
+- 判定：PASS — 纯旁白 unit STT 无命中，旁白无人声 ✓
+
+## 校时
+- spoken 的 subtitleTimings 按 STT 词级时间戳校正（全局秒），并写入工作单 checks=`xl-stitch` pass。
+- 旁白 subtitleTimings 保留原显示时段（不对出声点）；混合 unit 中 spoken 用 placement=raised / style=Elevated，避免与底部旁白重叠。

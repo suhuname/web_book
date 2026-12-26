@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "id": "ch15_seg04",
+  "chapter": 15,
+  "segment": 4,
+  "title": "老城糖水铺",
+  "createdAt": "2026-12-26T08:47:13.810Z",
+  "updatedAt": "2026-12-26T19:23:03.256Z",
+  "stage": "gate",
+  "next": [
+    "xl-happywan"
+  ],
+  "source": {
+    "chapterFile": "data/chapters/ch_15.json",
+    "composeFile": "data/xl/ch15/seg04/compose.md",
+    "beatsFile": "data/xl/ch15/seg04/beats.md",
+    "promptsFile": "data/xl/ch15/seg04/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true,
+    "subtitleConvention": "v2"
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.003,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "全景（窄巷外停下的黑色轿车，顾深下车领林晚走进骑楼下的石板路）",
+      "camera": "镜头从车旁缓缓跟着两人，穿过骑楼廊柱，平移到巷子深处",
+      "action": "顾深把车停在窄巷外，下车绕到副驾驶替林晚开车门；林晚下车，他领她穿过骑楼下的青石板路。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "顾深把车停在窄巷外，领我穿过骑楼下的石板路。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "（顾深把车停在窄巷外，领我穿过骑楼下的石板路。）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（顾深把车停在窄巷外，领我穿过骑楼下的石板路。）",
+          "start": 0.3,
+          "end": 4.75
+        }
+      ],
+      "prompt": "电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州老城区骑楼老街，日落后天色渐暗的窄巷，脚下是被岁月磨亮的青石板，骑楼廊柱与暖黄街灯，巷口停着一辆黑色轿车。全景：顾深把黑色轿车停在窄巷外，30 岁顾深（轮廓分明，剑眉，短黑发，浅灰色长袖衬衫，袖口挽到小臂，领口微敞，深藏青色长裤，黑色皮带，黑色皮鞋） 下车绕到副驾驶，替 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领短袖收腰中长连衣裙，裙摆及小腿，米白色平底单鞋，淡妆） 打开车门；林晚下了车，他抬手指向巷子深处，领她走进骑楼下的青石板路。镜头跟着两人的脚步往巷子里缓缓移动。全片一个连续镜头，不切镜。画面无任何文字、无字幕、无水印、无 logo。林晚全程嘴唇闭合、不对口型。 人物说话声：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚嘴唇闭合、不对口型，以画外内心独白缓慢说出清晰可闻的话，比现场对白更轻、更内收，气声更多，回音和空间混响明显更重：“顾深把车停在窄巷外，领我穿过骑楼下的石板路。” 音效：车门打开的轻响、晚风穿过骑楼的低鸣、石板路上两人的脚步声。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州老城区骑楼老街，日落后天色渐暗的窄巷，脚下是被岁月磨亮的青石板，骑楼廊柱与暖黄街灯，巷口停着一辆黑色轿车。全景：巷口停着一辆黑色轿车，参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，浅灰色长袖衬衫，袖口挽到小臂，领口微敞，深藏青色长裤，黑色皮带，黑色皮鞋） 站在打开的副驾驶车门旁，向车内的参考图1 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领短袖收腰中长连衣裙，裙摆及小腿，米白色平底单鞋，淡妆） 伸出手；骑楼廊柱在暖黄街灯下投出长影，青石板路一直延伸到巷子深处。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "refs": [
+        "lin_white",
+        "gu_gray"
+      ],
+      "framePath": "assets/keyframes/ch15/seg04/u1_f.png",
+      "clipPath": "assets/renders/ch15/seg04/raw/u1.mp4",
+      "status": "gate_pass",
+      "attemptCount": 0,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 0-6 → u1：顾深把车停在窄巷外，领林晚走进骑楼石板路。林晚第一人称内心独白。（subtitleTimings 为初排，出片后按实际出声校正）"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "全景→中景（两人走进老式糖水铺，几张磨圆桌角的老旧圆桌，暖黄吊灯）",
+      "camera": "跟拍两人的背影走进店里，再缓缓横移扫过旧木圆桌与暖灯",
+      "action": "顾深推门，林晚跟着走进不大的糖水铺；几张老旧的木圆桌，桌角磨得圆圆的，暖黄吊灯把店里照得温柔。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "我们走进一家老城巷子里的糖水铺，几张圆桌的桌角都磨圆了。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "（我们走进一家老城巷子里的糖水铺，几张圆桌的桌角都磨圆了。）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（我们走进一家老城巷子里的糖水铺，几张圆桌的桌角都磨圆了。）",
+          "start": 5.3,
+          "end": 9.75
+        }
+      ],
+      "prompt": "电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州老城区骑楼老街，日落后天色渐暗的窄巷，脚下是被岁月磨亮的青石板，骑楼廊柱与暖黄街灯，巷口停着一辆黑色轿车。老城巷子里的老式糖水铺，夜色渐起，不大的店面，几张磨圆了桌角的老旧木圆桌、木凳，暖黄吊灯，靠门那桌临近挂着薄雾的玻璃窗，碗里冒着热气，墙上没有可读文字。全景转中景：30 岁顾深（轮廓分明，剑眉，短黑发，浅灰色长袖衬衫，袖口挽到小臂，领口微敞，深藏青色长裤，黑色皮带，黑色皮鞋） 与 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领短袖收腰中长连衣裙，裙摆及小腿，米白色平底单鞋，淡妆） 一前一后走进不大的糖水铺，老旧的木圆桌被岁月磨圆了桌角，暖黄吊灯垂在桌上，空气里有糖水的甜香。镜头跟拍他们的背影进门，再缓缓横移扫过几张旧圆桌。全片一个连续镜头，不切镜。画面无任何文字、无字幕、无水印、无 logo。林晚全程嘴唇闭合、不对口型。 人物说话声：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚嘴唇闭合、不对口型，以画外内心独白缓慢说出清晰可闻的话，比现场对白更轻、更内收，气声更多，回音和空间混响明显更重：“我们走进一家老城巷子里的糖水铺，几张圆桌的桌角都磨圆了。” 音效：推门的风铃般轻响、店里低低的人声、瓷碗相碰的清脆一声。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。老城巷子里的老式糖水铺，夜色渐起，不大的店面，几张磨圆了桌角的老旧木圆桌、木凳，暖黄吊灯，靠门那桌临近挂着薄雾的玻璃窗，碗里冒着热气，墙上没有可读文字。全景：参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，浅灰色长袖衬衫，袖口挽到小臂，领口微敞，深藏青色长裤，黑色皮带，黑色皮鞋） 与参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领短袖收腰中长连衣裙，裙摆及小腿，米白色平底单鞋，淡妆） 并肩站在糖水铺门口，暖黄吊灯照亮几张磨圆了桌角的老旧木圆桌，桌面已被擦得发亮，靠门是蒙着水汽的玻璃窗。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "refs": [
+        "lin_white",
+        "gu_gray"
+      ],
+      "framePath": "assets/keyframes/ch15/seg04/u2_f.png",
+      "clipPath": "assets/renders/ch15/seg04/raw/u2.mp4",
+      "status": "gate_pass",
+      "attemptCount": 0,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 6-9 → u2：两人走进老城糖水铺，看见磨圆桌角的旧木圆桌。林晚第一人称内心独白。（subtitleTimings 为初排，出片后按实际出声校正） 首帧 attempt1 被上一轮批处理中断（节点 idle、无输出、未计费），重跑 attempt2。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景→特写（木桌上两碗热气腾腾的糖水，顾深把一碗推到林晚面前，替她摆正勺子）",
+      "camera": "镜头从推碗的手缓缓移到摆正的瓷勺，再带到林晚低头的侧脸",
+      "action": "两碗糖水被端上旧木桌；顾深的手把其中一碗推到林晚面前，又把白瓷勺摆正；林晚低头看着碗里升起的白气。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "他把其中一碗糖水推到我这边，又替我摆正了勺子。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "（他把其中一碗糖水推到我这边，又替我摆正了勺子。）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（他把其中一碗糖水推到我这边，又替我摆正了勺子。）",
+          "start": 10.3,
+          "end": 14.75
+        }
+      ],
+      "prompt": "电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。老城巷子里的老式糖水铺，夜色渐起，不大的店面，几张磨圆了桌角的老旧木圆桌、木凳，暖黄吊灯，靠门那桌临近挂着薄雾的玻璃窗，碗里冒着热气，墙上没有可读文字。近景转特写：旧木桌上摆着两碗热气腾腾的糖水——一碗红豆沙，一碗莲子百合。30 岁顾深（轮廓分明，剑眉，短黑发，浅灰色长袖衬衫，袖口挽到小臂，领口微敞，深藏青色长裤，黑色皮带，黑色皮鞋） 的手把其中一碗轻轻推到 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领短袖收腰中长连衣裙，裙摆及小腿，米白色平底单鞋，淡妆） 面前，又替她把白瓷勺端端正正摆好；林晚低头望着碗里升起的白气。镜头从推碗的手移到摆正的瓷勺，再带到林晚的侧脸。全片一个连续镜头，不切镜。画面无任何文字、无字幕、无水印、无 logo。林晚全程嘴唇闭合、不对口型。 人物说话声：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚嘴唇闭合、不对口型，以画外内心独白缓慢说出清晰可闻的话，比现场对白更轻、更内收，气声更多，回音和空间混响明显更重：“他把其中一碗糖水推到我这边，又替我摆正了勺子。” 音效：瓷碗落在木桌上的轻响、瓷勺碰到碗沿的清脆、糖水冒热气的细微声响。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。老城巷子里的老式糖水铺，夜色渐起，不大的店面，几张磨圆了桌角的老旧木圆桌、木凳，暖黄吊灯，靠门那桌临近挂着薄雾的玻璃窗，碗里冒着热气，墙上没有可读文字。近景：老旧的木圆桌上摆着两碗冒着热气的糖水，一碗暗红的红豆沙、一碗莲子百合；参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，浅灰色长袖衬衫，袖口挽到小臂，领口微敞，深藏青色长裤，黑色皮带，黑色皮鞋） 的手正把其中一碗推向对面的参考图1 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领短袖收腰中长连衣裙，裙摆及小腿，米白色平底单鞋，淡妆），女孩低头看着碗中升起的白气。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "refs": [
+        "lin_white",
+        "gu_gray"
+      ],
+      "framePath": "assets/keyframes/ch15/seg04/u3_f.png",
+      "clipPath": "assets/renders/ch15/seg04/raw/u3.mp4",
+      "status": "gate_pass",
+      "attemptCount": 0,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 9-15 → u3：顾深把糖水推到林晚面前，又替她摆正勺子。林晚第一人称内心独白。（subtitleTimings 为初排，出片后按实际出声校正） 首帧 attempt1 被上一轮批处理中断（节点 idle、无输出、未计费），重跑 attempt2。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch15/seg04/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "62ffd091-06c1-436a-93af-0ad0a150bbd3",
+      "status": "accepted",
+      "createdAt": "2026-12-26T19:19:39.065Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-33753ecb",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s04-frame-u1",
+      "openTvRelativePath": "assets/images/s04-frame-u1-1-bf682d.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_白裙.png",
+        "assets/role/顾深_全身_浅灰衬衫.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州老城区骑楼老街，日落后天色渐暗的窄巷，脚下是被岁月磨亮的青石板，骑楼廊柱与暖黄街灯，巷口停着一辆黑色轿车。全景：巷口停着一辆黑色轿车，参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，浅灰色长袖衬衫，袖口挽到小臂，领口微敞，深藏青色长裤，黑色皮带，黑色皮鞋） 站在打开的副驾驶车门旁，向车内的参考图1 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领短袖收腰中长连衣裙，裙摆及小腿，米白色平底单鞋，淡妆） 伸出手；骑楼廊柱在暖黄街灯下投出长影，青石板路一直延伸到巷子深处。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch15/seg04/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "5e8b8dec-ff25-44d4-9ed6-918fc0f108c0",
+      "status": "accepted",
+      "createdAt": "2026-12-26T19:19:39.065Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-33753ecb",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s04-frame-u2",
+      "openTvRelativePath": "assets/images/s04-frame-u2-1-e0c232.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_白裙.png",
+        "assets/role/顾深_全身_浅灰衬衫.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。老城巷子里的老式糖水铺，夜色渐起，不大的店面，几张磨圆了桌角的老旧木圆桌、木凳，暖黄吊灯，靠门那桌临近挂着薄雾的玻璃窗，碗里冒着热气，墙上没有可读文字。全景：参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，浅灰色长袖衬衫，袖口挽到小臂，领口微敞，深藏青色长裤，黑色皮带，黑色皮鞋） 与参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领短袖收腰中长连衣裙，裙摆及小腿，米白色平底单鞋，淡妆） 并肩站在糖水铺门口，暖黄吊灯照亮几张磨圆了桌角的老旧木圆桌，桌面已被擦得发亮，靠门是蒙着水汽的玻璃窗。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch15/seg04/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "91d5fe47-41cd-4653-817a-66a1b5a52295",
+      "status": "accepted",
+      "createdAt": "2026-12-26T19:19:39.066Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-33753ecb",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s04-frame-u3",
+      "openTvRelativePath": "assets/images/s04-frame-u3-1-d04825.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_白裙.png",
+        "assets/role/顾深_全身_浅灰衬衫.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。老城巷子里的老式糖水铺，夜色渐起，不大的店面，几张磨圆了桌角的老旧木圆桌、木凳，暖黄吊灯，靠门那桌临近挂着薄雾的玻璃窗，碗里冒着热气，墙上没有可读文字。近景：老旧的木圆桌上摆着两碗冒着热气的糖水，一碗暗红的红豆沙、一碗莲子百合；参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，浅灰色长袖衬衫，袖口挽到小臂，领口微敞，深藏青色长裤，黑色皮带，黑色皮鞋） 的手正把其中一碗推向对面的参考图1 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领短袖收腰中长连衣裙，裙摆及小腿，米白色平底单鞋，淡妆），女孩低头看着碗中升起的白气。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    }
+  ],
+  "clips": [],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": null,
+      "status": "failed",
+      "costUsd": 0,
+      "reason": "fetch failed",
+      "startedAt": "2026-12-26T08:50:31.147Z",
+      "finishedAt": "2026-12-26T08:50:41.166Z",
+      "durationMs": 10019
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "a69e584c-4c97-42f0-80f9-803b4f280776",
+      "status": "failed",
+      "costUsd": 0,
+      "reason": "interrupted: previous run stopped, node idle with no output asset",
+      "startedAt": "2026-12-26T19:18:05.063Z",
+      "finishedAt": "2026-12-26T19:19:35.713Z",
+      "durationMs": 90650
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "e341d957-c95d-442b-bd83-ab3b6f96ecc6",
+      "status": "failed",
+      "costUsd": 0,
+      "reason": "interrupted: previous run stopped, node idle with no output asset",
+      "startedAt": "2026-12-26T19:18:12.334Z",
+      "finishedAt": "2026-12-26T19:19:35.721Z",
+      "durationMs": 83387
+    },
+    {
+      "id": "att-frame-u1-2",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 2,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "62ffd091-06c1-436a-93af-0ad0a150bbd3",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T19:19:39.065Z",
+      "finishedAt": "2026-12-26T19:21:07.234Z",
+      "durationMs": 88169
+    },
+    {
+      "id": "att-frame-u2-2",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 2,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "5e8b8dec-ff25-44d4-9ed6-918fc0f108c0",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T19:19:39.065Z",
+      "finishedAt": "2026-12-26T19:20:27.185Z",
+      "durationMs": 48120
+    },
+    {
+      "id": "att-frame-u3-2",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 2,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "91d5fe47-41cd-4653-817a-66a1b5a52295",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T19:19:39.066Z",
+      "finishedAt": "2026-12-26T19:20:17.168Z",
+      "durationMs": 38102
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch15_seg04-my46em66",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-26T08:47:13.854Z",
+      "status": "pass",
+      "detail": "五节拍齐全（0-3/3-6/6-9/9-12/12-15）；按 ch_15.json 新拆；对白逐字正文、非对白叙事改林晚第一人称内心独白（画外音）；服装按既有定妆（白裙/浅灰衬衫/职场/深灰西装）；v2 独白字幕括号。"
+    },
+    {
+      "id": "prompts-ch15_seg04-my46emam",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-26T08:47:14.014Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 3 行（逐字正文对白 + 林晚第一人称内心独白）/ 共 67 字 ≤70 / 音效 / 负向词含背景音乐、配乐、BGM / 内心独白含更轻更内收 + 更重回音混响 / v2 独白字幕括号。"
+    },
+    {
+      "id": "units-ch15_seg04-my46emcx",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-26T08:47:14.097Z",
+      "status": "pass",
+      "detail": "3×5s（0-5/5-10/10-15）连续；台词/内心独白逐字入 prompt 与 subtitle（v2 独白字幕带全角括号）；固定声线短语 + 简化内心独白声线 + 原文 + 音效；negativePrompt 含背景音乐、配乐、BGM；subtitleTimings 初排。"
+    },
+    {
+      "id": "firstframe-ch15_seg04-my4t40aa",
+      "gate": "xl-firstframe",
+      "at": "2026-12-26T19:22:50.098Z",
+      "status": "pass",
+      "detail": "首帧 3 张 accepted（u1:1344x756 u2:1344x756 u3:1344x756）：已看图检查脸部 / 服装 / 站位 / 光色 / 无字；frames[] 与 attempts[] 回填，unit frame_ready → xl-video-gate。"
+    },
+    {
+      "id": "gate-u1-ch15_seg04-my4t4ae1",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T19:23:03.193Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch15/seg04/u1_f.png），参考图 lin_white+gu_gray；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；画外第一人称内心独白（固定声线 + 简化内心独白声线 + 原文，嘴唇闭合、不对口型；字幕带全角括号）；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "gate-u2-ch15_seg04-my4t4ae1",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T19:23:03.193Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch15/seg04/u2_f.png），参考图 lin_white+gu_gray；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；画外第一人称内心独白（固定声线 + 简化内心独白声线 + 原文，嘴唇闭合、不对口型；字幕带全角括号）；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "gate-u3-ch15_seg04-my4t4ae1",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T19:23:03.193Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch15/seg04/u3_f.png），参考图 lin_white+gu_gray；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；画外第一人称内心独白（固定声线 + 简化内心独白声线 + 原文，嘴唇闭合、不对口型；字幕带全角括号）；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    }
+  ],
+  "route": [
+    "xl-happywan",
+    "xl-clip-review",
+    "xl-stitch",
+    "xl-production-log",
+    "xl-verify-evolve"
+  ]
+}

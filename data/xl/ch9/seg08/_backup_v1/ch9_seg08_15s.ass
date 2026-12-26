@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.35,0:00:04.75,Default,,0,0,0,,{\fad(120,120)}谁知道呢……听说程总昨天来就是为了这事。
+Dialogue: 0,0:00:05.35,0:00:08.16,Default,,0,0,0,,{\fad(120,120)}他说林晚的初稿风格和一个获奖作品很像。
+Dialogue: 0,0:00:08.34,0:00:09.75,Default,,0,0,0,,{\fad(120,120)}天哪，那她怎么进来的？
+Dialogue: 0,0:00:10.35,0:00:13.52,Default,,0,0,0,,{\fad(120,120)}顾总亲自面进来的啊，所以这事才麻烦……
+Dialogue: 0,0:00:13.70,0:00:14.75,Default,,0,0,0,,{\fad(120,120)}声音越来越远。

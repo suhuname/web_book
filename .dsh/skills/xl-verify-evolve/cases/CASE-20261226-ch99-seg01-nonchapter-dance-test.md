@@ -1,0 +1,10 @@
+# CASE-20261226 · ch99_seg01 非章节测试《白裙独舞》15s
+
+- 触发：用户 2026-12-26「测试非小说章节视频生成效果，生成一个林晚的跳舞视频，15秒」。非《星落之城》正文；独立 OpenTV 项目 proj-1bf5480c / canvas-1；内部 ch99_seg01 为测试占位 id（未改 schema）。
+- 结果：3×5s → **15.000s / 854×480 / 24fps / h264 + AAC 48k stereo / 360 帧**；3/3 PASS verified；cost **$0.0400**（frame $0.002 + video $0.038；budget $0.0295、hardCap $0.06）；余额 23.9075→23.8675，Δ$0.0400 = attempts 合计 matched。audio-qc final −33.3 LUFS / TP −10.7 dBFS → warn（偏轻，不是 fail）。无台词字幕，只左上片名条 0.30–3.20s。
+- 方案：16:9 480p；林晚白裙舞台版（高马尾），旧剧场追光；同镜连续独舞，u1→u2→u3 连续尾帧交接（continuous-handoff + tail_to_firstframe；audioHandoff continuous-bed）。u2/u3 不调生图模型，直接 ffmpeg -sseof -0.08 抽上一条 pass clip 尾帧 → uploadAsset → output-only image 节点 → first_frame edge。
+- **偏差 1（prompt / 构图）**：u1 v1 视频把「极缓慢向前推近」执行成明显拉近；约 3.2s 起举高的手贴近上沿、4.0s 起白鞋被下沿裁掉，u1 尾帧只剩脚踝 → xl-clip-review REJECT，归因 prompt；v1 留档 raw/u1.v1.mp4、review/u1_v1_*.jpg。回炉 u1 prompt：机位「完全固定不动，不推近、不拉远、不摇移」+「无论抬臂、踮脚还是转身，头顶手指与脚下白鞋都必须完整留在画面内，头顶上方与脚下各留充足空间」；framePrompt 更宽全身，人物约 2/3 高，重做首帧 v2（$0.001，旧帧留档 u1_f.v1.jpg）。u1 v2 PASS（$0.0095），且动作更连贯（右臂划弧举过头顶、左手侧展、提踵）。u2/u3 prompt 同步改完全固定机位。
+- **偏差 2（实际尾帧 vs 计划）**：原计划 u2 起始写「双臂高举过头顶」，但 u1 实际尾帧是「单臂高举（画面右侧）+ 另一臂向左侧下斜展，掌心向上」→ 生成前按实测改 u2 起始画面与 bridges.fromEndState；u2 实际完成旋转一整圈、白裙撑开、马尾甩动、转回正面，尾帧「正面、双臂垂放、双脚前后交错」；u3 起始画面也按 u2 实测尾帧改写，随后双臂划圆举高→抚心→侧伸浅笑定格。首帧 tail 交接后 tail_last 与下条首帧文件 sha256 一致（b1 9ac33e39…、b2 7f1570f0…；SSIM 0.933 / 0.941；相邻 clip 响度差 1.1 / 0.4 LU ≤3）。
+- 声音：无人物说话声；faster-whisper small 对 u2 无 VAD 时仅一条低置信幻听「餐廳」（avg_logprob −1.769、no_speech_prob 0.586），VAD 后 0 段；u1/u3 0 段；判为噪声。原带 AAC 保留，不另配乐；但环境音效很轻（final −33.3 LUFS）。
+- 非章节新任务缺口（只提案未改）：schema/validate-workorder 绑 id ^ch…、chapter/segment、verify-workorder 硬要 .ass + Dialogue 行；check-prompts 假定有 chapterFile + 台词表。本次用 ch99 占位 + kind:"non-chapter-test" + 片名条进 ASS 顶替，过同样校验；提案见 proposals/PROP-20261226-standalone-nonchapter-workorder.md。
+- 证据：data/xl/ch99/seg01/{compose,beats,prompts,bridges,gate,review,verify}.md；review/、bridges/ 抽帧；assets/renders/ch99/ch99_seg01_15s.mp4 / .ass / _preview.png / _contact.jpg；temp/xl-dance-test/ 过程脚本与 result/stt/loudness。未改模型/价格/正文/分镜。

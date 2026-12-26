@@ -1,0 +1,511 @@
+{
+  "schemaVersion": 1,
+  "id": "ch13_seg38",
+  "chapter": 13,
+  "segment": 38,
+  "title": "毛边",
+  "createdAt": "2026-12-26T11:22:05.252Z",
+  "updatedAt": "2026-12-26T14:19:46.567Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_13.json",
+    "composeFile": "data/xl/ch13/seg38/compose.md",
+    "beatsFile": "data/xl/ch13/seg38/beats.md",
+    "promptsFile": "data/xl/ch13/seg38/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true,
+    "subtitleConvention": "v3"
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "近景（林晚轻轻点头，没有再问）",
+      "camera": "缓慢推近",
+      "action": "林晚看着顾深，轻轻点了点头，没有再问。",
+      "dialogues": [
+        {
+          "speaker": "旁白",
+          "text": "林晚点了点头，没有问。",
+          "kind": "narration"
+        }
+      ],
+      "subtitle": "【林晚点了点头，没有问。】",
+      "subtitleTimings": [
+        {
+          "speaker": "旁白",
+          "text": "【林晚点了点头，没有问。】",
+          "start": 1.8,
+          "end": 3.88
+        }
+      ],
+      "prompt": "广州珠江新城五星级酒店的露台，秋夜，头顶深蓝夜空与稀疏星光，远处是亮灯的广州塔与万家灯火，脚下宛如倒置的星空，初秋夜风微凉。近景：28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 看着面前的 30 岁顾深（轮廓分明，剑眉，短黑发，深灰色修身西装，白色衬衫，暗蓝色领带，深灰色西裤，黑色皮鞋），眼里映着月光，轻轻点了点头，把到了嘴边的话咽了回去。夜风吹动她的发丝。她的神情安静，像在想着什么。镜头缓慢推近。全片一个连续镜头，不切镜。画面无任何文字、无字幕、无水印。她全程嘴唇闭合、嘴唇静止、不对口型。 声音：旁白，沉稳清晰的叙述声，音高中等，标准普通话，语速平稳，音量中等。画外旁白，叙述者声音，不是任何角色；画面中人物嘴唇闭合、不对口型：“林晚点了点头，没有问。” 音效：夜风、她轻轻的一声呼吸、远处城市低鸣。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、建筑招牌文字、广告牌文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店的露台，秋夜，头顶深蓝夜空与稀疏星光，远处是亮灯的广州塔与万家灯火，脚下宛如倒置的星空，初秋夜风微凉。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 看着顾深，轻轻点了点头，眼神安静而若有所思，夜风吹动她的发丝，月光落在她的侧脸。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、建筑招牌文字、广告牌文字",
+      "refs": [
+        "lin_gala"
+      ],
+      "framePath": "assets/keyframes/ch13/seg38/u1_f.png",
+      "clipPath": "assets/renders/ch13/seg38/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 0-3 → u1 → u1：旁白「林晚点了点头，没有问。」。旁白（第三人称、独立旁白声线画外念出、不对口型、字幕【…】）。（subtitleTimings 已按 STT 词级时间戳校正）｜STT 校时：本地 faster-whisper small 词级时间戳校正 subtitleTimings 起止。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "特写（旧照片的一角，被人捏得起了毛边）",
+      "camera": "镜头缓缓推近照片的边角",
+      "action": "林晚的目光落在照片的边角——那一角被人捏得起了毛边。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "我只是记住了——那照片的一角，被人捏得起了毛边。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "（我只是记住了——那照片的一角，被人捏得起了毛边。）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（我只是记住了——那照片的一角，被人捏得起了毛边。）",
+          "start": 5,
+          "end": 9.58
+        }
+      ],
+      "prompt": "广州珠江新城五星级酒店的露台，秋夜，头顶深蓝夜空与稀疏星光，远处是亮灯的广州塔与万家灯火，脚下宛如倒置的星空，初秋夜风微凉。特写：那张旧照片的一角，被人反复捏过，起了细小的毛边。28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 的目光停在这里，眼里映着月光，像在默默记住了什么。夜风轻轻吹过，照片的毛边颤了颤。镜头缓缓推近。全片一个连续镜头，不切镜。画面无任何文字、无字幕、无水印。她全程嘴唇闭合、嘴唇静止、不对口型。 声音：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“我只是记住了——那照片的一角，被人捏得起了毛边。” 音效：夜风、相纸边角轻颤的细响、远处城市的低鸣。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、照片上的文字、建筑招牌文字、广告牌文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店的露台，秋夜，头顶深蓝夜空与稀疏星光，远处是亮灯的广州塔与万家灯火，脚下宛如倒置的星空，初秋夜风微凉。特写：一张旧照片的边角，被人捏得起了毛边，月光下能看清泛白的纸边；画面边缘是参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 的手指，轻轻捏着照片。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、照片上的文字、招牌文字、广告牌文字",
+      "refs": [
+        "lin_gala"
+      ],
+      "framePath": "assets/keyframes/ch13/seg38/u2_f.png",
+      "clipPath": "assets/renders/ch13/seg38/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 3-9 → u2 → u2：林晚·内心独白「我只是记住了——那照片的一角，被人捏得起了毛边。」。林晚内心独白（第一人称、画外内心声、闭唇不对口型、字幕（））。（subtitleTimings 已按 STT 词级时间戳校正）｜STT 校时：本地 faster-whisper small 词级时间戳校正 subtitleTimings 起止。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "大远景（露台上的两人与万家灯火，夜深）",
+      "camera": "镜头从两人牵着的手缓缓拉远，露出整片夜空与万家灯火",
+      "action": "露台上的风还在吹；林晚握紧了顾深的手，两人并肩站在栏杆旁，脚下是万家灯火。",
+      "dialogues": [
+        {
+          "speaker": "旁白",
+          "text": "露台上的风还在吹。林晚握紧了他的手，没有再问。",
+          "kind": "narration"
+        }
+      ],
+      "subtitle": "【露台上的风还在吹。林晚握紧了他的手，没有再问。】",
+      "subtitleTimings": [
+        {
+          "speaker": "旁白",
+          "text": "【露台上的风还在吹。林晚握紧了他的手，没有再问。】",
+          "start": 10,
+          "end": 14.68
+        }
+      ],
+      "prompt": "广州珠江新城五星级酒店的露台，秋夜，头顶深蓝夜空与稀疏星光，远处是亮灯的广州塔与万家灯火，脚下宛如倒置的星空，初秋夜风微凉。中景转大远景：28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 和 30 岁顾深（轮廓分明，剑眉，短黑发，深灰色修身西装，白色衬衫，暗蓝色领带，深灰色西裤，黑色皮鞋） 并肩站在露台的栏杆旁，十指相扣。夜风吹动她的深蓝裙摆与他的西装下摆。镜头从两人牵着的手缓缓拉远，露出头顶的夜空与脚下如倒置星空般的万家灯火。全片一个连续镜头，不切镜。画面无任何文字、无字幕、无水印。林晚全程嘴唇闭合、嘴唇静止、不对口型。 声音：旁白，沉稳清晰的叙述声，音高中等，标准普通话，语速平稳，音量中等。画外旁白，叙述者声音，不是任何角色；画面中人物嘴唇闭合、不对口型：“露台上的风还在吹。林晚握紧了他的手，没有再问。” 音效：夜风渐起、衣袂轻响、远处城市车流与灯火般的低鸣。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、建筑招牌文字、广告牌文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店的露台，秋夜，头顶深蓝夜空与稀疏星光，远处是亮灯的广州塔与万家灯火，脚下宛如倒置的星空，初秋夜风微凉。大远景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 与参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深灰色修身西装，白色衬衫，暗蓝色领带，深灰色西裤，黑色皮鞋） 并肩站在露台栏杆旁，十指相扣，夜风吹动深蓝裙摆与西装下摆；远处万家灯火如倒置的星空。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、建筑招牌文字、广告牌文字",
+      "refs": [
+        "lin_gala",
+        "gu_suit"
+      ],
+      "framePath": "assets/keyframes/ch13/seg38/u3_f.png",
+      "clipPath": "assets/renders/ch13/seg38/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 9-15 → u3 → u3：旁白「露台上的风还在吹。林晚握紧了他的手，没有再问。」。旁白（第三人称、独立旁白声线画外念出、不对口型、字幕【…】）。（subtitleTimings 已按 STT 词级时间戳校正）｜STT 校时：本地 faster-whisper small 词级时间戳校正 subtitleTimings 起止。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch13/seg38/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "b234f39d-405b-4b03-b2d3-ec59693729cc",
+      "status": "accepted",
+      "createdAt": "2026-12-26T11:44:28.461Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s38-frame-u1",
+      "openTvRelativePath": "assets/images/s38-frame-u1-1-ac5eb8.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_深蓝礼服.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店的露台，秋夜，头顶深蓝夜空与稀疏星光，远处是亮灯的广州塔与万家灯火，脚下宛如倒置的星空，初秋夜风微凉。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 看着顾深，轻轻点了点头，眼神安静而若有所思，夜风吹动她的发丝，月光落在她的侧脸。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、建筑招牌文字、广告牌文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch13/seg38/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "08e42636-5913-4376-9cc9-5c42fb272c10",
+      "status": "accepted",
+      "createdAt": "2026-12-26T11:44:32.460Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s38-frame-u2",
+      "openTvRelativePath": "assets/images/s38-frame-u2-1-8f5b82.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_深蓝礼服.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店的露台，秋夜，头顶深蓝夜空与稀疏星光，远处是亮灯的广州塔与万家灯火，脚下宛如倒置的星空，初秋夜风微凉。特写：一张旧照片的边角，被人捏得起了毛边，月光下能看清泛白的纸边；画面边缘是参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 的手指，轻轻捏着照片。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、照片上的文字、招牌文字、广告牌文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch13/seg38/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "1f7cb4ad-a340-4de7-b616-f2219d842dcd",
+      "status": "accepted",
+      "createdAt": "2026-12-26T11:44:34.462Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s38-frame-u3",
+      "openTvRelativePath": "assets/images/s38-frame-u3-1-6da7c8.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_深蓝礼服.png",
+        "assets/role/顾深_全身_深灰西装.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店的露台，秋夜，头顶深蓝夜空与稀疏星光，远处是亮灯的广州塔与万家灯火，脚下宛如倒置的星空，初秋夜风微凉。大远景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 与参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深灰色修身西装，白色衬衫，暗蓝色领带，深灰色西裤，黑色皮鞋） 并肩站在露台栏杆旁，十指相扣，夜风吹动深蓝裙摆与西装下摆；远处万家灯火如倒置的星空。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、建筑招牌文字、广告牌文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch13/seg38/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "efe68858-a1b0-42da-9c9c-0d9f3100e3e9",
+      "status": "pass",
+      "createdAt": "2026-12-26T13:05:49.943Z",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s38-video-u2",
+      "openTvRelativePath": "assets/videos/s38-video-u2-1-be352e.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch13/seg38/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "b9e7b0d2-5915-478c-ab81-ee44450f5d1b",
+      "status": "pass",
+      "createdAt": "2026-12-26T13:05:46.940Z",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s38-video-u3",
+      "openTvRelativePath": "assets/videos/s38-video-u3-1-9b33d5.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    },
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch13/seg38/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "9bb2d942-22d1-44a2-92cb-43119bd38bf7",
+      "status": "pass",
+      "createdAt": "2026-12-26T13:05:52.785Z",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s38-video-u1",
+      "openTvRelativePath": "assets/videos/s38-video-u1-1-447a65.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "status": "failed",
+      "costUsd": 0,
+      "reason": "terminated",
+      "startedAt": "2026-12-26T11:40:55.347Z",
+      "finishedAt": "2026-12-26T11:43:05.484Z",
+      "durationMs": 130137
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "status": "failed",
+      "costUsd": 0,
+      "reason": "terminated",
+      "startedAt": "2026-12-26T11:40:59.220Z",
+      "finishedAt": "2026-12-26T11:43:07.382Z",
+      "durationMs": 128162
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "status": "failed",
+      "costUsd": 0,
+      "reason": "terminated",
+      "startedAt": "2026-12-26T11:41:03.107Z",
+      "finishedAt": "2026-12-26T11:43:07.249Z",
+      "durationMs": 124142
+    },
+    {
+      "id": "att-frame-u1-2",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 2,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "b234f39d-405b-4b03-b2d3-ec59693729cc",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T11:44:28.461Z",
+      "finishedAt": "2026-12-26T11:45:34.597Z",
+      "durationMs": 66136
+    },
+    {
+      "id": "att-frame-u2-2",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 2,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "08e42636-5913-4376-9cc9-5c42fb272c10",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T11:44:32.460Z",
+      "finishedAt": "2026-12-26T11:45:18.560Z",
+      "durationMs": 46099
+    },
+    {
+      "id": "att-frame-u3-2",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 2,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "1f7cb4ad-a340-4de7-b616-f2219d842dcd",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T11:44:34.462Z",
+      "finishedAt": "2026-12-26T11:46:06.586Z",
+      "durationMs": 92124
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "efe68858-a1b0-42da-9c9c-0d9f3100e3e9",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T13:05:49.943Z",
+      "finishedAt": "2026-12-26T13:17:11.719Z",
+      "durationMs": 681776
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "b9e7b0d2-5915-478c-ab81-ee44450f5d1b",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T13:05:46.940Z",
+      "finishedAt": "2026-12-26T13:17:23.065Z",
+      "durationMs": 696125
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "9bb2d942-22d1-44a2-92cb-43119bd38bf7",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T13:05:52.785Z",
+      "finishedAt": "2026-12-26T13:19:58.771Z",
+      "durationMs": 845986
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch13_seg38-my4bxrhf",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-26T11:22:05.283Z",
+      "status": "pass",
+      "detail": "五节拍齐全（0-3/3-6/6-9/9-12/12-15）；按 ch_13.json 续拆；对白逐字正文；v3 归属四问：状态 / 动作描述为旁白（第三人称、【…】），人物心里的话为内心独白（第一人称、（））；服装按定妆图。"
+    },
+    {
+      "id": "prompts-ch13_seg38-my4bxrl7",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-26T11:22:05.419Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 3 行（现场对白逐字 + v3 内心独白（）/ 旁白【】）/ 共 49 字 ≤70 / 音效 / 负向词含背景音乐、配乐、BGM / 内心独白含更轻更内收 + 更重回音混响 / 旁白含旁白声线 + 叙述者 + 不对口型。"
+    },
+    {
+      "id": "units-ch13_seg38-my4bxrn5",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-26T11:22:05.489Z",
+      "status": "pass",
+      "detail": "3×5s（0-5/5-10/10-15）连续；v3 归属：现场对白 kind:spoken、内心独白 kind:inner（）+ 内心独白声线原句、旁白 kind:narration（speaker 旁白、【】、旁白声线画外念出）；固定声线短语 + 原文 + 音效；negativePrompt 含背景音乐、配乐、BGM，不压旁白 / 回音；subtitleTimings 初排。"
+    },
+    {
+      "id": "firstframe-ch13_seg38-my4cyk52",
+      "gate": "xl-firstframe",
+      "at": "2026-12-26T11:50:42.038Z",
+      "status": "pass",
+      "detail": "首帧 3 张 accepted（u1:1344x756 u2:1344x756 u3:1344x756）：已看图检查脸部 / 服装 / 站位 / 光色 / 无字；frames[] 与 attempts[] 回填，unit frame_ready → xl-video-gate。"
+    },
+    {
+      "id": "gate-u1-ch13_seg38-my4cz1rm",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T11:51:04.882Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch13/seg38/u1_f.png），参考图 lin_gala；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；旁白（第三人称、独立旁白声线画外念出、不是角色声线、字幕【…】）；negativePrompt 含背景音乐、配乐、BGM、不回压回音 / 旁白。"
+    },
+    {
+      "id": "gate-u2-ch13_seg38-my4cz1rm",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T11:51:04.882Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch13/seg38/u2_f.png），参考图 lin_gala；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；画外第一人称内心独白（固定声线 + 内心独白声线原句 + 原文，嘴唇闭合、不对口型；字幕带全角圆括号（））；negativePrompt 含背景音乐、配乐、BGM、不回压回音 / 旁白。"
+    },
+    {
+      "id": "gate-u3-ch13_seg38-my4cz1rm",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T11:51:04.882Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch13/seg38/u3_f.png），参考图 lin_gala+gu_suit；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；旁白（第三人称、独立旁白声线画外念出、不是角色声线、字幕【…】）；negativePrompt 含背景音乐、配乐、BGM、不回压回音 / 旁白。"
+    },
+    {
+      "id": "stt-timing-ch13_seg38-my4i0w2h",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T14:12:28.889Z",
+      "status": "pass",
+      "detail": "STT 校时（faster-whisper small 本地 CPU，词级时间戳）：3 条 dialogue 全覆盖、顺序一致；subtitleTimings 入点/出点按实际出声词级校正；旁白与内心独白、现场对白都有人声；同音误识不计。"
+    },
+    {
+      "id": "clip-review-ch13_seg38-my4i1t7l",
+      "gate": "xl-clip-review",
+      "at": "2026-12-26T14:13:11.841Z",
+      "status": "pass",
+      "detail": "3/3 PASS：u1 5.042s 854x480 24/1 h264+aac/2ch/48000；u2 5.042s 854x480 24/1 h264+aac/2ch/48000；u3 5.042s 854x480 24/1 h264+aac/2ch/48000；原带 AAC 保留；画面按 2fps 10 格接触表（每单元 10 帧）+ ffprobe 规格复核；对白 / 内心独白 / 旁白逐字与 prompt / 字幕一致由静态闸与 STT 复听核对；subtitleTimings 已按词级时间戳校正。v3 归属：u1：旁白；u2：林晚内心独白；u3：旁白。"
+    },
+    {
+      "id": "stitch-ch13_seg38-my4i6flc",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T14:16:47.472Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480 / 24/1 / h264 + aac 2ch 48000Hz（保留 HappyWan 原带音轨，不另配乐）；1767094 B；烧 3 条 ASS（v2 独白带全角括号）。"
+    },
+    {
+      "id": "stitch-audio-ch13_seg38-my4i6flc",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-26T14:16:47.472Z",
+      "status": "warn",
+      "detail": "audio-qc：u1 clip              -21.3        -6.5；u2 clip              -16.2        -5.8；u3 clip              -19.4        -6.2；final 15s            -17.9          -6；⚠ u1 → u2 响度差 5.1 LU > 3；⚠ u2 → u3 响度差 3.2 LU > 3；结论：通过（警告 2 项）"
+    },
+    {
+      "id": "log-ch13_seg38-my4i6xvf",
+      "gate": "xl-production-log",
+      "at": "2026-12-26T14:17:11.163Z",
+      "status": "pass",
+      "detail": "入账：frame $0.003 + video $0.0285 = $0.0315（= attempts 合计）；retries(视频 sum(max(0,attemptCount-1))) 0；失败尝试 3 次（frame 失败含 $0.001 已计；video 失败 $0）；ledger/PROGRESS 已记；下一 xl-verify-evolve。"
+    },
+    {
+      "id": "verify-ch13_seg38-my4i8w38",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-26T14:18:42.164Z",
+      "status": "pass",
+      "detail": "validate-workorder + verify-workorder 通过；3×5s→15.000s / 854×480 / 24fps / h264+AAC 48k stereo；cost $0.0315 = attempts 合计 $0.0315（frame $0.003 + video $0.0285）；frames success 3、clip success 3；STT 校时 3 条；v3 旁白【】/内心独白（）/现场对白无括号；原带 AAC。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch13/ch13_seg38_15s.mp4",
+    "subtitlePath": "assets/renders/ch13/ch13_seg38_15s.ass",
+    "previewPath": "assets/renders/ch13/ch13_seg38_15s_preview.png",
+    "openTvProjectId": "proj-04fd4431",
+    "openTvCanvasId": "canvas-1",
+    "openTvNodeId": "s38-final"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 23.504,
+    "balanceAfterUsd": 21.83,
+    "deltaUsd": 1.674,
+    "attemptsSumUsd": 0.0315,
+    "matched": false,
+    "checkedAt": "2026-12-26T14:18:23.552Z",
+    "note": "余额为共享账号读数：开工前快照 $23.5040（2026-12-26T11:22:19Z）→ 收尾 $21.8300，差 $1.6740。本批 seg11–38 workorder attempts 合计 $1.3415；余额差比 workorder 多 $0.3325，为同账号并行其他项目（ch14 等）消耗，未能逐项归因；单段 matched 仅按本段 costUsd 对整批余额差比较，因此 false，仅作参考；单段 attempts 合计 = costUsd。本轮重生成可核对：重试窗口起点 $21.9440 → 收尾 $21.8300，差 $0.1140 = 12 次成功新生成 × $0.0095，逐条一致。",
+    "sharedAccount": true
+  }
+}

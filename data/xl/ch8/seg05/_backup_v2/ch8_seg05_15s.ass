@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.40,0:00:01.80,Default,,0,0,0,,{\fad(120,120)}程昱那边又有动作了。
+Dialogue: 0,0:00:02.00,0:00:04.95,Default,,0,0,0,,{\fad(120,120)}他最近以评委的名义在接触几个参赛团队，打探各家的方案方向。
+Dialogue: 0,0:00:06.40,0:00:08.80,Default,,0,0,0,,{\fad(120,120)}他还在为那件事耿耿于怀。
+Dialogue: 0,0:00:10.84,0:00:14.99,Default,,0,0,0,,{\fad(120,120)}不是疑问句，是陈述句。他早习惯了吧，我想。

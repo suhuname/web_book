@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "chapter": 13,
+  "title": "第十三章 星澜绽放",
+  "openTvProjectId": "proj-04fd4431",
+  "openTvCanvasId": "canvas-1",
+  "canvasName": "第十三章 · 全章",
+  "nodeIdRule": "新段节点：s{SS}-frame-u{K} / s{SS}-video-u{K} / s{SS}-final（同章唯一）；参考图全章共用 ref-{key}。",
+  "createdAt": "2026-12-26T07:59:24.340Z"
+}

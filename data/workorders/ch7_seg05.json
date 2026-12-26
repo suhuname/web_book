@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "id": "ch7_seg05",
+  "chapter": 7,
+  "segment": 5,
+  "title": "他是老板",
+  "createdAt": "2026-12-24T18:42:18.362Z",
+  "updatedAt": "2026-12-25T11:55:32.769Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_7.json",
+    "composeFile": "data/xl/ch7/seg05/compose.md",
+    "storyboardRef": "data/storyboard_ch7.md",
+    "beatsFile": "data/xl/ch7/seg05/beats.md",
+    "promptsFile": "data/xl/ch7/seg05/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "近景（双人，胸部以上）",
+      "camera": "固定",
+      "action": "林晚被咖啡呛到，伏在桌边用纸巾捂住嘴连连咳嗽；苏漫愣了一下，随即看着她，嘴角浮起一丝没忍住的笑。",
+      "dialogues": [],
+      "subtitle": "",
+      "prompt": "夜晚的「遇见」咖啡厅，2700K 暖黄钨丝吊灯，靠窗卡座，玻璃窗上有旧雨痕，35mm 胶片质感，85mm 定焦浅景深，低饱和，都市电影实拍。近景（胸部以上，双人）：画面右侧的林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）身体前倾伏在桌边，一只手用白色纸巾捂住嘴，皱着眉头连连咳嗽，肩膀随咳嗽轻轻耸动；咳嗽稍缓，她把纸巾从嘴边拿开，喘了口气，脸颊泛红、眼睛湿润。画面左侧的苏漫（27 岁，深棕齐下巴短发，芥末黄翻领短外套，内搭白色圆领 T 恤）先是愣了一下，随即睁大眼睛看着她，嘴角浮起一丝没忍住的笑。桌上只有一只白瓷咖啡杯（在林晚面前，杯里有一把小勺）和一只放着叉子的蛋糕盘，旁边有一小叠白色纸巾。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，85mm 定焦浅景深，低饱和。夜晚的「遇见」咖啡厅，2700K 暖黄钨丝吊灯，靠窗卡座，玻璃窗上有旧雨痕，窗外夜色虚化。近景（胸部以上）：画面右侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色纯棉圆领 T 恤外搭米色亚麻衬衫），她刚被咖啡呛到，身体前倾伏在桌边，一只手拿着白色纸巾捂住嘴，眉头紧皱、眼睛湿润，脸颊微红。画面左侧是参考图2的 27 岁苏漫（深棕齐下巴短发，芥末黄翻领短外套，内搭白色圆领 T 恤），她瞪大眼睛看着林晚，嘴唇微张，神情又惊讶又好笑。林晚面前的桌上放着一只白瓷咖啡杯（杯里有一把小勺），旁边有一小叠白色纸巾；苏漫面前只有一只放着叉子的蛋糕盘，没有第二个咖啡杯，也没有果汁杯。背景暖黄吊灯与邻座虚化。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 0-3 秒（林晚呛咖啡、连连咳嗽、纸巾捂嘴）为主；3-5 秒咳嗽渐缓、放下纸巾，衔接 u2 开口否认。无台词、无字幕。",
+      "framePath": "assets/keyframes/ch7/seg05/u1_f.png",
+      "clipPath": "assets/renders/ch7/seg05/raw/u1.mp4"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "近景（双人，胸部以上）",
+      "camera": "固定",
+      "action": "林晚放下纸巾，连连摆手摇头，急着否认；苏漫闭着嘴听完，往后一靠、抱起手臂，挑眉反问。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "你别瞎说。他是老板，我是下属，这怎么可能——"
+        },
+        {
+          "speaker": "苏漫",
+          "text": "怎么不可能？"
+        }
+      ],
+      "subtitle": "你别瞎说。他是老板，我是下属，这怎么可能——\n怎么不可能？",
+      "prompt": "夜晚的「遇见」咖啡厅，2700K 暖黄钨丝吊灯，靠窗卡座，玻璃窗上有旧雨痕，35mm 胶片质感，85mm 定焦浅景深，低饱和，都市电影实拍。近景双人：画面右侧的林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）刚把纸巾从嘴边放下，脸颊微红，一边连连摆手摇头，一边急着否认。林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚皱着眉头，急促地开口说：“你别瞎说。他是老板，我是下属，这怎么可能——”话音落下，她把手停在半空，眼神发虚。画面左侧的苏漫（27 岁，深棕齐下巴短发，芥末黄翻领短外套，内搭白色圆领 T 恤）先闭嘴听着，不插话；等林晚说完，她身体往后一靠，靠在椅背上，抱起双臂，挑起一边眉毛。苏漫，明亮干脆的年轻女声，音高中等，标准普通话，语速偏快，音量中等偏亮。苏漫嘴角一撇，反问道：“怎么不可能？”一旁的林晚抿着嘴听，不接话。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，85mm 定焦浅景深，低饱和。夜晚的「遇见」咖啡厅，2700K 暖黄钨丝吊灯，靠窗卡座，玻璃窗上有旧雨痕，窗外夜色虚化。近景（胸部以上）：画面右侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色纯棉圆领 T 恤外搭米色亚麻衬衫），她已经止住咳嗽、脸颊微红，眉头皱起，一只手捏着白色纸巾停在胸前，另一只手抬起、手掌朝外，着急地想要否认，嘴唇微张。画面左侧是参考图2的 27 岁苏漫（深棕齐下巴短发，芥末黄翻领短外套，内搭白色圆领 T 恤），她坐在对面，双臂还没有抱起，正看着林晚，嘴角带着一丝促狭的笑意。林晚面前的桌上放着一只白瓷咖啡杯（杯里有一把小勺），苏漫面前只有一只放着叉子的蛋糕盘，没有第二个咖啡杯，也没有果汁杯。背景暖黄吊灯与邻座虚化。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 3-6 秒（林晚摆手，“你别瞎说。他是老板，我是下属，这怎么可能——”）与 6-9 秒（苏漫往后一靠、抱起手臂，“怎么不可能？”）并入 u2；台词逐字。",
+      "framePath": "assets/keyframes/ch7/seg05/u2_f.png",
+      "clipPath": "assets/renders/ch7/seg05/raw/u2.mp4"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（双人，焦点在林晚）",
+      "camera": "固定，极缓慢推近",
+      "action": "林晚被问得语塞，眼神飘向窗外玻璃上的雨痕；片刻后垂下眼，低头用小勺搅动杯里的咖啡，勺子轻碰杯壁。",
+      "dialogues": [],
+      "subtitle": "",
+      "prompt": "夜晚的「遇见」咖啡厅，2700K 暖黄钨丝吊灯，靠窗卡座，玻璃窗上有旧雨痕，35mm 胶片质感，85mm 定焦浅景深，低饱和，都市电影实拍。近景双人，焦点在林晚：画面左侧的苏漫（27 岁，深棕齐下巴短发，芥末黄翻领短外套，内搭白色圆领 T 恤）靠在椅背上抱着手臂，闭着嘴、挑起眉看着林晚；画面右侧的林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）被问得一时语塞，嘴唇动了动没说出话，眼神慢慢飘向苏漫身后窗玻璃上的雨痕，怔了一会儿。接着她垂下眼帘，低头看向桌上的白瓷咖啡杯，拿起杯里的小勺，慢慢搅动杯里的咖啡，小勺轻碰杯壁，发出清脆的一声轻响。全片一个连续镜头，镜头极缓慢推近，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，85mm 定焦浅景深，低饱和。夜晚的「遇见」咖啡厅，2700K 暖黄钨丝吊灯，靠窗卡座，玻璃窗上有旧雨痕，窗外夜色虚化。近景（胸部以上）：画面左侧是参考图2的 27 岁苏漫（深棕齐下巴短发，芥末黄翻领短外套，内搭白色圆领 T 恤），她靠在椅背上、双臂抱在胸前，挑着眉看林晚，嘴唇抿着；画面右侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色纯棉圆领 T 恤外搭米色亚麻衬衫），她正对着苏漫，眼神却开始游移，嘴唇微张、说不出话；她面前的桌上放着一只白瓷咖啡杯，杯里有一把小勺。苏漫面前只有一只放着叉子的蛋糕盘，没有第二个咖啡杯，也没有果汁杯。背景暖黄吊灯与邻座虚化。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 9-12 秒（林晚被问住、眼神飘向窗外雨痕）与 12-15 秒（低头搅杯、勺子轻碰一声）并入 u3；无台词、无字幕。",
+      "framePath": "assets/keyframes/ch7/seg05/u3_f.png",
+      "clipPath": "assets/renders/ch7/seg05/raw/u3.mp4"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch7/seg05/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "48e11948-c9ad-433e-969d-0f79656f69ec",
+      "status": "accepted",
+      "createdAt": "2026-12-24T18:43:40.611Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s05-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-d516ed.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/苏漫_全身.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，85mm 定焦浅景深，低饱和。夜晚的「遇见」咖啡厅，2700K 暖黄钨丝吊灯，靠窗卡座，玻璃窗上有旧雨痕，窗外夜色虚化。近景（胸部以上）：画面右侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色纯棉圆领 T 恤外搭米色亚麻衬衫），她刚被咖啡呛到，身体前倾伏在桌边，一只手拿着白色纸巾捂住嘴，眉头紧皱、眼睛湿润，脸颊微红。画面左侧是参考图2的 27 岁苏漫（深棕齐下巴短发，芥末黄翻领短外套，内搭白色圆领 T 恤），她瞪大眼睛看着林晚，嘴唇微张，神情又惊讶又好笑。林晚面前的桌上放着一只白瓷咖啡杯（杯里有一把小勺），旁边有一小叠白色纸巾；苏漫面前只有一只放着叉子的蛋糕盘，没有第二个咖啡杯，也没有果汁杯。背景暖黄吊灯与邻座虚化。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch7/seg05/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "9acd4c4a-6e3c-4b98-be7a-f7fec529a9d0",
+      "status": "accepted",
+      "createdAt": "2026-12-24T18:43:40.638Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s05-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-6202f8.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/苏漫_全身.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，85mm 定焦浅景深，低饱和。夜晚的「遇见」咖啡厅，2700K 暖黄钨丝吊灯，靠窗卡座，玻璃窗上有旧雨痕，窗外夜色虚化。近景（胸部以上）：画面右侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色纯棉圆领 T 恤外搭米色亚麻衬衫），她已经止住咳嗽、脸颊微红，眉头皱起，一只手捏着白色纸巾停在胸前，另一只手抬起、手掌朝外，着急地想要否认，嘴唇微张。画面左侧是参考图2的 27 岁苏漫（深棕齐下巴短发，芥末黄翻领短外套，内搭白色圆领 T 恤），她坐在对面，双臂还没有抱起，正看着林晚，嘴角带着一丝促狭的笑意。林晚面前的桌上放着一只白瓷咖啡杯（杯里有一把小勺），苏漫面前只有一只放着叉子的蛋糕盘，没有第二个咖啡杯，也没有果汁杯。背景暖黄吊灯与邻座虚化。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch7/seg05/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "d736b822-3889-4c09-b417-69b6ef65c748",
+      "status": "accepted",
+      "createdAt": "2026-12-24T18:43:40.638Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s05-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-5852f2.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/苏漫_全身.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，85mm 定焦浅景深，低饱和。夜晚的「遇见」咖啡厅，2700K 暖黄钨丝吊灯，靠窗卡座，玻璃窗上有旧雨痕，窗外夜色虚化。近景（胸部以上）：画面左侧是参考图2的 27 岁苏漫（深棕齐下巴短发，芥末黄翻领短外套，内搭白色圆领 T 恤），她靠在椅背上、双臂抱在胸前，挑着眉看林晚，嘴唇抿着；画面右侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色纯棉圆领 T 恤外搭米色亚麻衬衫），她正对着苏漫，眼神却开始游移，嘴唇微张、说不出话；她面前的桌上放着一只白瓷咖啡杯，杯里有一把小勺。苏漫面前只有一只放着叉子的蛋糕盘，没有第二个咖啡杯，也没有果汁杯。背景暖黄吊灯与邻座虚化。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch7/seg05/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.042,
+      "costUsd": 0.0095,
+      "jobId": "41b84ef2-2d7c-4bb9-9f37-1cc050eee938",
+      "status": "pass",
+      "createdAt": "2026-12-24T18:45:33.150Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s05-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-ba4246.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch7/seg05/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.042,
+      "costUsd": 0.0095,
+      "jobId": "bd157a12-c28e-4876-862e-f7f4e98909ea",
+      "status": "pass",
+      "createdAt": "2026-12-24T18:45:33.189Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s05-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-3d3be8.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch7/seg05/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.042,
+      "costUsd": 0.0095,
+      "jobId": "c1e1114c-d022-4ed6-b45f-6ea2c2d509fd",
+      "status": "pass",
+      "createdAt": "2026-12-24T18:45:33.190Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s05-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-68c1cb.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "48e11948-c9ad-433e-969d-0f79656f69ec",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T18:43:40.611Z",
+      "finishedAt": "2026-12-24T18:44:36.730Z",
+      "durationMs": 56118
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "9acd4c4a-6e3c-4b98-be7a-f7fec529a9d0",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T18:43:40.638Z",
+      "finishedAt": "2026-12-24T18:44:38.732Z",
+      "durationMs": 58094
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "d736b822-3889-4c09-b417-69b6ef65c748",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T18:43:40.638Z",
+      "finishedAt": "2026-12-24T18:44:32.728Z",
+      "durationMs": 52090
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "41b84ef2-2d7c-4bb9-9f37-1cc050eee938",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T18:45:33.150Z",
+      "finishedAt": "2026-12-24T18:48:21.383Z",
+      "durationMs": 168232,
+      "reason": "PASS: 林晚被咖啡呛到，纸巾捂嘴、皱眉闭眼、肩头随咳嗽起伏，约3.7s后放下纸巾顺气；苏漫由惊讶转为没忍住的笑。情绪/服装/光色接首帧。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "bd157a12-c28e-4876-862e-f7f4e98909ea",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T18:45:33.189Z",
+      "finishedAt": "2026-12-24T18:48:23.385Z",
+      "durationMs": 170196,
+      "reason": "PASS(warn): 林晚连连摆手、摇头否认（约0–3.7s口型连续）；苏漫闭着嘴听完，约3.4–3.8s抱起手臂、往后靠，约4.2–4.95s开口反问。warn：后靠的幅度不大，但抱臂+反问口型到位。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "c1e1114c-d022-4ed6-b45f-6ea2c2d509fd",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T18:45:33.190Z",
+      "finishedAt": "2026-12-24T18:47:53.357Z",
+      "durationMs": 140167,
+      "reason": "PASS: 林晚先语塞，约1.0–2.6s眼神飘向苏漫身后窗玻璃上的雨痕，约2.6–3.2s垂下眼，约3.2–4.9s低头拿小勺搅杯（勺子碰杯可见）；苏漫抱臂挑眉看着。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-20261225-05-01",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T18:42:54.968Z",
+      "status": "pass",
+      "detail": "五节拍齐全；两句台词逐字对齐 ch_7.json；服装按定妆图（林晚采风、苏漫全片）；只读复用 data/storyboard_ch7.md 片段05。"
+    },
+    {
+      "id": "prompts-20261225-05-01",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T18:42:55.124Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 两句台词逐字 / 字幕表 = 台词；台词 22 字 ≤70。"
+    },
+    {
+      "id": "gate-20261225-05-u1",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T18:45:25.738Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch7/seg05/u1_f.png），林晚+苏漫定妆参考；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含无画面文字。"
+    },
+    {
+      "id": "gate-20261225-05-u2",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T18:45:25.738Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch7/seg05/u2_f.png），林晚+苏漫定妆参考；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含无画面文字；引号台词前逐字复用 voice-cast 林晚/苏漫固定声线短语。"
+    },
+    {
+      "id": "gate-20261225-05-u3",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T18:45:25.738Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch7/seg05/u3_f.png），林晚+苏漫定妆参考；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含无画面文字。"
+    },
+    {
+      "id": "clip-review-20261225-05-01",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T18:50:22.006Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS（warn：后靠幅度不大，抱臂+反问口型到位）；u3 PASS；3/3 PASS → xl-stitch。证据 data/xl/ch7/seg05/review/u{1,2,3}_sheet10.jpg、mouth25、t0/t1/t2/t3/t5；u2 另出 lin_mouth25 / su_mouth25 / tail_sheet 校口型与发言窗口。"
+    },
+    {
+      "id": "stitch-20261225-05-01",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T18:50:58.548Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24fps/h264+aac，1,942,589 B（sha256 4db4a7a7016cfea6…）；烧 2 条 ASS 字幕（5.15–8.70 / 9.20–9.95，入点按 u2 实测口型）；preview u1(2.0s)/u2a(6.6s)/u2b(9.55s)/u3(12.2s) 抽帧看过。"
+    },
+    {
+      "id": "log-20261225-05-01",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T18:52:02.502Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch7_seg05 行（$0.0315，3/3 pass，视频重试 0）；PROGRESS.md 加行 + 备注；memory/2026-12-25-004-ch7-seg05-voice-phrases.md 已记 + INDEX。"
+    },
+    {
+      "id": "verify-20261225-05-01",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T18:52:25.862Z",
+      "status": "pass",
+      "detail": "validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264+aac / cost $0.0315 / attempts 6 / 字幕 2 条）；余额差一致；u2 后靠幅度不大 warn；主画布 node-6b44e0a8；无技能改动。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch7/ch7_seg05_15s.mp4",
+    "subtitlePath": "assets/renders/ch7/ch7_seg05_15s.ass",
+    "previewPath": "assets/renders/ch7/ch7_seg05_15s_preview.png"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 28.7845,
+    "balanceAfterUsd": 28.753,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T18:52:25.862Z",
+    "note": "opentv doctor 余额差 0.0315 = attempts 合计：3 张成功首帧 ×$0.001 + 3 条视频 ×$0.0095；首帧/视频均一次成功，无失败重试。"
+  }
+}

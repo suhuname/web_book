@@ -1,0 +1,18 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:00.90,Default,,0,0,0,,{\fad(120,120)}不常。
+Dialogue: 0,0:00:01.00,0:00:04.04,Default,,0,0,0,,{\fad(120,120)}但那段时间，我几乎每天都去。
+Dialogue: 0,0:00:04.14,0:00:04.83,Default,,0,0,0,,{\fad(120,120)}为什么？
+Dialogue: 0,0:00:05.30,0:00:09.75,Default,,0,0,0,,{\fad(120,120)}他没有立刻回答，我看到他握着方向盘的手指收紧又松开。
+Dialogue: 0,0:00:10.30,0:00:12.83,Default,,0,0,0,,{\fad(120,120)}因为我知道盛远传媒在那附近。
+Dialogue: 0,0:00:12.93,0:00:14.65,Default,,0,0,0,,{\fad(120,120)}我想过可能会遇到你。

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "chapter": 7,
+  "title": "第七章 暗生情愫",
+  "openTvProjectId": "proj-e9b3000a",
+  "openTvCanvasId": "canvas-1",
+  "canvasName": "第七章 · 全章",
+  "nodeIdRule": "成片 s{SS}-final；新段 s{SS}-frame-u{K} / s{SS}-video-u{K}；参考图全章共用 ref-{key}。合并时种子段的旧 id 保留（ch7_seg02: frame-u{K} / video-u{K}）；ch7_seg01 旧试片 s01-trial-shot1 / s01-trial-h3。",
+  "seedSegment": "ch7_seg02",
+  "mergedFrom": 17,
+  "migratedAt": "2026-12-25T11:55:54.589Z",
+  "adoptedFrom": "旧分段项目合并（每段 3 首帧 + 3×5s clips，全章同一 canvas）；原分段项目已删除，备份 temp/xl-canvas-migration-20261225/backup/"
+}

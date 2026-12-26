@@ -1,0 +1,723 @@
+{
+  "schemaVersion": 1,
+  "id": "ch9_seg24",
+  "chapter": 9,
+  "segment": 24,
+  "title": "走廊上的谢谢",
+  "createdAt": "2026-12-24T21:21:30.193Z",
+  "updatedAt": "2026-12-25T19:08:37.000Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_9.json",
+    "composeFile": "data/xl/ch9/seg24/compose.md",
+    "beatsFile": "data/xl/ch9/seg24/beats.md",
+    "promptsFile": "data/xl/ch9/seg24/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "中景（走廊，林晚追上沈瑶）",
+      "camera": "固定",
+      "action": "散会后，林晚在走廊上快步追上走在前面的沈瑶，伸手轻轻叫住她；沈瑶没有回头。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "散会后，我在走廊上追上了沈瑶。",
+          "kind": "inner"
+        },
+        {
+          "speaker": "林晚",
+          "text": "沈瑶——"
+        }
+      ],
+      "subtitle": "（散会后，我在走廊上追上了沈瑶。）\n沈瑶——",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（散会后，我在走廊上追上了沈瑶。）",
+          "start": 0.35,
+          "end": 2.92
+        },
+        {
+          "speaker": "林晚",
+          "text": "沈瑶——",
+          "start": 3.48,
+          "end": 4.75
+        }
+      ],
+      "prompt": "星澜文化走廊，白天，一侧是落地窗，冷白顶光混着日光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景：散会后，林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）在走廊上快步追上走在前面的沈瑶（28 岁，高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）；沈瑶背对镜头往前走，林晚在她身后两步停下来。林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚轻声叫住她：“沈瑶——”沈瑶的脚步放慢了一点。全片一个连续镜头，镜头固定，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“散会后，我在走廊上追上了沈瑶。” 音效：安静的走廊底噪、很轻的脚步声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化走廊，白天，一侧是落地窗。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）在走廊上追上；参考图2的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）背对镜头走在前方两步处。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf",
+        "shen"
+      ],
+      "framePath": "assets/keyframes/ch9/seg24/u1_f.png",
+      "clipPath": "assets/renders/ch9/seg24/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 24 段 u1：走廊上追上沈瑶，“沈瑶——”。参考图1=林晚，参考图2=沈瑶。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户点名「把第九章里面的旁白也换成角色的内心独白」：旁白 → 人物独白（保留原人物台词语音，不覆盖）。",
+        "fix": "字幕旁白改林晚第一人称内心独白（kind=inner，画外音）；Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录；字幕同步并按实际出声时段摆放；原音轨完整保留（不降、不替换），画面沿用 v1。"
+      }
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "中景（沈瑶回头）",
+      "camera": "固定",
+      "action": "沈瑶停下脚步，回过头，表情依然是那副冷淡的样子，问：“干嘛？”林晚站在她身后，双手交握在身前。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "沈瑶回头看我。",
+          "kind": "inner"
+        },
+        {
+          "speaker": "沈瑶",
+          "text": "干嘛？"
+        }
+      ],
+      "subtitle": "（沈瑶回头看我。）\n干嘛？",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（沈瑶回头看我。）",
+          "start": 5.17,
+          "end": 6.62
+        },
+        {
+          "speaker": "沈瑶",
+          "text": "干嘛？",
+          "start": 8.06,
+          "end": 9.75
+        }
+      ],
+      "prompt": "星澜文化走廊，白天，一侧是落地窗，冷白顶光混着日光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景：沈瑶（28 岁，高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）停下脚步，回过头来，表情冷淡；画面近处是林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的侧背影，她双手交握在身前。沈瑶，清冷偏低的年轻女声，标准普通话，语速偏慢，音量偏小。沈瑶淡淡地问：“干嘛？”全片一个连续镜头，镜头固定，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“沈瑶回头看我。” 音效：安静的走廊底噪、很轻的脚步声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化走廊，白天，落地窗日光。中景：参考图1的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）停下脚步回过头，表情冷淡；近处是参考图2的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的侧背影。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "shen",
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg24/u2_f.png",
+      "clipPath": "assets/renders/ch9/seg24/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 24 段 u2：沈瑶停下回头“干嘛？”参考图1=沈瑶，参考图2=林晚（前景）。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户点名「把第九章里面的旁白也换成角色的内心独白」：旁白 → 人物独白（保留原人物台词语音，不覆盖）。",
+        "fix": "字幕旁白改林晚第一人称内心独白（kind=inner，画外音）；Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录；字幕同步并按实际出声时段摆放；原音轨完整保留（不降、不替换），画面沿用 v1。"
+      }
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（林晚）",
+      "camera": "固定，极缓慢推近",
+      "action": "林晚看着沈瑶，认真地开口：“刚才……谢谢你。”她的眼神清澈而诚恳，说完轻轻抿了抿唇。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "刚才……谢谢你。"
+        },
+        {
+          "speaker": "林晚",
+          "text": "我认真说了三个字。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "刚才……谢谢你。\n（我认真说了三个字。）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚",
+          "text": "刚才……谢谢你。",
+          "start": 10.35,
+          "end": 11.76
+        },
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（我认真说了三个字。）",
+          "start": 13.26,
+          "end": 14.52
+        }
+      ],
+      "prompt": "星澜文化走廊，白天，一侧是落地窗，冷白顶光混着日光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）看着沈瑶，神情认真而诚恳；她轻轻吸了一口气，认真地说出那三个字。林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚说：“刚才……谢谢你。”说完，她眼神清澈地注视着对方。背景是虚化的走廊和落地窗。全片一个连续镜头，镜头极缓慢推近，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“我认真说了三个字。” 音效：安静的走廊底噪、很轻的脚步声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化走廊，白天，一侧是落地窗。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）看着画外，神情认真而诚恳，眼神清澈。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg24/u3_f.png",
+      "clipPath": "assets/renders/ch9/seg24/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 24 段 u3：林晚认真地说“刚才……谢谢你。” v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户点名「把第九章里面的旁白也换成角色的内心独白」：旁白 → 人物独白（保留原人物台词语音，不覆盖）。",
+        "fix": "字幕旁白改林晚第一人称内心独白（kind=inner，画外音）；Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录；字幕同步并按实际出声时段摆放；原音轨完整保留（不降、不替换），画面沿用 v1。"
+      }
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch9/seg24/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "a249f799-3d20-440f-ac56-be5822ef289d",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:34:55.770Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s24-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-ed94ab.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/沈瑶_全身.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化走廊，白天，一侧是落地窗。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）在走廊上追上；参考图2的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）背对镜头走在前方两步处。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch9/seg24/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "ba9b4763-0bfc-473e-b9e6-07c1b0f53733",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:34:57.797Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s24-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-a4468a.jpg",
+      "referenceImages": [
+        "assets/role/沈瑶_全身.png",
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化走廊，白天，落地窗日光。中景：参考图1的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）停下脚步回过头，表情冷淡；近处是参考图2的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的侧背影。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch9/seg24/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "1a7f57c9-c5f9-4bf9-aa0a-189fde28bc8e",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:34:59.799Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s24-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-9959af.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化走廊，白天，一侧是落地窗。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）看着画外，神情认真而诚恳，眼神清澈。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch9/seg24/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "c1a10cab-f846-43b5-a656-45bf21922fd9",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:19:17.301Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s24-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-ad6ef3.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch9/seg24/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "385e8496-7b41-4df4-8fb4-e507bee30111",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:19:49.334Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s24-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-b6b3e2.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch9/seg24/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "10c69e5d-69ae-46f8-8f35-78e324087d32",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:20:01.347Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s24-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-4ae61d.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "a249f799-3d20-440f-ac56-be5822ef289d",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:34:55.770Z",
+      "finishedAt": "2026-12-24T21:35:53.831Z",
+      "durationMs": 58061
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "ba9b4763-0bfc-473e-b9e6-07c1b0f53733",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:34:57.797Z",
+      "finishedAt": "2026-12-24T21:35:43.839Z",
+      "durationMs": 46042
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "1a7f57c9-c5f9-4bf9-aa0a-189fde28bc8e",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:34:59.799Z",
+      "finishedAt": "2026-12-24T21:35:41.839Z",
+      "durationMs": 42040
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "c1a10cab-f846-43b5-a656-45bf21922fd9",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:19:17.301Z",
+      "finishedAt": "2026-12-24T22:24:07.576Z",
+      "durationMs": 290275,
+      "reason": "林晚在走廊追上沈瑶，两人一前一后，黑衬衫与米色亚麻衬衫正确。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "385e8496-7b41-4df4-8fb4-e507bee30111",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:19:49.334Z",
+      "finishedAt": "2026-12-24T22:24:23.588Z",
+      "durationMs": 274254,
+      "reason": "沈瑶停步回头“干嘛？”，林晚侧背影在前景，冷淡到位。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "10c69e5d-69ae-46f8-8f35-78e324087d32",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:20:01.347Z",
+      "finishedAt": "2026-12-24T22:24:21.586Z",
+      "durationMs": 260239,
+      "reason": "林晚近景真诚说出“刚才……谢谢你。”，眼神清澈。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch9_seg24-my22gwv5",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T21:21:30.209Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_9.json；服装按定妆图；按 ch_9.json 新拆 35 段。"
+    },
+    {
+      "id": "prompts-ch9_seg24-my22gwv5",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T21:21:30.209Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 6 行逐字命中 ch_9.json / 台词 48 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch9_seg24-my2385lh",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:41.237Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg24/u1_f.png），参考图 lin_cf+shen；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u2-ch9_seg24-my2385lh",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:41.237Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg24/u2_f.png），参考图 shen+lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u3-ch9_seg24-my2385lh",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:41.237Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg24/u3_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "clip-review-ch9_seg24-my25qhhg",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T22:52:55.683Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch9_seg24-my25s3m8",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T22:54:11.024Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac 48k stereo（2026-12-25 音频修复：保留 HappyWan 原带音轨，不另配乐）；1633984 B；烧 6 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch9_seg24-my25uxly",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T22:56:23.206Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch9_seg24 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-006-batch-ch9.md。"
+    },
+    {
+      "id": "verify-ch9_seg24-my25vdki",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T22:56:43.890Z",
+      "status": "pass",
+      "detail": "2026-12-25 音频修复后复验：validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264 + AAC 48k stereo 保留原带音轨 / cost $0.0315 / attempts 6）；余额滚动差一致；xl-stitch v7 与 xl-verify-evolve v4 已按用户纠偏更新。"
+    },
+    {
+      "id": "stitch-audio-ch9_seg24-my2s8yg5",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-25T09:23:09.028Z",
+      "status": "warn",
+      "detail": "audio-qc（xl-stitch v7，保留原带音轨）：u1 -22.7/-7.9；u2 -25.8/-6.2；u3 -22.5/-8.2；final 15s -23/-6.3（LUFS/真峰值dBFS）；⚠ 成片 integrated -23 LUFS 不在建议 -18 ~ -14（偏小）；u1 → u2 响度差 3.1 LU > 3；u2 → u3 响度差 3.3 LU > 3"
+    },
+    {
+      "id": "voice-post-ch9_seg24-20261225-01",
+      "gate": "xl-dialogue-voice-post",
+      "at": "2026-12-25T15:03:31.000Z",
+      "status": "pass",
+      "detail": "用户点名把 ch9 剩下片段旁白改人物独白；Qwen3-TTS-12Hz-0.6B-Base + 参考音克隆林晚音色补录 3 条画外独白（u: u1,u2,u3）；原音轨 0 dB 完整保留（原人物台词语音未降/未替换）；新 ASS 按实际出声时段；成片 15.000s/854x480/24fps/360帧/h264+aac；-17.8 LUFS / -2.8 dBTP；$0。详见 data/xl/ch9/seg24/voice.md。"
+    },
+    {
+      "id": "stitch-rework-ch9_seg24-20261225-01",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T15:03:31.000Z",
+      "status": "pass",
+      "detail": "v2 内心独白版：data/xl/ch9/seg24/concat.mp4（无字幕基片）+ 新 ASS + 新混音（原音轨 0 dB + 3 条 TTS 于空档 adelay，amix normalize=0，alimiter limit=0.84 level=0，post 1.9dB）；15.000s/854x480/24fps/h264+aac 192k。"
+    },
+    {
+      "id": "voice-post-ch9_seg24-20261225-02",
+      "gate": "xl-dialogue-voice-post",
+      "at": "2026-12-25T15:41:48.000Z",
+      "status": "pass",
+      "detail": "用户要求把第九章去掉背景音乐。无对白 unit（无）HPSS 只留 percussive + seg02 提取纯底噪床；有对白 unit（u1,u2,u3）htdemucs vocals stem + 底噪床；TTS 独白干声与字幕不变；成片 15.000s/854x480/24fps/360帧/h264+aac；-17.9 LUFS / -3.7 dBTP；ASR 命中；$0。详见 data/xl/ch9/seg24/voice.md。"
+    },
+    {
+      "id": "stitch-rework-ch9_seg24-20261225-02",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T15:41:48.000Z",
+      "status": "pass",
+      "detail": "v3 去背景音乐版：data/xl/ch9/seg24/concat.mp4 + 原 ASS + 新混音（bed: 无对白 P-only+amb / 有对白 demucs vocals+amb；TTS 各 −21.5 LUFS；amix normalize=0；post 1.9 dB；alimiter limit=0.84:level=0）；15.000s/854x480/24fps/360 帧/h264+aac 192k；备份 data/xl/ch9/seg24/_backup_v2/。"
+    },
+    {
+      "id": "voice-post-ch9_seg24-20261226-01",
+      "gate": "xl-dialogue-voice-post",
+      "at": "2026-12-25T19:08:37.000Z",
+      "status": "pass",
+      "detail": "v4 返工（用户：14 条独白音色偏离需重新生成 + 独白字幕加（））：本段独白字幕 3 条加全角括号；重录 2 条（u2,u3）：Qwen3-TTS 0.6B 克隆 + CAM++ 说话人相似度择优（sim_ref u2=0.526, u3=0.64）；原音轨/去音乐净底床不变；画面沿用 v1；成片 15.000s/854x480/24fps/360帧/h264+aac；-17.8 LUFS / -3.7 dBTP；$0。详见 data/xl/ch9/seg24/voice.md。"
+    },
+    {
+      "id": "stitch-rework-ch9_seg24-20261226-01",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T19:08:37.000Z",
+      "status": "pass",
+      "detail": "v4：从 data/xl/ch9/seg24/concat.mp4 + 新 ASS（独白行（））+ 净底床（3 条 TTS，逐条 −21.5 LUFS，amix normalize=0，post 1.9 dB，alimiter limit=0.84:level=0）重编码；15.000s/854x480/24fps/h264+aac 192k；备份 data/xl/ch9/seg24/_backup_v3/。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch9/ch9_seg24_15s.mp4",
+    "subtitlePath": "assets/renders/ch9/ch9_seg24_15s.ass",
+    "previewPath": "assets/renders/ch9/ch9_seg24_15s_preview.png",
+    "voiceNotes": "data/xl/ch9/seg24/voice.md",
+    "originalBackup": "data/xl/ch9/seg24/_backup_v1/ch9_seg24_15s.v1.mp4"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 26.816,
+    "balanceAfterUsd": 26.7845,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T22:56:43.890Z",
+    "note": "ch9 批次滚动余额：期初 $27.554（opentv doctor 2026-12-25 05:13 实测）→ 程昱商务定妆 $0.001 → 27.553；本段按 attempts 合计滚动扣减。批次末 opentv doctor 实测 $26.437，较滚动值 $26.438 差 $0.001（余额仅 3 位小数显示取整；见 data/xl/ch9/BATCH_REPORT.md）。"
+  },
+  "rework": {
+    "by": "user",
+    "at": "2026-12-25T15:03:31.000Z",
+    "request": "把第九章里面的旁白也换成角色的内心独白",
+    "scope": "只做 ch9_seg24；字幕旁白 → 林晚第一人称内心独白（kind=inner，画外音）；原人物台词语音与音轨完整保留（原音轨 0 dB 不降、不替换，TTS 只放在无对白的空档）；画面/首帧/raw clips 沿用 v1，不重生成；Qwen3-TTS 0.6B 克隆林晚音色后期补录；重烧 ASS 并重出 15s 成片。",
+    "v1Archive": "data/xl/ch9/seg24/_backup_v1/（beats/prompts/compose/gate/review/verify/workorder/ASS/成片）",
+    "rules": "2026-12-25 晚新规：旁白改主视角第一人称内心独白；固定声线画外音、嘴唇闭合不对口型；声音只写人物说话声+音效、无 BGM；不得覆盖/压过原人物台词语音。",
+    "v4": {
+      "by": "user",
+      "at": "2026-12-25T19:08:37.000Z",
+      "request": "图中 14 条独白音色偏离严重需重新生成；内心独白字幕用（）括起来，与人物实际说话区分",
+      "scope": "只做 ch9（本段 ch9_seg24）：(1) 字幕层所有内心独白加全角括号（76 配音 + 10 未配音文本）；(2) 本段 u2,u3 条独白重生成 TTS 并替换（CAM++ 择优）；画面/首帧/raw clips 沿用 v1；不花钱（$0）。",
+      "backup": "data/xl/ch9/seg24/_backup_v3/"
+    }
+  },
+  "voicePatch": {
+    "kind": "post-production-tts",
+    "requestedBy": "user",
+    "at": "2026-12-25T15:03:31.000Z",
+    "engine": "Qwen3-TTS-12Hz-0.6B-Base (local, CUDA bfloat16, sdpa; qwen_webui :7862 /_tts)",
+    "costUsd": 0,
+    "notes": "data/xl/ch9/seg24/voice.md",
+    "voiceDir": "assets/renders/ch9/seg24/voice",
+    "reference": {
+      "audio": "assets/renders/ch9/by_segment/12月25日 (1).mp3",
+      "audioSec": 2.952,
+      "text": "没有，就是……不太擅长这种集体活动。"
+    },
+    "originalBackup": "data/xl/ch9/seg24/_backup_v1/ch9_seg24_15s.v1.mp4",
+    "changed": [
+      "text/subtitles: third-person narration lines -> 林晚 first-person inner monologue (kind=inner); multi-line narration merged into one TTS line per unit",
+      "audio: added Qwen3-TTS cloned inner monologue lines into narration slots; ORIGINAL AUDIO TRACK KEPT UNTOUCHED at 0 dB (all original character dialogue/ambient preserved, no volume reduction, no replacement)",
+      "video: re-rendered from data/xl/ch9/seg24/concat.mp4 with new ASS; picture content unchanged but stream re-encoded",
+      "audio v3: background music removed (speech-free units HPSS P-only+ambience; dialogue units htdemucs vocals+ambience); TTS/picture unchanged"
+    ],
+    "voiceTimingsSec": {
+      "u1": [
+        0.35,
+        2.79
+      ],
+      "u2": [
+        5.17,
+        6.54
+      ],
+      "u3": [
+        13.26,
+        14.45
+      ]
+    },
+    "subtitleTimingsSec": {
+      "u1": [
+        0.35,
+        2.92
+      ],
+      "u2": [
+        5.17,
+        6.67
+      ],
+      "u3": [
+        13.26,
+        14.58
+      ]
+    },
+    "voiceGainsDb": {
+      "u1": 2.3,
+      "u2": 7.9,
+      "u3": -0.4,
+      "bed": 0,
+      "post": 1.9,
+      "limiter": 0.84
+    },
+    "loudness": {
+      "integratedLufs": -17.8,
+      "truePeakDbtp": -3.7
+    },
+    "video": {
+      "durationSec": 15.0,
+      "width": 854,
+      "height": 480,
+      "fps": 24,
+      "frames": 360,
+      "audio": "aac 48000 Hz stereo 192 kbps",
+      "sizeBytes": 1750337
+    },
+    "finalSha256": "714f2d0ac1c813581ca465fbb683279ff50aaca8edb98d72e8d9a9966574c53a",
+    "files": {
+      "u1": "assets/renders/ch9/seg24/voice/u1_linwan_inner.wav",
+      "u2": "assets/renders/ch9/seg24/voice/u2_linwan_inner.wav",
+      "u3": "assets/renders/ch9/seg24/voice/u3_linwan_inner.wav"
+    },
+    "asr": {
+      "engine": "faster-whisper small (zh, CPU)",
+      "text": "散会后我在走廊上追上了沈爻沈爻沈爻回头看我干吗刚才谢谢你我认真说了三个字",
+      "expected": "散会后，我在走廊上追上了沈瑶。 沈瑶—— 沈瑶回头看我。 干嘛？ 刚才……谢谢你。 我认真说了三个字。",
+      "note": "全片 ASR 回读；同音字需归一后核对；原人物台词应原样出现（原音轨未改）。"
+    },
+    "musicRemoval": {
+      "at": "2026-12-25T15:41:48.000Z",
+      "requestedBy": "user",
+      "request": "把第九章的背景音乐也去了",
+      "method": "逐 unit 5s 48k stereo：无对白 unit 用 librosa HPSS (n_fft=2048/hop=512/margin=3.0) 只留 percussive（丢 H 与 residual），增益 min(0.0075/rms, 0.22/peak)，叠纯底噪床（seg02 u1 提取的 HPSS P+0.30residual 无谐波，rms 0.0035）；有对白 unit 用 htdemucs vocals stem（对白在 vocals、音乐进 other）+ 同底噪床；TTS 独白干声各自 −21.5 LUFS；amix normalize=0；post 到 −17.8 LUFS；alimiter limit=0.84:level=0；从 concat.mp4 + 原 ASS 重编码。",
+      "evidence": "v1 原轨频谱（每 unit）有稳定水平谐波线；处理后无对白 unit 只余瞬态+噪声；有对白 unit vocals stem ASR 逐字得到原对白（含 HappyWan 原带里工作单未列的对白）；成片 ASR 文案命中。",
+      "sha256Before": "464679596fbfe22b4c126336280aa6c8c5b4758482ee05dc8e3b9c79d5240f3d",
+      "sha256After": "4fba7712b2d3138c27b2894b375815536108b3ad1f5f5579705a5f44fec2d061",
+      "savedAs": "v3(monologue+clean)",
+      "backup": "data/xl/ch9/seg24/_backup_v2/",
+      "metrics": {
+        "integratedLufs": -17.9,
+        "truePeakDbtp": -3.7,
+        "durationSec": 15.0,
+        "sizeBytes": 1745910
+      },
+      "voiceGainsDb": {
+        "u1": 2.3,
+        "u2": 2.5,
+        "u3": 1.5,
+        "bed": 0,
+        "post": 1.9,
+        "limiter": 0.84
+      },
+      "units": [
+        {
+          "unit": "u1",
+          "mode": "demucs-vocals+amb",
+          "hasSpeech": true
+        },
+        {
+          "unit": "u2",
+          "mode": "demucs-vocals+amb",
+          "hasSpeech": true
+        },
+        {
+          "unit": "u3",
+          "mode": "demucs-vocals+amb",
+          "hasSpeech": true
+        }
+      ],
+      "asr": "散会后我在走廊上追上了沈瑶沈瑶沈瑶回头看我干吗刚才谢谢你我认真说了三个字"
+    },
+    "subtitleParens": {
+      "at": "2026-12-25T19:08:37.000Z",
+      "requestedBy": "user",
+      "rule": "字幕显示层：内心独白（kind=inner，含 10 条未配音的纯文本独白）用全角括号（…）包住；对白、手机消息不加括号。dialogues[].text 与 prompt 引号原文仍不带括号。",
+      "scope": "ch9 全章 seg01–seg35，共 86 条独白字幕（76 条配音 + 10 条未配音文本）",
+      "note": "旧 v2 已完成段按用户 2026-12-26 要求回改；params 不加 subtitleConvention 标记（ch9 有手机消息字幕（消息）而无 kind=message，v2 强检会误报）。"
+    },
+    "innerRegen": {
+      "at": "2026-12-25T19:08:37.000Z",
+      "requestedBy": "user",
+      "request": "图中 14 条独白音色偏离严重需重新生成；内心独白字幕用（）括起来，与人物实际说话区分",
+      "method": "Qwen3-TTS-12Hz-0.6B-Base (local, CUDA bfloat16, 参考音 12月25日 (1).mp3 + ref_text) 每条重生成多候选；用 CAM++（IndexTTS-2 自带 campplus_cn_common.bin）说话人余弦相似度对参考音 + 5 条 ch9 原声林晚对白打分，选最像且时长落在空档内的候选；−45 dBFS 首尾静音修剪（±25 ms）/ 10 ms 淡入淡出同 v2；逐条 −21.5 LUFS；$0。",
+      "scorer": {
+        "model": "CAM++ campplus_cn_common.bin (192-dim)",
+        "refSimBefore": "old wav sim to reference",
+        "refSimAfter": "new wav sim to reference"
+      },
+      "units": {
+        "seg24_u2": {
+          "unit": "u2",
+          "text": "沈瑶回头看我。",
+          "candidate": 11,
+          "nCandidates": 14,
+          "nFit": 11,
+          "simRefBefore": 0.162,
+          "simRefAfter": 0.526,
+          "simV1MeanAfter": 0.548,
+          "durBefore": 1.375,
+          "durAfter": 1.325,
+          "startBefore": 5.17,
+          "startAfter": 5.17,
+          "endBefore": 6.67,
+          "endAfter": 6.5,
+          "subEndAfter": 6.62
+        },
+        "seg24_u3": {
+          "unit": "u3",
+          "text": "我认真说了三个字。",
+          "candidate": 2,
+          "nCandidates": 6,
+          "nFit": 6,
+          "simRefBefore": 0.671,
+          "simRefAfter": 0.64,
+          "simV1MeanAfter": 0.506,
+          "durBefore": 1.187,
+          "durAfter": 1.13,
+          "startBefore": 13.26,
+          "startAfter": 13.26,
+          "endBefore": 14.58,
+          "endAfter": 14.39,
+          "subEndAfter": 14.52
+        }
+      },
+      "backup": "data/xl/ch9/seg24/_backup_v3/"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+﻿# xl-production-log 经验记忆索引
+
+| 编号 | 标题 | 标签 | 摘要 |
+|---|---|---|---|
+| 2026-12-25-001 | ch7 片段 02 HappyWan Lite 480P 试点 | ch7 / happywan-lite / 试点 | 3×5s 成功；$0.042；u2 转头被拒→加强「不转头」prompt 重试 1 次过；u1 字幕按实际开口时间 2.80–4.80s 对齐 |
+| 2026-12-25-002 | ch7 片段 03《天天给你买咖啡？》HappyWan Lite 480P | ch7 / happywan-lite / 双人同框 | 3/3 pass，$0.0325；u3 首帧多一只杯→写死「只有一只咖啡杯」重做 v2；字幕 0.30–4.75 / 5.45–9.05 |
+| 2026-12-25-003 | ch7 片段 04《他在追你啊》快速流水线首次实测 | ch7 / happywan-lite / 快速流水线 | 02:24:23→02:31:30=7分06秒；3/3 PASS，$0.0315；逐单元过闸立刻提交 video 省2.5分钟；u3拍桌warn |
+| 2026-12-25-004 | ch7 片段 05《他是老板》首次声线短语进 prompt | ch7 / happywan-lite / 声线软约束 | 3/3 PASS，$0.0315；u2 后靠幅度小 warn；voice-cast 固定声线短语逐字进 u2 prompt；字幕 5.15–8.70 / 9.20–9.95；主画布 node-6b44e0a8 |
+| 2026-12-25-005 | 批量 ch7 06–18 + ch8 01–25（38 段）| ch7 / ch8 / happywan-lite / 批量流水线 | 38 段全 PASS，$1.197；新定妆 林晚居家/白裙 $0.002；首帧偶发 no-charge error 降至并发3重试成功；视频 u1 content_policy 未扣费失败1次→自动重试成功；字幕用 subtitleTimings；主画布 +38 节点 |
+| 2026-12-25-006 | 第九章 01–35（35 段）| ch9 / happywan-lite / subtitle-only 静音 / 返工 | 35 段全 PASS，$1.115 + 程昱商务定妆 $0.001；首次 -an 静音成片（**后被 007 纠偏**）；seg09 u2 手部特写 3 次 content_policy → 改面部近景成功（需同步 canvas node prompt）；seg23 u3 顾深服装不符 → 双人近景重做（补 gu_office ref 边）；4 条轻 warn；主画布 +35 节点 |
+| 2026-12-25-007 | 第九章全章音频修复（subtitle-only ≠ 静音） | ch9 / audio-fix / subtitle-only / xl-stitch v7 | 用户「只是不要环境背景音乐，不是要静音」；35/35 用原 raw 重拼保留 HappyWan AAC（人声+环境），$0；静音版留档 `_backup_silent_v1/`；35× validate+verify PASS；audio-qc 35 warn（偏轻/跳，未归一化）；xl-stitch v7 / verify-evolve v4 纠偏 |
+| 2026-12-25-008 | ch10 片段 01《有什么不一样了》新规首段（内心独白 + 音效） | ch10 / happywan-lite / inner-monologue / 首段 | 3/3 PASS，$0.041；新规首段：林晚第一人称内心独白写进 prompt + 音效，无 BGM，保留 AAC；v1 u1 嘴唇随独白张合 → prompt 强化闭唇 v2 PASS（warn 目光落杯略弱）；STT 逐字命中 / final 15.000s / s01-final 章节画布 |
+| 2026-12-25-009 | ch10 片段 02《那天是个周末》茶水间对白 + 手机滑落 | ch10 / happywan-lite / 首帧返工 | 3/3 PASS，$0.0325；u3 首帧 v1 手机在手里 → v2「双手空着+手机离袋半空下落」accepted；2 条林晚内心独白 + 林晚/顾深对白逐字；STT+RMS 校字幕；final 15.000s + AAC，audio-qc final −19.4 LUFS warn；s02-final 章节画布 |
+| 2026-12-25-010 | ch8_seg01《余温》v2 旧段按新规试做（旁白改林晚第一人称内心独白） | ch8 / happywan-lite / inner-monologue / 旧段回改 | 3/3 PASS，累计 $0.06 用满 hardCap；4 条独白 + 1 条对白逐字；并发 429 tier_limit_exceeded 未扣费 → 串行重试成功；STT 命中（同音复听正字）；warn：u1/u3 自然唇动非对口型、响度差 4.4 LU；字幕 5 条二次校准；s01-final v2 |
+| 2026-12-25-011 | ch11 片段 01《迟迟没有迈出脚步》第十一章首段 + 内心独白声线回炉 v2 | ch11 / happywan-lite / inner-echo / v2 回炉 | 3/3 PASS，$0.06 用满 hardCap；v1 生成后碰 22:05「内心独白声线」新规 → prompt 补 voice-cast 原句 + 同步 canvas 节点 + 重跑 v2（首帧复用）；warn：回音/混响尾音无可测差异、u1→u2 响度差 3.5 LU；第十一章新建章节画布 proj-e2eaf005 |
+| 2026-12-25-012 | ch11 片段 02《早啊，林晚》内心独白声线新规首试 + content_policy 改温和措辞 | ch11 / happywan-lite / inner-echo / content-policy | 3/3 PASS，$0.0305（首帧 .002+视频 .0285；失败未扣费）；u2 内心独白新声线原句首试：content_policy×2→改温和同义措辞+同步 canvas→第3次成功；u2 回音听感 warn；audio-qc final −18.7 warn；字幕 6 条（修正 u2 全局秒）；s02-final |
+| 2026-12-25-013 | ch11_seg03《茶水间的那声早》顾深浅灰衬衫新定妆 + u1 content_policy 温和改词 | ch11 / happywan-lite / role-lock / content-policy | 3/3 PASS，$0.0315（+定妆 $0.001 另记）；新定妆浅灰衬衫（ref-gu_lightgray）；u1 视频 content_policy×1→pass（$0）→改温和同义措辞+同步 canvas；warn：回音听感、final −18.7 LUFS、响度差 3.6/3.7 LU；字幕 5 条；s03-final |
+| 2026-12-25-014 | ch11 seg04–23 批量 20 段（60 units） | ch11 / happywan-lite / batch / inner-echo | 见 data/xl/ch11/BATCH_REPORT.md |
+| 2026-12-26-015 | ch12 seg01–05 首批 5 段（15 units） | ch12 / happywan-lite / batch / v2 / STT | 5/5 verified，$0.1585；v2 独白括号；STT 校时修正 seg02 u2 顺序；content_policy 后简化中性 prompt→seg03 u1 重设镜头+减负删 1 条独白；audio-qc 5 段 warn 偏轻 |
+| 2026-12-26-016 | ch12 seg06–27 续段批量 22 段（66 units） | ch12 / happywan-lite / batch / content_policy / 重设镜头 / STT | 22/22 verified，$0.694；首轮 19 条 content_policy → 简化中性 16 条过 + 2 条重设镜头 v2、1 条第3次过；STT 重排 06u1、6 条保留初排；audio-qc seg22 loudnorm 修复 |
+| 2026-12-26-017 | ch99_seg01 非章节测试·林晚《白裙独舞》15s | 非章节 / 林晚 / 跳舞 / 尾帧交接 / happywan-lite | 3/3 PASS verified，$0.04；16:9 480p 15.000s；白裙旧剧场追光，同镜连续独舞，u1 推近裁手脚→v2 固定机位+更宽首帧；尾帧交接零跳接；无台词，仅片名条；audio-qc −33.3 LUFS warn |
+| 2026-12-26-018 | ch13 seg01–05 首批 5 段（15 units） | ch13 / happywan-lite / 新典礼定妆 / STT / 缺声回炉 | 5/5 verified，$0.186（+定妆$0.002）；新定妆林晚深蓝礼服+顾深深灰西装；content_policy 8 次后简化中性 prompt、seg03 u2 减负删 1 条独白；STT/RMS 发现 3 条成功 clip 缺内心独白声→reject→强化「清晰可闻」prompt 重试成功；seg05 u2 实际顺序对白→独白已同步 |
+| 2026-12-26-019 | ch14_seg01 u3 用户点名 v5 局部返工（unit 级 subtitleConvention 覆盖） | ch14 / happywan-lite / v5 / STT / 并发 / validator | 同段 v3 + u3 v5：消息/旁白只字幕不念，STT VAD 0 段语音；attempt2 并发截断 prompt 误生成 $0.0095 记 failed；attempt3 成功；成片重拼 15s，$0.0505，verified；xl-verify-evolve v13 加 unit 级覆盖 |
+| 2026-12-26-020 | ch14 seg02–06 v5 新规首批 5 段（旁白只字幕不念） | ch14 / happywan-lite / v5 / STT / 画布 | 5/5 verified，$0.167（含首帧与作废旧 clip）；prompt 去旁白原文/声线；12 条 spoken 全中、旁白 0 人声；STT 校时+raised；3 条长字幕 \N 换行修转义并重烧；seg03 u3 fetch failed $0→第2次成功 |
+| 2026-12-27-021 | ch14 seg07–11 v5b 后五段（双拒收重试、inner 听感保留项） | ch14 / happywan-lite / v5 / 拒收重试 / STT / 对账 | 5/5 verified，$0.1765（15首帧$.015 + 17视频attempt$.1615）；17付费生成15采用+2拒收（seg08u1音频过载、seg11u3缺inner人声）各重试1次$.0095；spoken全中、narration 0人声、inner硬项过但更响且无专业听审证据；10 audio warn；余额差.1615 matched=false；回挂画布 |

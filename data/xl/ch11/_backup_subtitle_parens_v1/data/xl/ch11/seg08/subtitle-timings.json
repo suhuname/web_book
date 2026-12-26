@@ -1,0 +1,33 @@
+[
+  {
+    "speaker": "林晚·内心独白",
+    "text": "我想起他蹲在我面前的样子，想起他说怕吓到我。",
+    "start": 0.3,
+    "end": 2.43
+  },
+  {
+    "speaker": "林晚·内心独白",
+    "text": "他找了我三年，每天一杯不加糖的拿铁，从不越界。",
+    "start": 2.53,
+    "end": 4.66
+  },
+  {
+    "speaker": "林晚·内心独白",
+    "text": "我有什么资格生气？",
+    "start": 5.3,
+    "end": 6.68
+  },
+  {
+    "speaker": "林晚（消息）",
+    "text": "我不生气了。就是……不知道该怎么面对他。",
+    "start": 6.78,
+    "end": 9.65,
+    "kind": "message",
+    "sender": "林晚",
+    "render": true,
+    "style": "Message",
+    "displayText": "林晚：我不生气了。就是……不知道该怎么面对他。",
+    "displayStart": 6.78,
+    "displayEnd": 10.0
+  }
+]

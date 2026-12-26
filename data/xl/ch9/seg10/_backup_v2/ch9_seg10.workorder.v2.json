@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 1,
+  "id": "ch9_seg10",
+  "chapter": 9,
+  "segment": 10,
+  "title": "镜子里的自己",
+  "createdAt": "2026-12-24T21:21:25.410Z",
+  "updatedAt": "2026-12-25T15:03:31.000Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_9.json",
+    "composeFile": "data/xl/ch9/seg10/compose.md",
+    "beatsFile": "data/xl/ch9/seg10/beats.md",
+    "promptsFile": "data/xl/ch9/seg10/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "中景（林晚走到洗手台前）",
+      "camera": "固定",
+      "action": "林晚从隔间里走出来，缓步走到洗手台前，双手撑住台面，抬起头望向镜子里的自己。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "我走出隔间，在洗手台前站了很久，看着镜子里的自己。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "我走出隔间，在洗手台前站了很久，看着镜子里的自己。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "我走出隔间，在洗手台前站了很久，看着镜子里的自己。",
+          "start": 0.35,
+          "end": 4.88
+        }
+      ],
+      "prompt": "星澜文化女洗手间洗手台前，白天，冷白灯光，浅灰瓷砖和一面大镜子，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）从隔间里缓缓走出来，走到洗手台前，双手撑住台面，抬起头，望着镜子里的自己；她的背影单薄，动作有些迟缓。台面边放着水龙头和洗手液瓶。全片一个连续镜头，镜头固定，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“我走出隔间，在洗手台前站了很久，看着镜子里的自己。” 音效：洗手间里很轻的水声、空旷的瓷砖回响、细微的呼吸声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化女洗手间洗手台前，白天，冷白灯光，浅灰瓷砖。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在洗手台前，双手撑住台面，抬起头看着前方的镜子，露出侧面与背影。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg10/u1_f.png",
+      "clipPath": "assets/renders/ch9/seg10/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 10 段 u1：从隔间走到洗手台，望着镜子里的自己。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户点名「把第九章里面的旁白也换成角色的内心独白」：旁白 → 人物独白（保留原人物台词语音，不覆盖）。",
+        "fix": "字幕旁白改林晚第一人称内心独白（kind=inner，画外音）；Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录；字幕同步并按实际出声时段摆放；原音轨完整保留（不降、不替换），画面沿用 v1。"
+      }
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "近景（林晚的脸，镜前）",
+      "camera": "固定，极缓慢推近",
+      "action": "镜头正对洗手台前的林晚：她脸色苍白，眼眶发红，望着镜子里的自己，深吸了几口气。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "脸色苍白，眼眶发红。我深吸了几口气，",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "脸色苍白，眼眶发红。我深吸了几口气，",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "脸色苍白，眼眶发红。我深吸了几口气，",
+          "start": 5.19,
+          "end": 9.99
+        }
+      ],
+      "prompt": "星澜文化女洗手间洗手台前，白天，冷白灯光，浅灰瓷砖和一面大镜子，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在洗手台前，脸正对着前方，脸色苍白，眼眶发红，眼里还带着没散去的惊惶；她望着镜子里的自己，深吸了几口气，胸口轻轻起伏。背景是虚化的浅灰瓷砖。全片一个连续镜头，镜头极缓慢推近，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“脸色苍白，眼眶发红。我深吸了几口气，” 音效：洗手间里很轻的水声、空旷的瓷砖回响、细微的呼吸声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化女洗手间洗手台前，白天，冷白灯光。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）正对着前方，脸色苍白，眼眶发红，深呼吸，神情疲惫而克制。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg10/u2_f.png",
+      "clipPath": "assets/renders/ch9/seg10/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 10 段 u2：脸色苍白，眼眶发红，深吸几口气。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户点名「把第九章里面的旁白也换成角色的内心独白」：旁白 → 人物独白（保留原人物台词语音，不覆盖）。",
+        "fix": "字幕旁白改林晚第一人称内心独白（kind=inner，画外音）；Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录；字幕同步并按实际出声时段摆放；原音轨完整保留（不降、不替换），画面沿用 v1。"
+      }
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "特写（水龙头下的手）",
+      "camera": "固定",
+      "action": "冷水从水龙头流下，林晚用力攥紧双手，指节发白，微微的颤抖慢慢停住；她抬起眼，眼神定了下来。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "努力让我的手不再发抖。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "努力让我的手不再发抖。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "努力让我的手不再发抖。",
+          "start": 10.35,
+          "end": 11.86
+        }
+      ],
+      "prompt": "星澜文化女洗手间洗手台前，白天，冷白灯光，浅灰瓷砖和一面大镜子，低饱和，35mm 胶片质感，浅景深，都市电影实拍。特写：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的双手在水龙头下交握着，冷水从指缝间流过；她用力攥紧，指节泛白，那细微的颤抖一点一点停住。画面带入一点她的下巴与眼神，她抬起眼，目光慢慢定下来。全片一个连续镜头，镜头固定，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“努力让我的手不再发抖。” 音效：洗手间里很轻的水声、空旷的瓷砖回响、细微的呼吸声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化女洗手间洗手台前，白天，冷白灯光。特写：参考图1的 28 岁林晚的双手在水龙头下交握，水流过泛白的指节，颤抖将停，画面边缘可见她的下巴和坚定的眼神。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg10/u3_f.png",
+      "clipPath": "assets/renders/ch9/seg10/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 10 段 u3：冷水下，努力让手不再发抖。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户点名「把第九章里面的旁白也换成角色的内心独白」：旁白 → 人物独白（保留原人物台词语音，不覆盖）。",
+        "fix": "字幕旁白改林晚第一人称内心独白（kind=inner，画外音）；Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录；字幕同步并按实际出声时段摆放；原音轨完整保留（不降、不替换），画面沿用 v1。"
+      }
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch9/seg10/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "4e1ca7df-8cbb-48b4-ad79-aa9e9c9aa762",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:27:11.336Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s10-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-8a569c.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化女洗手间洗手台前，白天，冷白灯光，浅灰瓷砖。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在洗手台前，双手撑住台面，抬起头看着前方的镜子，露出侧面与背影。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch9/seg10/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "6d44e99d-e8b1-469b-9cc1-5158e552d8bc",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:27:37.355Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s10-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-8c0247.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化女洗手间洗手台前，白天，冷白灯光。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）正对着前方，脸色苍白，眼眶发红，深呼吸，神情疲惫而克制。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch9/seg10/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "8e32bc2e-b39d-4193-bd3f-c5f306497398",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:27:37.374Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s10-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-794114.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化女洗手间洗手台前，白天，冷白灯光。特写：参考图1的 28 岁林晚的双手在水龙头下交握，水流过泛白的指节，颤抖将停，画面边缘可见她的下巴和坚定的眼神。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch9/seg10/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "dc4079eb-b5f9-40fb-a9c5-de53e9fb2672",
+      "status": "pass",
+      "createdAt": "2026-12-24T21:54:35.898Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s10-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-703831.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch9/seg10/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "81451bb0-0275-4bbc-b128-302f31ac9b11",
+      "status": "pass",
+      "createdAt": "2026-12-24T21:55:35.798Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s10-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-bba7da.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch9/seg10/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "cec4bf19-0f27-44a0-a29e-8f0efa85e832",
+      "status": "pass",
+      "createdAt": "2026-12-24T21:56:09.995Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s10-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-ba91b4.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "4e1ca7df-8cbb-48b4-ad79-aa9e9c9aa762",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:27:11.336Z",
+      "finishedAt": "2026-12-24T21:28:07.381Z",
+      "durationMs": 56045
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "6d44e99d-e8b1-469b-9cc1-5158e552d8bc",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:27:37.355Z",
+      "finishedAt": "2026-12-24T21:28:31.402Z",
+      "durationMs": 54047
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "8e32bc2e-b39d-4193-bd3f-c5f306497398",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:27:37.374Z",
+      "finishedAt": "2026-12-24T21:28:31.419Z",
+      "durationMs": 54045
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "dc4079eb-b5f9-40fb-a9c5-de53e9fb2672",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T21:54:35.898Z",
+      "finishedAt": "2026-12-24T21:58:44.142Z",
+      "durationMs": 248244,
+      "reason": "镜前：林晚从隔间走到洗手台，镜中倒影同脸，画面构图成立。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "81451bb0-0275-4bbc-b128-302f31ac9b11",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T21:55:35.798Z",
+      "finishedAt": "2026-12-24T21:59:09.972Z",
+      "durationMs": 214174,
+      "reason": "正面近景脸色苍白、眼眶红，深吸气，苍白疲惫感可读。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "cec4bf19-0f27-44a0-a29e-8f0efa85e832",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T21:56:09.995Z",
+      "finishedAt": "2026-12-24T21:59:40.200Z",
+      "durationMs": 210205,
+      "reason": "水龙头下交握双手、握紧又松，抬眼定神；“手不再发抖”的意图可读。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch9_seg10-my22gt6c",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T21:21:25.428Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_9.json；服装按定妆图；按 ch_9.json 新拆 35 段。"
+    },
+    {
+      "id": "prompts-ch9_seg10-my22gt6c",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T21:21:25.428Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 3 行逐字命中 ch_9.json / 台词 51 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch9_seg10-my2383dz",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:38.375Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg10/u1_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u2-ch9_seg10-my2383dz",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:38.375Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg10/u2_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u3-ch9_seg10-my2383dz",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:38.375Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg10/u3_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "clip-review-ch9_seg10-my25qgru",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T22:52:54.761Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch9_seg10-my25r9kz",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T22:53:32.099Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac 48k stereo（2026-12-25 音频修复：保留 HappyWan 原带音轨，不另配乐）；1419775 B；烧 3 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch9_seg10-my25uwvv",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T22:56:22.267Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch9_seg10 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-006-batch-ch9.md。"
+    },
+    {
+      "id": "verify-ch9_seg10-my25v6w8",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T22:56:35.240Z",
+      "status": "pass",
+      "detail": "2026-12-25 音频修复后复验：validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264 + AAC 48k stereo 保留原带音轨 / cost $0.0315 / attempts 6）；余额滚动差一致；xl-stitch v7 与 xl-verify-evolve v4 已按用户纠偏更新。"
+    },
+    {
+      "id": "stitch-audio-ch9_seg10-my2s8yg5",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-25T09:23:09.028Z",
+      "status": "warn",
+      "detail": "audio-qc（xl-stitch v7，保留原带音轨）：u1 -26.7/-11.6；u2 -26.1/-12.2；u3 -26.4/-12.3；final 15s -26.5/-11.7（LUFS/真峰值dBFS）；⚠ 成片 integrated -26.5 LUFS 不在建议 -18 ~ -14（偏小）"
+    },
+    {
+      "id": "voice-post-ch9_seg10-20261225-01",
+      "gate": "xl-dialogue-voice-post",
+      "at": "2026-12-25T15:03:31.000Z",
+      "status": "pass",
+      "detail": "用户点名把 ch9 剩下片段旁白改人物独白；Qwen3-TTS-12Hz-0.6B-Base + 参考音克隆林晚音色补录 3 条画外独白（u: u1,u2,u3）；原音轨 0 dB 完整保留（原人物台词语音未降/未替换）；新 ASS 按实际出声时段；成片 15.000s/854x480/24fps/360帧/h264+aac；-17.8 LUFS / -2.6 dBTP；$0。详见 data/xl/ch9/seg10/voice.md。"
+    },
+    {
+      "id": "stitch-rework-ch9_seg10-20261225-01",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T15:03:31.000Z",
+      "status": "pass",
+      "detail": "v2 内心独白版：data/xl/ch9/seg10/concat.mp4（无字幕基片）+ 新 ASS + 新混音（原音轨 0 dB + 3 条 TTS 于空档 adelay，amix normalize=0，alimiter limit=0.84 level=0，post 1.9dB）；15.000s/854x480/24fps/h264+aac 192k。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch9/ch9_seg10_15s.mp4",
+    "subtitlePath": "assets/renders/ch9/ch9_seg10_15s.ass",
+    "previewPath": "assets/renders/ch9/ch9_seg10_15s_preview.png",
+    "voiceNotes": "data/xl/ch9/seg10/voice.md",
+    "originalBackup": "data/xl/ch9/seg10/_backup_v1/ch9_seg10_15s.v1.mp4"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 27.2675,
+    "balanceAfterUsd": 27.236,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T22:56:35.240Z",
+    "note": "ch9 批次滚动余额：期初 $27.554（opentv doctor 2026-12-25 05:13 实测）→ 程昱商务定妆 $0.001 → 27.553；本段按 attempts 合计滚动扣减。批次末 opentv doctor 实测 $26.437，较滚动值 $26.438 差 $0.001（余额仅 3 位小数显示取整；见 data/xl/ch9/BATCH_REPORT.md）。"
+  },
+  "rework": {
+    "by": "user",
+    "at": "2026-12-25T15:03:31.000Z",
+    "request": "把第九章里面的旁白也换成角色的内心独白",
+    "scope": "只做 ch9_seg10；字幕旁白 → 林晚第一人称内心独白（kind=inner，画外音）；原人物台词语音与音轨完整保留（原音轨 0 dB 不降、不替换，TTS 只放在无对白的空档）；画面/首帧/raw clips 沿用 v1，不重生成；Qwen3-TTS 0.6B 克隆林晚音色后期补录；重烧 ASS 并重出 15s 成片。",
+    "v1Archive": "data/xl/ch9/seg10/_backup_v1/（beats/prompts/compose/gate/review/verify/workorder/ASS/成片）",
+    "rules": "2026-12-25 晚新规：旁白改主视角第一人称内心独白；固定声线画外音、嘴唇闭合不对口型；声音只写人物说话声+音效、无 BGM；不得覆盖/压过原人物台词语音。"
+  },
+  "voicePatch": {
+    "kind": "post-production-tts",
+    "requestedBy": "user",
+    "at": "2026-12-25T15:03:31.000Z",
+    "engine": "Qwen3-TTS-12Hz-0.6B-Base (local, CUDA bfloat16, sdpa; qwen_webui :7862 /_tts)",
+    "costUsd": 0,
+    "notes": "data/xl/ch9/seg10/voice.md",
+    "voiceDir": "assets/renders/ch9/seg10/voice",
+    "reference": {
+      "audio": "assets/renders/ch9/by_segment/12月25日 (1).mp3",
+      "audioSec": 2.952,
+      "text": "没有，就是……不太擅长这种集体活动。"
+    },
+    "originalBackup": "data/xl/ch9/seg10/_backup_v1/ch9_seg10_15s.v1.mp4",
+    "changed": [
+      "text/subtitles: third-person narration lines -> 林晚 first-person inner monologue (kind=inner); multi-line narration merged into one TTS line per unit",
+      "audio: added Qwen3-TTS cloned inner monologue lines into narration slots; ORIGINAL AUDIO TRACK KEPT UNTOUCHED at 0 dB (all original character dialogue/ambient preserved, no volume reduction, no replacement)",
+      "video: re-rendered from data/xl/ch9/seg10/concat.mp4 with new ASS; picture content unchanged but stream re-encoded"
+    ],
+    "voiceTimingsSec": {
+      "u1": [
+        0.35,
+        4.75
+      ],
+      "u2": [
+        5.19,
+        9.97
+      ],
+      "u3": [
+        10.35,
+        11.73
+      ]
+    },
+    "subtitleTimingsSec": {
+      "u1": [
+        0.35,
+        4.88
+      ],
+      "u2": [
+        5.19,
+        9.99
+      ],
+      "u3": [
+        10.35,
+        11.86
+      ]
+    },
+    "voiceGainsDb": {
+      "u1": 2.1,
+      "u2": 3.5,
+      "u3": 1.4,
+      "bg": 0,
+      "post": 1.9
+    },
+    "loudness": {
+      "integratedLufs": -17.8,
+      "truePeakDbtp": -2.6
+    },
+    "video": {
+      "durationSec": 15.0,
+      "width": 854,
+      "height": 480,
+      "fps": 24,
+      "frames": 360,
+      "audio": "aac 48000 Hz stereo 192 kbps",
+      "sizeBytes": 1545319
+    },
+    "finalSha256": "febe1c3c87d3f7cb0bbb6abd23668441949092e51344649b0ea31802dc0f23fd",
+    "files": {
+      "u1": "assets/renders/ch9/seg10/voice/u1_linwan_inner.wav",
+      "u2": "assets/renders/ch9/seg10/voice/u2_linwan_inner.wav",
+      "u3": "assets/renders/ch9/seg10/voice/u3_linwan_inner.wav"
+    },
+    "asr": {
+      "engine": "faster-whisper small (zh, CPU)",
+      "text": "我走出隔间在洗手台前站了很久看着镜子里的自己脸色苍白 眼眶发红我深吸了几口气努力让我的手不再发抖",
+      "expected": "我走出隔间，在洗手台前站了很久，看着镜子里的自己。 脸色苍白，眼眶发红。我深吸了几口气， 努力让我的手不再发抖。",
+      "note": "全片 ASR 回读；同音字需归一后核对；原人物台词应原样出现（原音轨未改）。"
+    }
+  }
+}

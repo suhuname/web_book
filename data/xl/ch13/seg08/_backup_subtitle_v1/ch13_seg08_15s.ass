@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.98,0:00:04.72,Default,,0,0,0,,{\fad(120,120)}告诉自己：如果输了，明年再来。
+Dialogue: 0,0:00:05.00,0:00:09.86,Default,,0,0,0,,{\fad(120,120)}（但我知道，这句话从沈瑶嘴里说出来，是一种难得的安慰。）
+Dialogue: 0,0:00:10.00,0:00:10.44,Default,,0,0,0,,{\fad(120,120)}谢谢。
+Dialogue: 0,0:00:10.76,0:00:12.94,Default,,0,0,0,,{\fad(120,120)}【沈瑶没有再说话，嘴角却微微动了一下。】
+Dialogue: 0,0:00:13.02,0:00:14.96,Default,,0,0,0,,{\fad(120,120)}（我想，那大概是她所理解的「微笑」。）

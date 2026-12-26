@@ -1,0 +1,609 @@
+{
+  "schemaVersion": 1,
+  "id": "ch9_seg19",
+  "chapter": 9,
+  "segment": 19,
+  "title": "冷蓝和银灰",
+  "createdAt": "2026-12-24T21:21:28.463Z",
+  "updatedAt": "2026-12-25T19:08:37.000Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_9.json",
+    "composeFile": "data/xl/ch9/seg19/compose.md",
+    "beatsFile": "data/xl/ch9/seg19/beats.md",
+    "promptsFile": "data/xl/ch9/seg19/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "近景（沈瑶）",
+      "camera": "固定",
+      "action": "沈瑶顿了顿，目光缓缓扫向会议桌角落，刚才说话的男设计师方向；她的嘴角没有一丝笑意。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "我看她顿了顿，目光扫过那位男设计师：",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "（我看她顿了顿，目光扫过那位男设计师：）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（我看她顿了顿，目光扫过那位男设计师：）",
+          "start": 0.35,
+          "end": 3.32
+        }
+      ],
+      "prompt": "星澜文化会议室，下午三点，冷白顶光，长条会议桌，投影仪亮着，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：沈瑶（28 岁，高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）坐在会议桌另一端，顿了顿，慢慢抬起眼，目光冷冷地扫向画外角落的方向；她的嘴角没有一丝笑意，眼神像刀片一样薄。背景是虚化的会议室。全片一个连续镜头，镜头固定，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“我看她顿了顿，目光扫过那位男设计师：” 音效：会议室里很轻的空调声、偶尔的纸张翻动声、压低的呼吸声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。近景：参考图1的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）坐在会议桌另一端，慢慢抬眼，冷冷地扫向画外角落，眼神锐利。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "shen"
+      ],
+      "framePath": "assets/keyframes/ch9/seg19/u1_f.png",
+      "clipPath": "assets/renders/ch9/seg19/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 19 段 u1：沈瑶顿了顿，目光扫过男设计师。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户点名「把第九章里面的旁白也换成角色的内心独白」：旁白 → 人物独白（保留原人物台词语音，不覆盖）。",
+        "fix": "字幕旁白改林晚第一人称内心独白（kind=inner，画外音）；Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录；字幕同步并按实际出声时段摆放；原音轨完整保留（不降、不替换），画面沿用 v1。"
+      }
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "近景（沈瑶）",
+      "camera": "固定，极缓慢推近",
+      "action": "沈瑶下巴微抬，不紧不慢地开口，语气里带着一丝淡淡的讥诮：“而且，你要是真的看过 Liquid City 的作品，”",
+      "dialogues": [
+        {
+          "speaker": "沈瑶",
+          "text": "而且，你要是真的看过 Liquid City 的作品，"
+        }
+      ],
+      "subtitle": "而且，你要是真的看过 Liquid City 的作品，",
+      "subtitleTimings": [
+        {
+          "speaker": "沈瑶",
+          "text": "而且，你要是真的看过 Liquid City 的作品，",
+          "start": 5.35,
+          "end": 9.75
+        }
+      ],
+      "prompt": "星澜文化会议室，下午三点，冷白顶光，长条会议桌，投影仪亮着，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：沈瑶（28 岁，高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）下巴微抬，双臂交抱在胸前，眼神冷冷地落向画外角落，嘴唇轻启，语气不紧不慢，带着一丝淡淡的讥诮。沈瑶，清冷偏低的年轻女声，标准普通话，语速偏慢，音量偏小。沈瑶说：“而且，你要是真的看过 Liquid City 的作品，”全片一个连续镜头，镜头极缓慢推近，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。近景：参考图1的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）下巴微抬，双臂交抱，眼神冷冷地看向画外，正在开口。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "shen"
+      ],
+      "framePath": "assets/keyframes/ch9/seg19/u2_f.png",
+      "clipPath": "assets/renders/ch9/seg19/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 19 段 u2：沈瑶反问“你要是真的看过 Liquid City 的作品”。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "特写（沈瑶）",
+      "camera": "固定",
+      "action": "沈瑶的目光稳稳钉在角落，一字一句地说出答案：“就应该知道它的主色调是冷蓝和银灰。”",
+      "dialogues": [
+        {
+          "speaker": "沈瑶",
+          "text": "就应该知道它的主色调是冷蓝和银灰。"
+        }
+      ],
+      "subtitle": "就应该知道它的主色调是冷蓝和银灰。",
+      "subtitleTimings": [
+        {
+          "speaker": "沈瑶",
+          "text": "就应该知道它的主色调是冷蓝和银灰。",
+          "start": 10.35,
+          "end": 14.75
+        }
+      ],
+      "prompt": "星澜文化会议室，下午三点，冷白顶光，长条会议桌，投影仪亮着，低饱和，35mm 胶片质感，浅景深，都市电影实拍。特写：沈瑶（28 岁，高马尾黑发，黑色长袖衬衫，红唇）的脸，她的目光稳稳钉在画外角落，眼神清冷，语速不快，一字一句地说出答案。沈瑶，清冷偏低的年轻女声，标准普通话，语速偏慢，音量偏小。沈瑶说：“就应该知道它的主色调是冷蓝和银灰。”背景是虚化的会议室与投影幕冷光。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。特写：参考图1的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，红唇）的脸，目光稳稳钉向画外，神情清冷笃定。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "shen"
+      ],
+      "framePath": "assets/keyframes/ch9/seg19/u3_f.png",
+      "clipPath": "assets/renders/ch9/seg19/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 19 段 u3：“就应该知道它的主色调是冷蓝和银灰。”"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch9/seg19/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "6e01ebc9-4105-4b19-b224-4a45d2ea6947",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:32:23.633Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s19-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-21cef0.jpg",
+      "referenceImages": [
+        "assets/role/沈瑶_全身.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。近景：参考图1的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）坐在会议桌另一端，慢慢抬眼，冷冷地扫向画外角落，眼神锐利。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch9/seg19/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "aed302b6-5502-4b7b-a733-0d0e3b4efad2",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:32:29.631Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s19-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-bc569d.jpg",
+      "referenceImages": [
+        "assets/role/沈瑶_全身.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。近景：参考图1的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）下巴微抬，双臂交抱，眼神冷冷地看向画外，正在开口。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch9/seg19/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "d17cf258-0bd4-4c5f-b0c1-84733276d40f",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:32:37.624Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s19-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-cf0963.jpg",
+      "referenceImages": [
+        "assets/role/沈瑶_全身.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。特写：参考图1的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，红唇）的脸，目光稳稳钉向画外，神情清冷笃定。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch9/seg19/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "9cb7ccec-bd2e-4b93-9bc9-60c45e80c5dd",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:10:14.802Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s19-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-b7025b.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch9/seg19/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "1870eb25-aa04-4560-9917-8d2b16c38c59",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:10:56.839Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s19-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-f1cf5e.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch9/seg19/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "e9d6c247-725e-48af-926b-26cd81d413fa",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:11:14.862Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s19-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-19525c.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "6e01ebc9-4105-4b19-b224-4a45d2ea6947",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:32:23.633Z",
+      "finishedAt": "2026-12-24T21:32:55.664Z",
+      "durationMs": 32031
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "aed302b6-5502-4b7b-a733-0d0e3b4efad2",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:32:29.631Z",
+      "finishedAt": "2026-12-24T21:32:59.667Z",
+      "durationMs": 30036
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "d17cf258-0bd4-4c5f-b0c1-84733276d40f",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:32:37.624Z",
+      "finishedAt": "2026-12-24T21:33:39.685Z",
+      "durationMs": 62061
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "9cb7ccec-bd2e-4b93-9bc9-60c45e80c5dd",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:10:14.802Z",
+      "finishedAt": "2026-12-24T22:15:23.080Z",
+      "durationMs": 308278,
+      "reason": "沈瑶收回目光、抬眼扫向角落，冷静锋利成立。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "1870eb25-aa04-4560-9917-8d2b16c38c59",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:10:56.839Z",
+      "finishedAt": "2026-12-24T22:15:59.110Z",
+      "durationMs": 302271,
+      "reason": "沈瑶双臂交抱抬下巴反问，语气带刺；与 u1 坐姿衔接改为站姿，跨单元姿态略跳（warn）。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "e9d6c247-725e-48af-926b-26cd81d413fa",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:11:14.862Z",
+      "finishedAt": "2026-12-24T22:15:15.074Z",
+      "durationMs": 240212,
+      "reason": "特写里“冷蓝和银灰”段目光如刀，特写稳。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch9_seg19-my22gvj5",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T21:21:28.481Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_9.json；服装按定妆图；按 ch_9.json 新拆 35 段。"
+    },
+    {
+      "id": "prompts-ch9_seg19-my22gvj5",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T21:21:28.481Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 3 行逐字命中 ch_9.json / 台词 55 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch9_seg19-my2384t9",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:40.221Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg19/u1_f.png），参考图 shen；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u2-ch9_seg19-my2384t9",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:40.221Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg19/u2_f.png），参考图 shen；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u3-ch9_seg19-my2384t9",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:40.221Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg19/u3_f.png），参考图 shen；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "clip-review-ch9_seg19-my25qh89",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T22:52:55.353Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS（warn：沈瑶由坐姿变站姿，跨单元姿态略跳，台词/语气不受影响）；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch9_seg19-my25rsvd",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T22:53:57.097Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac 48k stereo（2026-12-25 音频修复：保留 HappyWan 原带音轨，不另配乐）；1166631 B；烧 3 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch9_seg19-my25uxcn",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T22:56:22.871Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch9_seg19 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-006-batch-ch9.md。"
+    },
+    {
+      "id": "verify-ch9_seg19-my25vb6d",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T22:56:40.789Z",
+      "status": "pass",
+      "detail": "2026-12-25 音频修复后复验：validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264 + AAC 48k stereo 保留原带音轨 / cost $0.0315 / attempts 6）；余额滚动差一致；xl-stitch v7 与 xl-verify-evolve v4 已按用户纠偏更新。"
+    },
+    {
+      "id": "stitch-audio-ch9_seg19-my2s8yg5",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-25T09:23:09.028Z",
+      "status": "warn",
+      "detail": "audio-qc（xl-stitch v7，保留原带音轨）：u1 -27/-10.1；u2 -20/-5.6；u3 -20.4/-6.3；final 15s -22.3/-6（LUFS/真峰值dBFS）；⚠ 成片 integrated -22.3 LUFS 不在建议 -18 ~ -14（偏小）；u1 → u2 响度差 7.0 LU > 3"
+    },
+    {
+      "id": "voice-post-ch9_seg19-20261225-01",
+      "gate": "xl-dialogue-voice-post",
+      "at": "2026-12-25T15:03:31.000Z",
+      "status": "pass",
+      "detail": "用户点名把 ch9 剩下片段旁白改人物独白；Qwen3-TTS-12Hz-0.6B-Base + 参考音克隆林晚音色补录 1 条画外独白（u: u1）；原音轨 0 dB 完整保留（原人物台词语音未降/未替换）；新 ASS 按实际出声时段；成片 15.000s/854x480/24fps/360帧/h264+aac；-17.8 LUFS / -3.2 dBTP；$0。详见 data/xl/ch9/seg19/voice.md。"
+    },
+    {
+      "id": "stitch-rework-ch9_seg19-20261225-01",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T15:03:31.000Z",
+      "status": "pass",
+      "detail": "v2 内心独白版：data/xl/ch9/seg19/concat.mp4（无字幕基片）+ 新 ASS + 新混音（原音轨 0 dB + 1 条 TTS 于空档 adelay，amix normalize=0，alimiter limit=0.84 level=0，post 2.6dB）；15.000s/854x480/24fps/h264+aac 192k。"
+    },
+    {
+      "id": "voice-post-ch9_seg19-20261225-02",
+      "gate": "xl-dialogue-voice-post",
+      "at": "2026-12-25T15:41:48.000Z",
+      "status": "pass",
+      "detail": "用户要求把第九章去掉背景音乐。无对白 unit（u1）HPSS 只留 percussive + seg02 提取纯底噪床；有对白 unit（u2,u3）htdemucs vocals stem + 底噪床；TTS 独白干声与字幕不变；成片 15.000s/854x480/24fps/360帧/h264+aac；-17.8 LUFS / -4.0 dBTP；ASR 命中；$0。详见 data/xl/ch9/seg19/voice.md。"
+    },
+    {
+      "id": "stitch-rework-ch9_seg19-20261225-02",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T15:41:48.000Z",
+      "status": "pass",
+      "detail": "v3 去背景音乐版：data/xl/ch9/seg19/concat.mp4 + 原 ASS + 新混音（bed: 无对白 P-only+amb / 有对白 demucs vocals+amb；TTS 各 −21.5 LUFS；amix normalize=0；post 2.1 dB；alimiter limit=0.84:level=0）；15.000s/854x480/24fps/360 帧/h264+aac 192k；备份 data/xl/ch9/seg19/_backup_v2/。"
+    },
+    {
+      "id": "voice-post-ch9_seg19-20261226-01",
+      "gate": "xl-dialogue-voice-post",
+      "at": "2026-12-25T19:08:37.000Z",
+      "status": "pass",
+      "detail": "v4 返工（用户：14 条独白音色偏离需重新生成 + 独白字幕加（））：本段独白字幕 1 条加全角括号；原音轨/去音乐净底床不变；画面沿用 v1；成片 15.000s/854x480/24fps/360帧/h264+aac；-17.8 LUFS / -4.0 dBTP；$0。详见 data/xl/ch9/seg19/voice.md。"
+    },
+    {
+      "id": "stitch-rework-ch9_seg19-20261226-01",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T19:08:37.000Z",
+      "status": "pass",
+      "detail": "v4：从 data/xl/ch9/seg19/concat.mp4 + 新 ASS（独白行（））+ 净底床（1 条 TTS，逐条 −21.5 LUFS，amix normalize=0，post 2.1 dB，alimiter limit=0.84:level=0）重编码；15.000s/854x480/24fps/h264+aac 192k；备份 data/xl/ch9/seg19/_backup_v3/。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch9/ch9_seg19_15s.mp4",
+    "subtitlePath": "assets/renders/ch9/ch9_seg19_15s.ass",
+    "previewPath": "assets/renders/ch9/ch9_seg19_15s_preview.png",
+    "voiceNotes": "data/xl/ch9/seg19/voice.md",
+    "originalBackup": "data/xl/ch9/seg19/_backup_v1/ch9_seg19_15s.v1.mp4"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 26.984,
+    "balanceAfterUsd": 26.9525,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T22:56:40.789Z",
+    "note": "ch9 批次滚动余额：期初 $27.554（opentv doctor 2026-12-25 05:13 实测）→ 程昱商务定妆 $0.001 → 27.553；本段按 attempts 合计滚动扣减。批次末 opentv doctor 实测 $26.437，较滚动值 $26.438 差 $0.001（余额仅 3 位小数显示取整；见 data/xl/ch9/BATCH_REPORT.md）。"
+  },
+  "rework": {
+    "by": "user",
+    "at": "2026-12-25T15:03:31.000Z",
+    "request": "把第九章里面的旁白也换成角色的内心独白",
+    "scope": "只做 ch9_seg19；字幕旁白 → 林晚第一人称内心独白（kind=inner，画外音）；原人物台词语音与音轨完整保留（原音轨 0 dB 不降、不替换，TTS 只放在无对白的空档）；画面/首帧/raw clips 沿用 v1，不重生成；Qwen3-TTS 0.6B 克隆林晚音色后期补录；重烧 ASS 并重出 15s 成片。",
+    "v1Archive": "data/xl/ch9/seg19/_backup_v1/（beats/prompts/compose/gate/review/verify/workorder/ASS/成片）",
+    "rules": "2026-12-25 晚新规：旁白改主视角第一人称内心独白；固定声线画外音、嘴唇闭合不对口型；声音只写人物说话声+音效、无 BGM；不得覆盖/压过原人物台词语音。",
+    "v4": {
+      "by": "user",
+      "at": "2026-12-25T19:08:37.000Z",
+      "request": "图中 14 条独白音色偏离严重需重新生成；内心独白字幕用（）括起来，与人物实际说话区分",
+      "scope": "只做 ch9（本段 ch9_seg19）：(1) 字幕层所有内心独白加全角括号（76 配音 + 10 未配音文本）；(2) 本段无重生成独白；画面/首帧/raw clips 沿用 v1；不花钱（$0）。",
+      "backup": "data/xl/ch9/seg19/_backup_v3/"
+    }
+  },
+  "voicePatch": {
+    "kind": "post-production-tts",
+    "requestedBy": "user",
+    "at": "2026-12-25T15:03:31.000Z",
+    "engine": "Qwen3-TTS-12Hz-0.6B-Base (local, CUDA bfloat16, sdpa; qwen_webui :7862 /_tts)",
+    "costUsd": 0,
+    "notes": "data/xl/ch9/seg19/voice.md",
+    "voiceDir": "assets/renders/ch9/seg19/voice",
+    "reference": {
+      "audio": "assets/renders/ch9/by_segment/12月25日 (1).mp3",
+      "audioSec": 2.952,
+      "text": "没有，就是……不太擅长这种集体活动。"
+    },
+    "originalBackup": "data/xl/ch9/seg19/_backup_v1/ch9_seg19_15s.v1.mp4",
+    "changed": [
+      "text/subtitles: third-person narration lines -> 林晚 first-person inner monologue (kind=inner); multi-line narration merged into one TTS line per unit",
+      "audio: added Qwen3-TTS cloned inner monologue lines into narration slots; ORIGINAL AUDIO TRACK KEPT UNTOUCHED at 0 dB (all original character dialogue/ambient preserved, no volume reduction, no replacement)",
+      "video: re-rendered from data/xl/ch9/seg19/concat.mp4 with new ASS; picture content unchanged but stream re-encoded",
+      "audio v3: background music removed (speech-free units HPSS P-only+ambience; dialogue units htdemucs vocals+ambience); TTS/picture unchanged"
+    ],
+    "voiceTimingsSec": {
+      "u1": [
+        0.35,
+        3.19
+      ]
+    },
+    "subtitleTimingsSec": {
+      "u1": [
+        0.35,
+        3.32
+      ]
+    },
+    "voiceGainsDb": {
+      "u1": 1.7,
+      "bed": 0,
+      "post": 2.1,
+      "limiter": 0.84
+    },
+    "loudness": {
+      "integratedLufs": -17.8,
+      "truePeakDbtp": -4.0
+    },
+    "video": {
+      "durationSec": 15.0,
+      "width": 854,
+      "height": 480,
+      "fps": 24,
+      "frames": 360,
+      "audio": "aac 48000 Hz stereo 192 kbps",
+      "sizeBytes": 1285974
+    },
+    "finalSha256": "89cfa2667022e63e1fade11885afd1d3019a427b3f49f4878ae06599b1a91b8f",
+    "files": {
+      "u1": "assets/renders/ch9/seg19/voice/u1_linwan_inner.wav"
+    },
+    "asr": {
+      "engine": "faster-whisper small (zh, CPU)",
+      "text": "我看他炖了炖目光扫光那位男设计师而且你要是真的看过Liquid City的作品就应该知道他的主色调是冷蓝和银灰",
+      "expected": "我看她顿了顿，目光扫过那位男设计师： 而且，你要是真的看过 Liquid City 的作品， 就应该知道它的主色调是冷蓝和银灰。",
+      "note": "全片 ASR 回读；同音字需归一后核对；原人物台词应原样出现（原音轨未改）。"
+    },
+    "musicRemoval": {
+      "at": "2026-12-25T15:41:48.000Z",
+      "requestedBy": "user",
+      "request": "把第九章的背景音乐也去了",
+      "method": "逐 unit 5s 48k stereo：无对白 unit 用 librosa HPSS (n_fft=2048/hop=512/margin=3.0) 只留 percussive（丢 H 与 residual），增益 min(0.0075/rms, 0.22/peak)，叠纯底噪床（seg02 u1 提取的 HPSS P+0.30residual 无谐波，rms 0.0035）；有对白 unit 用 htdemucs vocals stem（对白在 vocals、音乐进 other）+ 同底噪床；TTS 独白干声各自 −21.5 LUFS；amix normalize=0；post 到 −17.8 LUFS；alimiter limit=0.84:level=0；从 concat.mp4 + 原 ASS 重编码。",
+      "evidence": "v1 原轨频谱（每 unit）有稳定水平谐波线；处理后无对白 unit 只余瞬态+噪声；有对白 unit vocals stem ASR 逐字得到原对白（含 HappyWan 原带里工作单未列的对白）；成片 ASR 文案命中。",
+      "sha256Before": "9564a8dfe7722226db80895bd6ece5590edf87f87a118ef951ba3b03cf7cdb3e",
+      "sha256After": "ea6224260567ecb378c09d002494abbb52043e243cccae35aa9bbe118b25f9c2",
+      "savedAs": "v3(monologue+clean)",
+      "backup": "data/xl/ch9/seg19/_backup_v2/",
+      "metrics": {
+        "integratedLufs": -17.8,
+        "truePeakDbtp": -4.0,
+        "durationSec": 15.0,
+        "sizeBytes": 1285340
+      },
+      "voiceGainsDb": {
+        "u1": 1.7,
+        "bed": 0,
+        "post": 2.1,
+        "limiter": 0.84
+      },
+      "units": [
+        {
+          "unit": "u1",
+          "mode": "HPSS-P-only+amb",
+          "hasSpeech": false,
+          "gain": 2.07,
+          "rms": 0.0075
+        },
+        {
+          "unit": "u2",
+          "mode": "demucs-vocals+amb",
+          "hasSpeech": true
+        },
+        {
+          "unit": "u3",
+          "mode": "demucs-vocals+amb",
+          "hasSpeech": true
+        }
+      ],
+      "asr": "我看他炖了炖目光扫光那位男设计师而且你要是真的看过Liquid City的作品就应该知道他的主色调是冷蓝和银灰"
+    },
+    "subtitleParens": {
+      "at": "2026-12-25T19:08:37.000Z",
+      "requestedBy": "user",
+      "rule": "字幕显示层：内心独白（kind=inner，含 10 条未配音的纯文本独白）用全角括号（…）包住；对白、手机消息不加括号。dialogues[].text 与 prompt 引号原文仍不带括号。",
+      "scope": "ch9 全章 seg01–seg35，共 86 条独白字幕（76 条配音 + 10 条未配音文本）",
+      "note": "旧 v2 已完成段按用户 2026-12-26 要求回改；params 不加 subtitleConvention 标记（ch9 有手机消息字幕（消息）而无 kind=message，v2 强检会误报）。"
+    }
+  }
+}

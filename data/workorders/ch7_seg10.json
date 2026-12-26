@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "id": "ch7_seg10",
+  "chapter": 7,
+  "segment": 10,
+  "title": "登山",
+  "createdAt": "2026-12-24T19:07:36.741Z",
+  "updatedAt": "2026-12-25T11:55:32.774Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_7.json",
+    "composeFile": "data/xl/ch7/seg10/compose.md",
+    "storyboardRef": "data/storyboard_ch7.md",
+    "beatsFile": "data/xl/ch7/seg10/beats.md",
+    "promptsFile": "data/xl/ch7/seg10/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "广角（登山道全景）",
+      "camera": "缓慢上移",
+      "action": "队伍沿石阶向上，瀑布在高处倾泻；顾深走在最前面，停步回头看一眼队伍，棒球帽遮住半张脸。",
+      "dialogues": [],
+      "subtitle": "",
+      "subtitleTimings": [],
+      "prompt": "增城白水寨登山道，白天，正午树影斑驳加瀑布水汽逆光，低饱和偏青，35mm 胶片质感，浅景深，都市电影实拍。广角：陡峭的湿滑石阶沿着青翠的山林蜿蜒向上，高处一道瀑布倾泻而下，水花在阳光里发白，空气里弥漫着水汽；一支穿着运动装的登山队伍正沿着石阶往上走。走在最前面的顾深（30 岁，轮廓分明，深灰色棒球帽，深灰色长袖运动上衣，深灰色运动长裤，左腕黑色运动手表）忽然停下脚步，回过头望向身后的队伍，帽檐遮住了半张脸。全片一个连续镜头，镜头缓慢上移，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨登山道，白天，正午树影斑驳，瀑布水汽逆光。广角：陡峭的湿滑石阶沿青翠山林蜿蜒向上，高处瀑布倾泻、水花在阳光里发白；一支登山队伍沿石阶向上，走在最前面的参考图1的 30 岁顾深（深灰色棒球帽、深灰色长袖运动上衣、深灰色运动长裤、左腕黑色运动手表）停步回头望向队伍，帽檐遮住半张脸。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "gu_sport"
+      ],
+      "framePath": "assets/keyframes/ch7/seg10/u1_f.png",
+      "clipPath": "assets/renders/ch7/seg10/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 0-3（广角登山队、瀑布）+ 3-6（顾深最前面回头）并入 u1。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "中近景（林晚，周明在前）",
+      "camera": "固定",
+      "action": "林晚走在队伍中间，脸色发白，一手扶着膝盖喘气；周明回头问她还好吗，她摆摆手。",
+      "dialogues": [
+        {
+          "speaker": "周明",
+          "text": "林晚，你还好吗？"
+        },
+        {
+          "speaker": "林晚",
+          "text": "没事，就是爬得有点急。"
+        }
+      ],
+      "subtitle": "林晚，你还好吗？\n没事，就是爬得有点急。",
+      "subtitleTimings": [
+        {
+          "speaker": "周明",
+          "text": "林晚，你还好吗？",
+          "start": 5.4,
+          "end": 7.3
+        },
+        {
+          "speaker": "林晚",
+          "text": "没事，就是爬得有点急。",
+          "start": 7.5,
+          "end": 9.85
+        }
+      ],
+      "prompt": "增城白水寨登山道，白天，正午树影斑驳加瀑布水汽逆光，低饱和偏青，35mm 胶片质感，浅景深，都市电影实拍。中近景：画面右侧的林晚（28 岁，清瘦鹅蛋脸，中长黑发扎高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤，白色运动鞋）走在队伍中间，脸色有些发白，额角冒汗，一手扶着膝盖弯着腰喘气；画面左侧走在前面几步的周明（32 岁，棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌）回过头来，担心地看着她。周明，沉稳温和的成熟男声，音高中等，标准普通话，语速中等，音量中等。周明回头问：“林晚，你还好吗？”林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚直起身，摆了摆手，喘着气说：“没事，就是爬得有点急。”全片一个连续镜头，镜头固定，不切镜。背景是虚化的登山队伍与树影。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨登山道，白天，正午树影斑驳，瀑布水汽逆光。中近景：画面右侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤，白色运动鞋），她一手扶着膝盖弯着腰，脸色发白、额角冒汗；画面左侧是走在前面几步的参考图2的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带），他回过头来担心地看着她。背景是虚化的登山队伍、石阶和青翠树影。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_sport",
+        "zhou"
+      ],
+      "framePath": "assets/keyframes/ch7/seg10/u2_f.png",
+      "clipPath": "assets/renders/ch7/seg10/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 6-9（林晚扶膝喘气）+ 9-12（周明回头问）+ 12-15 前半（林晚摆手答）并入 u2。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（周明，林晚在侧）",
+      "camera": "固定",
+      "action": "周明指向山道上方，示意前方有观景台；林晚顺着他指的方向抬头望去，点了点头。",
+      "dialogues": [
+        {
+          "speaker": "周明",
+          "text": "前面有个观景台，到了那里休息一下。"
+        }
+      ],
+      "subtitle": "前面有个观景台，到了那里休息一下。",
+      "subtitleTimings": [
+        {
+          "speaker": "周明",
+          "text": "前面有个观景台，到了那里休息一下。",
+          "start": 10.4,
+          "end": 14.4
+        }
+      ],
+      "prompt": "增城白水寨登山道，白天，正午树影斑驳加瀑布水汽逆光，低饱和偏青，35mm 胶片质感，浅景深，都市电影实拍。近景：画面左侧的周明（32 岁，棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带）抬起一只手指向山道上方，语气温和地安慰着；画面右侧的林晚（28 岁，清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤）顺着他的手往上看了一眼，喘匀了气，轻轻点了点头。周明，沉稳温和的成熟男声，音高中等，标准普通话，语速中等，音量中等。周明指了指上方，说：“前面有个观景台，到了那里休息一下。”林晚点了点头，抬手擦了擦额头的汗。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨登山道，白天，正午树影斑驳，瀑布水汽逆光。近景：画面左侧是参考图1的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带），他抬起手指向山道上方，神情温和；画面右侧是参考图2的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤），她顺着他的手向上望，额角有汗。背景是虚化的石阶、树林与水汽。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "zhou",
+        "lin_sport"
+      ],
+      "framePath": "assets/keyframes/ch7/seg10/u3_f.png",
+      "clipPath": "assets/renders/ch7/seg10/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 12-15 后半（周明指上方：“前面有个观景台……”）归 u3。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch7/seg10/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "e28f2deb-68e6-4a45-a257-f5a071ee2a2b",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:17:50.347Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s10-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-c80151.jpg",
+      "referenceImages": [
+        "assets/role/顾深_全身_运动.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨登山道，白天，正午树影斑驳，瀑布水汽逆光。广角：陡峭的湿滑石阶沿青翠山林蜿蜒向上，高处瀑布倾泻、水花在阳光里发白；一支登山队伍沿石阶向上，走在最前面的参考图1的 30 岁顾深（深灰色棒球帽、深灰色长袖运动上衣、深灰色运动长裤、左腕黑色运动手表）停步回头望向队伍，帽檐遮住半张脸。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch7/seg10/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "74f77afc-1e76-4425-b355-25ab87c14a38",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:17:50.347Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s10-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-316146.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_运动.png",
+        "assets/role/周明_全身.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨登山道，白天，正午树影斑驳，瀑布水汽逆光。中近景：画面右侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤，白色运动鞋），她一手扶着膝盖弯着腰，脸色发白、额角冒汗；画面左侧是走在前面几步的参考图2的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带），他回过头来担心地看着她。背景是虚化的登山队伍、石阶和青翠树影。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch7/seg10/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "9626c3be-ffb0-4920-a44b-f6b32108c1a1",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:18:02.344Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s10-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-78a3ab.jpg",
+      "referenceImages": [
+        "assets/role/周明_全身.png",
+        "assets/role/林晚_全身_运动.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨登山道，白天，正午树影斑驳，瀑布水汽逆光。近景：画面左侧是参考图1的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带），他抬起手指向山道上方，神情温和；画面右侧是参考图2的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤），她顺着他的手向上望，额角有汗。背景是虚化的石阶、树林与水汽。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch7/seg10/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "a7f08056-04fb-4249-8f06-4c6e00693fbd",
+      "status": "pass",
+      "createdAt": "2026-12-24T19:37:39.330Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s10-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-701011.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch7/seg10/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "c094f707-8acd-4101-b801-bcaf94f023e4",
+      "status": "pass",
+      "createdAt": "2026-12-24T19:37:41.413Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s10-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-2e3ac0.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch7/seg10/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "5ffff35b-7ae1-4c7d-a5e3-dd5ffa19f7fa",
+      "status": "pass",
+      "createdAt": "2026-12-24T19:37:41.414Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s10-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-aa6075.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "e28f2deb-68e6-4a45-a257-f5a071ee2a2b",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:17:50.347Z",
+      "finishedAt": "2026-12-24T19:18:50.427Z",
+      "durationMs": 60080
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "74f77afc-1e76-4425-b355-25ab87c14a38",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:17:50.347Z",
+      "finishedAt": "2026-12-24T19:18:38.415Z",
+      "durationMs": 48068
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "9626c3be-ffb0-4920-a44b-f6b32108c1a1",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:18:02.344Z",
+      "finishedAt": "2026-12-24T19:19:06.408Z",
+      "durationMs": 64064
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "a7f08056-04fb-4249-8f06-4c6e00693fbd",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:37:39.330Z",
+      "finishedAt": "2026-12-24T19:42:29.586Z",
+      "durationMs": 290256,
+      "reason": "广角登山道与瀑布水汽；顾深戴帽在队首停步回望，队伍沿石阶向上。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "c094f707-8acd-4101-b801-bcaf94f023e4",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:37:41.413Z",
+      "finishedAt": "2026-12-24T19:42:31.695Z",
+      "durationMs": 290282,
+      "reason": "林晚扶膝喘气脸色发白，周明回头问；林晚摆手回答。周明的眼镜/西装与定妆一致。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "5ffff35b-7ae1-4c7d-a5e3-dd5ffa19f7fa",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:37:41.414Z",
+      "finishedAt": "2026-12-24T19:42:45.708Z",
+      "durationMs": 304294,
+      "reason": "周明抬手指向前上方，林晚上看并擦汗点头；动作与口型到位。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch7_seg10-my1xoq7r",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T19:07:36.759Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_7.json；服装按定妆图；只读复用 data/storyboard_ch7.md 对应片段。"
+    },
+    {
+      "id": "prompts-ch7_seg10-my1xoq7r",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T19:07:36.759Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 3 行逐字命中 ch_7.json / 台词 30 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch7_seg10-my1ynm9w",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:44.612Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch7/seg10/u1_f.png），参考图 gu_sport；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u2-ch7_seg10-my1ynm9w",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:44.612Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch7/seg10/u2_f.png），参考图 lin_sport+zhou；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u3-ch7_seg10-my1ynm9w",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:44.612Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch7/seg10/u3_f.png），参考图 zhou+lin_sport；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "clip-review-ch7_seg10-my1zahds",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T19:52:31.359Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch7_seg10-my1zatb5",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T19:52:46.817Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac；3995650 B；烧 3 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch7_seg10-my1zbffu",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T19:53:15.498Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch7_seg10 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-005-batch-ch7-06-18-ch8.md。"
+    },
+    {
+      "id": "verify-ch7_seg10-my1zbhfh",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T19:53:18.077Z",
+      "status": "pass",
+      "detail": "validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264+aac / cost $0.0315 / attempts 6）；余额滚动差一致；无技能改动。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch7/ch7_seg10_15s.mp4",
+    "subtitlePath": "assets/renders/ch7/ch7_seg10_15s.ass",
+    "previewPath": "assets/renders/ch7/ch7_seg10_15s_preview.png"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 28.625,
+    "balanceAfterUsd": 28.5935,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T19:53:18.077Z",
+    "note": "批次滚动余额：期初 $28.753（opentv doctor 2026-12-25 02:52 实测）→ 定妆补充 $0.002 → 28.751；本段按 attempts 合计滚动扣减，批次结束 opentv doctor 余额实测复核一致。"
+  }
+}

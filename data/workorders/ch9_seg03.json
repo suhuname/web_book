@@ -1,0 +1,667 @@
+{
+  "schemaVersion": 1,
+  "id": "ch9_seg03",
+  "chapter": 9,
+  "segment": 3,
+  "title": "程总您好",
+  "createdAt": "2026-12-24T21:21:22.999Z",
+  "updatedAt": "2026-12-25T19:08:37.000Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_9.json",
+    "composeFile": "data/xl/ch9/seg03/compose.md",
+    "beatsFile": "data/xl/ch9/seg03/beats.md",
+    "promptsFile": "data/xl/ch9/seg03/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "近景（林晚）",
+      "camera": "固定，极缓慢推近",
+      "action": "林晚收回目光，脸上还挂着礼貌的笑，眼里却有些不解；她的视线在程昱脸上停了一瞬，微微眨了下眼。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "我才入职两周，有什么值得大赛评委“久仰大名”的？",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "（我才入职两周，有什么值得大赛评委“久仰大名”的？）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（我才入职两周，有什么值得大赛评委“久仰大名”的？）",
+          "start": 0.35,
+          "end": 4.42
+        }
+      ],
+      "prompt": "星澜文化开放办公区，晴日上午，阳光透过落地窗洒进来，冷暖混合光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在工位旁，脸上保持着礼貌而略显克制的笑，眼睛微微眯起，目光落在画外程昱的方向，像是在琢磨他刚才那句话；她轻轻眨了下眼，神情有一丝不解。背景是虚化的办公区。全片一个连续镜头，镜头极缓慢推近，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“我才入职两周，有什么值得大赛评委“久仰大名”的？” 音效：安静的办公区底噪、键盘轻敲、轻微的呼吸声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，晴日上午，阳光透过落地窗。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在工位旁，脸上带着礼貌而克制的微笑，眼神里却藏着一丝不解和审视，微微侧头。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg03/u1_f.png",
+      "clipPath": "assets/renders/ch9/seg03/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 3 段 u1：林晚心里奇怪“久仰大名”。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户点名「把第九章里面的旁白也换成角色的内心独白」：旁白 → 人物独白（保留原人物台词语音，不覆盖）。",
+        "fix": "字幕旁白改林晚第一人称内心独白（kind=inner，画外音）；Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录；字幕同步并按实际出声时段摆放；原音轨完整保留（不降、不替换），画面沿用 v1。"
+      }
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "中景（林晚与程昱握手）",
+      "camera": "固定",
+      "action": "林晚礼貌地伸手，与程昱握了握手；她的表情客气，程昱微笑注视着她。林晚说“程总您好。”",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "但我还是礼貌地握了握手：",
+          "kind": "inner"
+        },
+        {
+          "speaker": "林晚",
+          "text": "程总您好。"
+        }
+      ],
+      "subtitle": "（但我还是礼貌地握了握手：）\n程总您好。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（但我还是礼貌地握了握手：）",
+          "start": 5.35,
+          "end": 7.18
+        },
+        {
+          "speaker": "林晚",
+          "text": "程总您好。",
+          "start": 8.26,
+          "end": 9.75
+        }
+      ],
+      "prompt": "星澜文化开放办公区，晴日上午，阳光透过落地窗洒进来，冷暖混合光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）与程昱（35 岁，轮廓分明，剑眉，短黑发整齐后梳，深蓝色西装，白衬衫，深色领带）在工位旁握手；林晚先伸出手，礼貌地握上去，表情客气；程昱微笑着注视她。林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚礼貌地点头说：“程总您好。”背景是虚化的开放式办公区与落地窗。全片一个连续镜头，镜头固定，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“但我还是礼貌地握了握手：” 音效：安静的办公区底噪、键盘轻敲、轻微的呼吸声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，晴日上午。中景：参考图1的 35 岁程昱（轮廓分明，剑眉，短黑发整齐后梳，深蓝色西装，白衬衫，深色领带）与参考图2的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）在工位旁双手相握；程昱微笑注视着她，林晚礼貌地点头。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "chengyu",
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg03/u2_f.png",
+      "clipPath": "assets/renders/ch9/seg03/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 3 段 u2：握手 + “程总您好。”参考图1=程昱，参考图2=林晚。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户点名「把第九章里面的旁白也换成角色的内心独白」：旁白 → 人物独白（保留原人物台词语音，不覆盖）。",
+        "fix": "字幕旁白改林晚第一人称内心独白（kind=inner，画外音）；Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录；字幕同步并按实际出声时段摆放；原音轨完整保留（不降、不替换），画面沿用 v1。"
+      }
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "中景（周明、程昱，走廊）",
+      "camera": "固定",
+      "action": "周明侧身抬手引路，程昱点头随之转身；两人沿走廊往尽头走去。周明说“顾总在办公室等您。”",
+      "dialogues": [
+        {
+          "speaker": "周明",
+          "text": "顾总在办公室等您。"
+        },
+        {
+          "speaker": "林晚",
+          "text": "我看着周明引他往走廊尽头走。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "顾总在办公室等您。\n（我看着周明引他往走廊尽头走。）",
+      "subtitleTimings": [
+        {
+          "speaker": "周明",
+          "text": "顾总在办公室等您。",
+          "start": 10.35,
+          "end": 11.96
+        },
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（我看着周明引他往走廊尽头走。）",
+          "start": 12.14,
+          "end": 14.63
+        }
+      ],
+      "prompt": "星澜文化走廊，晴日白天，一侧是落地窗，冷白顶光混日光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景：周明（32 岁，棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌）侧身抬手，朝走廊尽头引路；程昱（35 岁，轮廓分明，剑眉，短黑发整齐后梳，深蓝色西装，白衬衫，深色领带）微微点头，迈步向走廊尽头走去。周明，沉稳温和的成熟男声，音高中等，标准普通话，语速中等，音量中等。周明略侧过身说：“顾总在办公室等您。”背景是虚化的走廊与落地窗。全片一个连续镜头，镜头固定，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“我看着周明引他往走廊尽头走。” 音效：安静的走廊底噪、很轻的脚步声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化走廊，晴日白天，一侧是落地窗，冷白顶光混着日光。中景：参考图1的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌）侧身抬手引路；参考图2的 35 岁程昱（轮廓分明，剑眉，短黑发整齐后梳，深蓝色西装，白衬衫，深色领带）微微点头，迈步向走廊尽头走去。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "zhou",
+        "chengyu"
+      ],
+      "framePath": "assets/keyframes/ch9/seg03/u3_f.png",
+      "clipPath": "assets/renders/ch9/seg03/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 3 段 u3：周明引路 + “顾总在办公室等您。”参考图1=周明，参考图2=程昱。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户点名「把第九章里面的旁白也换成角色的内心独白」：旁白 → 人物独白（保留原人物台词语音，不覆盖）。",
+        "fix": "字幕旁白改林晚第一人称内心独白（kind=inner，画外音）；Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录；字幕同步并按实际出声时段摆放；原音轨完整保留（不降、不替换），画面沿用 v1。"
+      }
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch9/seg03/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "c7d9a7de-679a-4777-aa45-4110dfd2a5df",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:23:45.106Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s03-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-8b2fe4.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，晴日上午，阳光透过落地窗。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在工位旁，脸上带着礼貌而克制的微笑，眼神里却藏着一丝不解和审视，微微侧头。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch9/seg03/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "7210e816-40f0-4a1b-9766-0b7617658789",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:23:55.118Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s03-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-3472b3.jpg",
+      "referenceImages": [
+        "assets/role/程昱_全身_商务.png",
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，晴日上午。中景：参考图1的 35 岁程昱（轮廓分明，剑眉，短黑发整齐后梳，深蓝色西装，白衬衫，深色领带）与参考图2的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）在工位旁双手相握；程昱微笑注视着她，林晚礼貌地点头。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch9/seg03/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "298d6f83-8980-4f46-9469-40fa2d6374d7",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:24:13.136Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s03-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-2ea88c.jpg",
+      "referenceImages": [
+        "assets/role/周明_全身.png",
+        "assets/role/程昱_全身_商务.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化走廊，晴日白天，一侧是落地窗，冷白顶光混着日光。中景：参考图1的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带，胸口挂工牌）侧身抬手引路；参考图2的 35 岁程昱（轮廓分明，剑眉，短黑发整齐后梳，深蓝色西装，白衬衫，深色领带）微微点头，迈步向走廊尽头走去。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch9/seg03/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "a5d81e7c-1377-4d95-b8a2-aea875ff3e36",
+      "status": "pass",
+      "createdAt": "2026-12-24T21:42:55.143Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s03-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-aacea4.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch9/seg03/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "1a079fc6-ca4f-4b46-a606-6c42997c39f6",
+      "status": "pass",
+      "createdAt": "2026-12-24T21:42:55.143Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s03-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-97e705.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch9/seg03/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "1e95ed2f-56fd-4dbd-9c99-6340716d6caf",
+      "status": "pass",
+      "createdAt": "2026-12-24T21:45:15.349Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s03-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-0f5e3e.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "c7d9a7de-679a-4777-aa45-4110dfd2a5df",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:23:45.106Z",
+      "finishedAt": "2026-12-24T21:24:29.156Z",
+      "durationMs": 44050
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "7210e816-40f0-4a1b-9766-0b7617658789",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:23:55.118Z",
+      "finishedAt": "2026-12-24T21:24:41.171Z",
+      "durationMs": 46053
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "298d6f83-8980-4f46-9469-40fa2d6374d7",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:24:13.136Z",
+      "finishedAt": "2026-12-24T21:24:49.178Z",
+      "durationMs": 36042
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "a5d81e7c-1377-4d95-b8a2-aea875ff3e36",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T21:42:55.143Z",
+      "finishedAt": "2026-12-24T21:45:27.351Z",
+      "durationMs": 152208,
+      "reason": "林晚听完介绍后的礼貌微笑与眼神疑惑并存，脸部一致。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "1a079fc6-ca4f-4b46-a606-6c42997c39f6",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T21:42:55.143Z",
+      "finishedAt": "2026-12-24T21:47:41.483Z",
+      "durationMs": 286340,
+      "reason": "两人握手，林晚“程总您好。”口型段到位，姿态自然。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "1e95ed2f-56fd-4dbd-9c99-6340716d6caf",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T21:45:15.349Z",
+      "finishedAt": "2026-12-24T21:49:47.618Z",
+      "durationMs": 272269,
+      "reason": "周明侧身引路、程昱点头转身走向走廊，动作连贯，服装一致。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch9_seg03-my22grbc",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T21:21:23.016Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_9.json；服装按定妆图；按 ch_9.json 新拆 35 段。"
+    },
+    {
+      "id": "prompts-ch9_seg03-my22grbc",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T21:21:23.016Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 5 行逐字命中 ch_9.json / 台词 66 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch9_seg03-my2382az",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:36.971Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg03/u1_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u2-ch9_seg03-my2382az",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:36.971Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg03/u2_f.png），参考图 chengyu+lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u3-ch9_seg03-my2382az",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:36.971Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg03/u3_f.png），参考图 zhou+chengyu；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "clip-review-ch9_seg03-my25qgep",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T22:52:54.289Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch9_seg03-my25qtnj",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T22:53:11.455Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac 48k stereo（2026-12-25 音频修复：保留 HappyWan 原带音轨，不另配乐）；1677999 B；烧 5 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch9_seg03-my25uwis",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T22:56:21.796Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch9_seg03 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-006-batch-ch9.md。"
+    },
+    {
+      "id": "verify-ch9_seg03-my25v3kv",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T22:56:30.943Z",
+      "status": "pass",
+      "detail": "2026-12-25 音频修复后复验：validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264 + AAC 48k stereo 保留原带音轨 / cost $0.0315 / attempts 6）；余额滚动差一致；xl-stitch v7 与 xl-verify-evolve v4 已按用户纠偏更新。"
+    },
+    {
+      "id": "stitch-audio-ch9_seg03-my2s8yg5",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-25T09:23:09.028Z",
+      "status": "warn",
+      "detail": "audio-qc（xl-stitch v7，保留原带音轨）：u1 -27.1/-10.8；u2 -21/-6.8；u3 -20.1/-6.2；final 15s -22.6/-6.2（LUFS/真峰值dBFS）；⚠ 成片 integrated -22.6 LUFS 不在建议 -18 ~ -14（偏小）；u1 → u2 响度差 6.1 LU > 3"
+    },
+    {
+      "id": "voice-post-ch9_seg03-20261225-01",
+      "gate": "xl-dialogue-voice-post",
+      "at": "2026-12-25T15:03:31.000Z",
+      "status": "pass",
+      "detail": "用户点名把 ch9 剩下片段旁白改人物独白；Qwen3-TTS-12Hz-0.6B-Base + 参考音克隆林晚音色补录 3 条画外独白（u: u1,u2,u3）；原音轨 0 dB 完整保留（原人物台词语音未降/未替换）；新 ASS 按实际出声时段；成片 15.000s/854x480/24fps/360帧/h264+aac；-17.9 LUFS / -3.6 dBTP；$0。详见 data/xl/ch9/seg03/voice.md。"
+    },
+    {
+      "id": "stitch-rework-ch9_seg03-20261225-01",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T15:03:31.000Z",
+      "status": "pass",
+      "detail": "v2 内心独白版：data/xl/ch9/seg03/concat.mp4（无字幕基片）+ 新 ASS + 新混音（原音轨 0 dB + 3 条 TTS 于空档 adelay，amix normalize=0，alimiter limit=0.84 level=0，post 1.3dB）；15.000s/854x480/24fps/h264+aac 192k。"
+    },
+    {
+      "id": "voice-post-ch9_seg03-20261225-02",
+      "gate": "xl-dialogue-voice-post",
+      "at": "2026-12-25T15:41:48.000Z",
+      "status": "pass",
+      "detail": "用户要求把第九章去掉背景音乐。无对白 unit（u1）HPSS 只留 percussive + seg02 提取纯底噪床；有对白 unit（u2,u3）htdemucs vocals stem + 底噪床；TTS 独白干声与字幕不变；成片 15.000s/854x480/24fps/360帧/h264+aac；-17.8 LUFS / -4.5 dBTP；ASR 命中；$0。详见 data/xl/ch9/seg03/voice.md。"
+    },
+    {
+      "id": "stitch-rework-ch9_seg03-20261225-02",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T15:41:48.000Z",
+      "status": "pass",
+      "detail": "v3 去背景音乐版：data/xl/ch9/seg03/concat.mp4 + 原 ASS + 新混音（bed: 无对白 P-only+amb / 有对白 demucs vocals+amb；TTS 各 −21.5 LUFS；amix normalize=0；post 0.8 dB；alimiter limit=0.84:level=0）；15.000s/854x480/24fps/360 帧/h264+aac 192k；备份 data/xl/ch9/seg03/_backup_v2/。"
+    },
+    {
+      "id": "voice-post-ch9_seg03-20261226-01",
+      "gate": "xl-dialogue-voice-post",
+      "at": "2026-12-25T19:08:37.000Z",
+      "status": "pass",
+      "detail": "v4 返工（用户：14 条独白音色偏离需重新生成 + 独白字幕加（））：本段独白字幕 3 条加全角括号；原音轨/去音乐净底床不变；画面沿用 v1；成片 15.000s/854x480/24fps/360帧/h264+aac；-17.8 LUFS / -4.5 dBTP；$0。详见 data/xl/ch9/seg03/voice.md。"
+    },
+    {
+      "id": "stitch-rework-ch9_seg03-20261226-01",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T19:08:37.000Z",
+      "status": "pass",
+      "detail": "v4：从 data/xl/ch9/seg03/concat.mp4 + 新 ASS（独白行（））+ 净底床（3 条 TTS，逐条 −21.5 LUFS，amix normalize=0，post 0.8 dB，alimiter limit=0.84:level=0）重编码；15.000s/854x480/24fps/h264+aac 192k；备份 data/xl/ch9/seg03/_backup_v3/。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch9/ch9_seg03_15s.mp4",
+    "subtitlePath": "assets/renders/ch9/ch9_seg03_15s.ass",
+    "previewPath": "assets/renders/ch9/ch9_seg03_15s_preview.png",
+    "voiceNotes": "data/xl/ch9/seg03/voice.md",
+    "originalBackup": "data/xl/ch9/seg03/_backup_v1/ch9_seg03_15s.v1.mp4"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 27.49,
+    "balanceAfterUsd": 27.4585,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T22:56:30.943Z",
+    "note": "ch9 批次滚动余额：期初 $27.554（opentv doctor 2026-12-25 05:13 实测）→ 程昱商务定妆 $0.001 → 27.553；本段按 attempts 合计滚动扣减。批次末 opentv doctor 实测 $26.437，较滚动值 $26.438 差 $0.001（余额仅 3 位小数显示取整；见 data/xl/ch9/BATCH_REPORT.md）。"
+  },
+  "rework": {
+    "by": "user",
+    "at": "2026-12-25T15:03:31.000Z",
+    "request": "把第九章里面的旁白也换成角色的内心独白",
+    "scope": "只做 ch9_seg03；字幕旁白 → 林晚第一人称内心独白（kind=inner，画外音）；原人物台词语音与音轨完整保留（原音轨 0 dB 不降、不替换，TTS 只放在无对白的空档）；画面/首帧/raw clips 沿用 v1，不重生成；Qwen3-TTS 0.6B 克隆林晚音色后期补录；重烧 ASS 并重出 15s 成片。",
+    "v1Archive": "data/xl/ch9/seg03/_backup_v1/（beats/prompts/compose/gate/review/verify/workorder/ASS/成片）",
+    "rules": "2026-12-25 晚新规：旁白改主视角第一人称内心独白；固定声线画外音、嘴唇闭合不对口型；声音只写人物说话声+音效、无 BGM；不得覆盖/压过原人物台词语音。",
+    "v4": {
+      "by": "user",
+      "at": "2026-12-25T19:08:37.000Z",
+      "request": "图中 14 条独白音色偏离严重需重新生成；内心独白字幕用（）括起来，与人物实际说话区分",
+      "scope": "只做 ch9（本段 ch9_seg03）：(1) 字幕层所有内心独白加全角括号（76 配音 + 10 未配音文本）；(2) 本段无重生成独白；画面/首帧/raw clips 沿用 v1；不花钱（$0）。",
+      "backup": "data/xl/ch9/seg03/_backup_v3/"
+    }
+  },
+  "voicePatch": {
+    "kind": "post-production-tts",
+    "requestedBy": "user",
+    "at": "2026-12-25T15:03:31.000Z",
+    "engine": "Qwen3-TTS-12Hz-0.6B-Base (local, CUDA bfloat16, sdpa; qwen_webui :7862 /_tts)",
+    "costUsd": 0,
+    "notes": "data/xl/ch9/seg03/voice.md",
+    "voiceDir": "assets/renders/ch9/seg03/voice",
+    "reference": {
+      "audio": "assets/renders/ch9/by_segment/12月25日 (1).mp3",
+      "audioSec": 2.952,
+      "text": "没有，就是……不太擅长这种集体活动。"
+    },
+    "originalBackup": "data/xl/ch9/seg03/_backup_v1/ch9_seg03_15s.v1.mp4",
+    "changed": [
+      "text/subtitles: third-person narration lines -> 林晚 first-person inner monologue (kind=inner); multi-line narration merged into one TTS line per unit",
+      "audio: added Qwen3-TTS cloned inner monologue lines into narration slots; ORIGINAL AUDIO TRACK KEPT UNTOUCHED at 0 dB (all original character dialogue/ambient preserved, no volume reduction, no replacement)",
+      "video: re-rendered from data/xl/ch9/seg03/concat.mp4 with new ASS; picture content unchanged but stream re-encoded",
+      "audio v3: background music removed (speech-free units HPSS P-only+ambience; dialogue units htdemucs vocals+ambience); TTS/picture unchanged"
+    ],
+    "voiceTimingsSec": {
+      "u1": [
+        0.35,
+        4.29
+      ],
+      "u2": [
+        5.35,
+        7.05
+      ],
+      "u3": [
+        12.14,
+        14.5
+      ]
+    },
+    "subtitleTimingsSec": {
+      "u1": [
+        0.35,
+        4.42
+      ],
+      "u2": [
+        5.35,
+        7.18
+      ],
+      "u3": [
+        12.14,
+        14.63
+      ]
+    },
+    "voiceGainsDb": {
+      "u1": 4.1,
+      "u2": 1.4,
+      "u3": 1.9,
+      "bed": 0,
+      "post": 0.8,
+      "limiter": 0.84
+    },
+    "loudness": {
+      "integratedLufs": -17.8,
+      "truePeakDbtp": -4.5
+    },
+    "video": {
+      "durationSec": 15.0,
+      "width": 854,
+      "height": 480,
+      "fps": 24,
+      "frames": 360,
+      "audio": "aac 48000 Hz stereo 192 kbps",
+      "sizeBytes": 1792500
+    },
+    "finalSha256": "b180f22bdcec98ede2f426148599f9783220a05712953f474e5c2806a676c822",
+    "files": {
+      "u1": "assets/renders/ch9/seg03/voice/u1_linwan_inner.wav",
+      "u2": "assets/renders/ch9/seg03/voice/u2_linwan_inner.wav",
+      "u3": "assets/renders/ch9/seg03/voice/u3_linwan_inner.wav"
+    },
+    "asr": {
+      "engine": "faster-whisper small (zh, CPU)",
+      "text": "我才入职两周有什么值得大赛评委久仰大名的但我还是礼貌地握了握手程总 您好顾总在办公室等您我看着周明引他往走廊进头走",
+      "expected": "我才入职两周，有什么值得大赛评委“久仰大名”的？ 但我还是礼貌地握了握手： 程总您好。 顾总在办公室等您。 我看着周明引他往走廊尽头走。",
+      "note": "全片 ASR 回读；同音字需归一后核对；原人物台词应原样出现（原音轨未改）。"
+    },
+    "musicRemoval": {
+      "at": "2026-12-25T15:41:48.000Z",
+      "requestedBy": "user",
+      "request": "把第九章的背景音乐也去了",
+      "method": "逐 unit 5s 48k stereo：无对白 unit 用 librosa HPSS (n_fft=2048/hop=512/margin=3.0) 只留 percussive（丢 H 与 residual），增益 min(0.0075/rms, 0.22/peak)，叠纯底噪床（seg02 u1 提取的 HPSS P+0.30residual 无谐波，rms 0.0035）；有对白 unit 用 htdemucs vocals stem（对白在 vocals、音乐进 other）+ 同底噪床；TTS 独白干声各自 −21.5 LUFS；amix normalize=0；post 到 −17.8 LUFS；alimiter limit=0.84:level=0；从 concat.mp4 + 原 ASS 重编码。",
+      "evidence": "v1 原轨频谱（每 unit）有稳定水平谐波线；处理后无对白 unit 只余瞬态+噪声；有对白 unit vocals stem ASR 逐字得到原对白（含 HappyWan 原带里工作单未列的对白）；成片 ASR 文案命中。",
+      "sha256Before": "1977b222aeffc842dc3c29db5a269574db2261bb7bb115f6aebf0933a33a279e",
+      "sha256After": "8c7bf74324a0c1b26e52f16e9d05c8bfa9e3b02c47d7f8e180554b7664563fef",
+      "savedAs": "v3(monologue+clean)",
+      "backup": "data/xl/ch9/seg03/_backup_v2/",
+      "metrics": {
+        "integratedLufs": -17.8,
+        "truePeakDbtp": -4.5,
+        "durationSec": 15.0,
+        "sizeBytes": 1788187
+      },
+      "voiceGainsDb": {
+        "u1": 4.1,
+        "u2": 1.4,
+        "u3": 1.9,
+        "bed": 0,
+        "post": 0.8,
+        "limiter": 0.84
+      },
+      "units": [
+        {
+          "unit": "u1",
+          "mode": "HPSS-P-only+amb",
+          "hasSpeech": false,
+          "gain": 2.44,
+          "rms": 0.0075
+        },
+        {
+          "unit": "u2",
+          "mode": "demucs-vocals+amb",
+          "hasSpeech": true
+        },
+        {
+          "unit": "u3",
+          "mode": "demucs-vocals+amb",
+          "hasSpeech": true
+        }
+      ],
+      "asr": "我才入职两周有什么值得大赛评委久仰大名的但我还是礼貌地握了握手程总 您好顾总在办公室等您我看着周明引他往走廊尽头走"
+    },
+    "subtitleParens": {
+      "at": "2026-12-25T19:08:37.000Z",
+      "requestedBy": "user",
+      "rule": "字幕显示层：内心独白（kind=inner，含 10 条未配音的纯文本独白）用全角括号（…）包住；对白、手机消息不加括号。dialogues[].text 与 prompt 引号原文仍不带括号。",
+      "scope": "ch9 全章 seg01–seg35，共 86 条独白字幕（76 条配音 + 10 条未配音文本）",
+      "note": "旧 v2 已完成段按用户 2026-12-26 要求回改；params 不加 subtitleConvention 标记（ch9 有手机消息字幕（消息）而无 kind=message，v2 强检会误报）。"
+    }
+  }
+}

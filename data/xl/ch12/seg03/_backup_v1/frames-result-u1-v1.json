@@ -1,0 +1,34 @@
+{
+  "unit": "u1",
+  "nodeId": "s03-frame-u1",
+  "jobId": "acc5360c-569a-45d2-b12b-56a5c31f9a58",
+  "jobStatus": "completed",
+  "startedAt": "2026-12-25T18:53:15.805Z",
+  "finishedAt": "2026-12-25T18:54:43.929Z",
+  "durationMs": 88125,
+  "nodeStatus": "completed",
+  "lastCostUsd": 0.001,
+  "asset": {
+    "imageOrigin": {
+      "model": "opendesign:nano-banana-3-lite",
+      "providerId": "opendesign-account",
+      "mode": "image-to-image"
+    },
+    "id": "asset-f4555b37",
+    "relativePath": "assets/images/s03-frame-u1-1-214e96.jpg",
+    "kind": "image",
+    "category": "image",
+    "role": "first_frame",
+    "mimeType": "image/jpeg",
+    "name": "s03-frame-u1-1.jpg",
+    "width": 1344,
+    "height": 756,
+    "sizeBytes": 592024,
+    "createdAt": "2026-12-25T18:54:43.595Z"
+  },
+  "candidatePath": "E:/Project/web_book_new/temp/xl-batch/run/ch12_seg03/frames/u1.jpg",
+  "mimeType": "image/jpeg",
+  "width": 1344,
+  "height": 756,
+  "model": "opendesign:nano-banana-3-lite"
+}

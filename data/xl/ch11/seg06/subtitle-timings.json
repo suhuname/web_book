@@ -1,0 +1,57 @@
+[
+  {
+    "speaker": "苏漫（消息）",
+    "text": "怎么样？见面了吗？说话了吗？气氛尴尬吗？？？",
+    "start": 0.3,
+    "end": 4.75,
+    "kind": "message",
+    "sender": "苏漫",
+    "render": true,
+    "style": "Message",
+    "displayText": "苏漫：怎么样？见面了吗？说话了吗？气氛尴尬吗？？？",
+    "displayStart": 0.3,
+    "displayEnd": 5
+  },
+  {
+    "speaker": "林晚（消息）",
+    "text": "见了，说了，尴尬。",
+    "start": 5.3,
+    "end": 8.17,
+    "kind": "message",
+    "sender": "林晚",
+    "render": true,
+    "style": "MessageLeft",
+    "displayText": "林晚：见了，说了，尴尬。",
+    "displayStart": 5.3,
+    "displayEnd": 10
+  },
+  {
+    "speaker": "苏漫（消息）",
+    "text": "具体点！！！",
+    "start": 8.27,
+    "end": 9.65,
+    "kind": "message",
+    "sender": "苏漫",
+    "render": false,
+    "embedded": "diegetic-bubble"
+  },
+  {
+    "speaker": "苏漫（消息）",
+    "text": "林晚你是不是有什么大病？人家等了你三年，你就回他一个'挺好的'？",
+    "start": 10.3,
+    "end": 13.2,
+    "kind": "message",
+    "sender": "苏漫",
+    "render": true,
+    "style": "MessageTop",
+    "displayText": "苏漫：林晚你是不是有什么大病？人家等了你三年，\n你就回他一个'挺好的'？",
+    "displayStart": 10.3,
+    "displayEnd": 15
+  },
+  {
+    "speaker": "林晚·内心独白",
+    "text": "（我盯着那行字，不知道该回什么。）",
+    "start": 13.3,
+    "end": 14.65
+  }
+]

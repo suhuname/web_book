@@ -1,0 +1,18 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.44,0:00:01.46,Default,,0,0,0,,{\fad(120,120)}早啊，林晚！
+Dialogue: 0,0:00:01.96,0:00:02.44,Default,,0,0,0,,{\fad(120,120)}……早。
+Dialogue: 0,0:00:03.02,0:00:04.80,Default,,0,0,0,,{\fad(120,120)}怎么不上去？电梯到了。
+Dialogue: 0,0:00:05.56,0:00:09.90,Default,,0,0,0,,{\fad(120,120)}我暗暗松了口气——至少不用独自面对那扇门后面的一切。
+Dialogue: 0,0:00:10.00,0:00:13.06,Default,,0,0,0,,{\fad(120,120)}对了，顾总今天早上来得很早，六点多就到了。
+Dialogue: 0,0:00:13.46,0:00:14.86,Default,,0,0,0,,{\fad(120,120)}也不知道昨晚睡没睡好。

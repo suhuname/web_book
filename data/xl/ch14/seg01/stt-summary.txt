@@ -1,0 +1,8 @@
+﻿ch14_seg01 u3 声音抽检（faster-whisper small，zh，vad_filter=true）
+- v1（旧 v3，留档 raw/u3.v1.mp4）：3 段语音
+  [0.00-1.58] 凌晚还没来得及回复
+  [1.58-3.16] 第二条消息就追了过来
+  [3.16-4.78] 不急 慢慢来
+- attempt3（新 v5，raw/u3.mp4）：VAD 后 0 段语音 → 消息与旁白都不再念出。
+  ffmpeg volumedetect mean -42.3 dB / max -18.8 dB（保留音效，非静音）；无 BGM。
+  无 VAD 的裸转写有 1 条 [0.00-1.00]「对了」(avg_logprob -1.78, no_speech_prob 0.51) → 判为噪声幻觉；VAD 过滤后为空。

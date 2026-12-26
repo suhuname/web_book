@@ -1,0 +1,86 @@
+{
+  "project": "星落之城 第五章 片段04 白汽",
+  "style": "cinematic",
+  "model": "MiniMax-H3-Lite",
+  "resolution": "480P",
+  "ratio": "16:9",
+  "duration": 4,
+  "shots": [
+    {
+      "id": "s04-u1",
+      "title": "白汽",
+      "description": "中景，一股白汽从粉店门里涌出来扑到她面前，她脚步一停，随后抬脚走进店门，店里的日光灯和吊扇的影掠过她的脸",
+      "soundscape": "蒸笼泄气的嘶声、抽油烟机的低鸣、吊扇转动的呼呼声、她鞋底踩过门槛的一声",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景固定",
+          "action": "白汽扑到镜头前，她停住"
+        },
+        {
+          "at": 3.0,
+          "camera": "跟拍进门",
+          "action": "她抬脚跨进店里"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s04_u1_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261117_234809_s04-u1_白汽.mp4",
+      "task_id": "464394740060761",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s04-u2",
+      "title": "一碟肠粉",
+      "description": "过肩中景，大姐站在不锈钢台后一边擦手一边说话，把一碟肠粉推到她面前，碟边的酱油晃了一下，画面前景是她的肩背",
+      "soundscape": "瓷碟推过不锈钢台面的刮擦声、蒸汽、吊扇、店外街道的人声",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "过肩中景",
+          "action": "大姐擦手、低头看碟子"
+        },
+        {
+          "at": 3.0,
+          "camera": "固定",
+          "action": "把碟子推过来，汤水晃了一下"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s04_u2_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261117_234852_s04-u2_一碟肠粉.mp4",
+      "task_id": "464394587218477",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s04-u3",
+      "title": "眼角的纹",
+      "description": "近景，大姐笑了一下，手在围裙上又擦了一遍，眼角的纹路挤在一起，身后是腾起的白汽",
+      "soundscape": "围裙布料的摩擦声、蒸汽、她喉咙里一声很轻的笑",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景固定",
+          "action": "她笑起来，眼睛眯成一条缝"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s04_u3_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261117_234928_s04-u3_眼角的纹.mp4",
+      "task_id": "464394760774246",
+      "cost": 0.64,
+      "error": ""
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "project": "星落之城 ch5 台词测试 s11-u1",
+  "style": "cinematic",
+  "model": "MiniMax-H3-Lite",
+  "resolution": "480P",
+  "ratio": "16:9",
+  "duration": 6,
+  "shots": [
+    {
+      "id": "test-s11-u1-speech",
+      "title": "带台词",
+      "description": "近景，男生笑着开口说话，露出虎牙，单反挂在胸前轻轻晃，背景是观景台的玻璃和人群",
+      "soundscape": "观景台的人群低语、快门声、玻璃外的风声；男生（二十出头的年轻男声，语速偏快、带点笑）：\"哈哈，那我们都一样。\"",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景固定",
+          "action": "他笑着开口说话"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s11_u1_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_010515_test-s11-u1-speech_带台词.mp4",
+      "task_id": "464412498346550",
+      "cost": 0.96,
+      "error": ""
+    }
+  ]
+}

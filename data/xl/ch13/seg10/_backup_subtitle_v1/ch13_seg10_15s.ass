@@ -1,0 +1,15 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:04.92,Default,,0,0,0,,{\fad(120,120)}【顾深看起来一点都不紧张，甚至还端起桌上的水杯，不急不慢地喝了一口。林晚盯着他。】
+Dialogue: 0,0:00:05.60,0:00:09.36,Default,,0,0,0,,{\fad(120,120)}（他怎么这么淡定？我心里满是疑惑。）
+Dialogue: 0,0:00:10.00,0:00:14.78,Default,,0,0,0,,{\fad(120,120)}【然后，林晚看到了顾深放在桌下的那只手。】

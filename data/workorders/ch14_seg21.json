@@ -1,0 +1,438 @@
+{
+  "schemaVersion": 1,
+  "id": "ch14_seg21",
+  "chapter": 14,
+  "segment": 21,
+  "title": "有点不真实",
+  "createdAt": "2026-12-26T13:12:23.009Z",
+  "updatedAt": "2026-12-26T20:16:29.585Z",
+  "stage": "clips",
+  "next": [
+    "xl-clip-review"
+  ],
+  "source": {
+    "chapterFile": "data/chapters/ch_14.json",
+    "composeFile": "data/xl/ch14/seg21/compose.md",
+    "beatsFile": "data/xl/ch14/seg21/beats.md",
+    "promptsFile": "data/xl/ch14/seg21/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true,
+    "subtitleConvention": "v5"
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "中近景双人（小馆子靠窗木桌，顾深抬头发问，林晚夹起一只虾仁含糊回答）",
+      "camera": "镜头从顾深抬起的脸缓缓横移到林晚夹起虾仁的竹筷，再落到她的脸",
+      "action": "顾深留意到林晚泛红的眼眶，停下筷子抬头问她；林晚夹起一只虾仁送进嘴里，含糊地答了一句，咽下后又轻声补了一句，垂下眼；顾深抿唇安静地听。",
+      "dialogues": [
+        {
+          "speaker": "顾深",
+          "text": "怎么了？",
+          "kind": "spoken"
+        },
+        {
+          "speaker": "林晚",
+          "text": "没什么。",
+          "kind": "spoken"
+        },
+        {
+          "speaker": "林晚",
+          "text": "就是觉得……有点不真实。",
+          "kind": "spoken"
+        }
+      ],
+      "subtitle": "怎么了？\n没什么。\n就是觉得……有点不真实。",
+      "subtitleTimings": [
+        {
+          "speaker": "顾深",
+          "text": "怎么了？",
+          "start": 0.3,
+          "end": 1.09
+        },
+        {
+          "speaker": "林晚",
+          "text": "没什么。",
+          "start": 1.19,
+          "end": 1.98
+        },
+        {
+          "speaker": "林晚",
+          "text": "就是觉得……有点不真实。",
+          "start": 2.08,
+          "end": 4.65
+        }
+      ],
+      "prompt": "广州江边一家不高档的小馆子，夜晚，暖黄灯串，简单的木桌与塑料椅，窗外珠江波光粼粼、倒映一城灯火，邻座人影虚化，低饱和，35mm 胶片质感，浅景深，都市电影实拍。靠窗的旧木桌上摆着一盘剥好的虾仁、一小碟蘸料和几副竹筷。中近景双人：30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤，黑色皮鞋） 原本低着头，察觉到对面的安静，抬起眼看向 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫），手里捏着的竹筷停在碗沿，眉头微蹙，嘴唇轻启，低声发问，眼中带着关切。林晚垂下眼，用竹筷从盘里夹起一只莹白的虾仁送进嘴里，腮颊微微鼓着，嘴唇轻启，声音含糊地答了一句；她把虾仁慢慢咽下，筷子还停在碗边，嘴唇再次轻启，又轻声补了一句，睫毛低垂，眼里有一点说不清的怔忡。全片一个连续镜头，镜头在两人之间缓缓横移，不切镜。画面无任何文字、无字幕、无水印、无 logo。顾深问完便抿唇等着，林晚开口时他安静地听。 人物说话声：顾深，低沉克制的成熟男声，音高中低，标准普通话，语速偏慢，音量中等。顾深开口说（现场对白，日常原声、干声、无回音）：“怎么了？” 林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚开口说（现场对白，日常原声、干声、无回音）：“没什么。” 林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚开口说（现场对白，日常原声、干声、无回音）：“就是觉得……有点不真实。” 音效：小馆里邻桌的低声谈笑与碗碟轻碰、竹筷夹起虾仁的轻响、窗外江风拂过灯串的细声。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、菜单、价目表、招牌、墙贴上的可读文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州江边小馆子，夜晚，暖黄灯串，窗外珠江灯火。中近景双人：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在旧木桌旁，筷子正夹起一只莹白的虾仁，眼眶还带着一点红，抬眼看向对面；参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤，黑色皮鞋） 坐在她对面，手里捏着竹筷停在碗沿，抬眼关切地望着她，正要开口。桌上是一盘剥好的虾仁。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、招牌文字、菜单文字、价目表文字、灯箱文字",
+      "refs": [
+        "lin_cf",
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch14/seg21/u1_f.png",
+      "clipPath": "assets/renders/ch14/seg21/raw/u1.mp4",
+      "status": "generated",
+      "attemptCount": 1,
+      "videoCostUsd": 0.019,
+      "notes": "节拍 0-6 → u1：顾深抬头关切发问，林晚夹起一只虾仁送进嘴里，含糊地回答，又轻声说只是觉得有点不真实。顾深与林晚依次现场开口（固定声线、干声无回音），说话时另一人闭唇；无内心独白。（subtitleTimings 为初排，出片后按实际出声校正）"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "近景双人（顾深放下筷子，认真地看着林晚，目光里带着一点心疼）",
+      "camera": "镜头缓缓推近顾深的脸，又轻轻带到林晚泛红的眼睛",
+      "action": "顾深听完，把手里捏着的竹筷轻轻搁在碗沿上，身子微微前倾，认真地看着林晚，眉头轻蹙，目光里透出一点心疼；林晚握着筷子，安静地迎上他的注视。",
+      "dialogues": [
+        {
+          "speaker": "旁白",
+          "text": "顾深放下筷子，认真地看着林晚，目光里带着一点心疼。",
+          "kind": "narration"
+        }
+      ],
+      "subtitle": "【顾深放下筷子，认真地看着林晚，目光里带着一点心疼。】",
+      "subtitleTimings": [
+        {
+          "speaker": "旁白",
+          "text": "【顾深放下筷子，认真地看着林晚，目光里带着一点心疼。】",
+          "start": 5.3,
+          "end": 9.75
+        }
+      ],
+      "prompt": "广州江边一家不高档的小馆子，夜晚，暖黄灯串，简单的木桌与塑料椅，窗外珠江波光粼粼、倒映一城灯火，邻座人影虚化，低饱和，35mm 胶片质感，浅景深，都市电影实拍。灯光落在两人之间的桌面上，那盘虾仁安静地搁在桌心。近景双人：30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤，黑色皮鞋） 听完对面的话，把手里捏着的竹筷轻轻搁在碗沿上，双手交叠放在桌边，身子微微前倾，抬起眼认真地看着 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）。他的目光沉静而专注，眉头轻轻蹙起，眼底透出一点不易察觉的心疼，嘴唇抿成一条线，没有急着开口。林晚握着筷子坐在对面，抬眼迎上他的注视，睫毛轻轻一颤，眼里还留着一点湿意。全片一个连续镜头，镜头缓缓推近顾深的脸，不切镜。画面无任何文字、无字幕、无水印、无 logo。两人都全程嘴唇闭合、双唇静止；顾深放下筷子后并不出声。 全程无人物说话声，无人声。 音效：竹筷轻轻搁在瓷碗边的一声细响、小馆里隐约的邻桌谈笑、窗外远处江面传来的一声汽笛低鸣。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、菜单、价目表、招牌上的可读文字、墙贴文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州江边小馆子，夜晚，暖黄灯串，旧木桌，窗外珠江灯火。近景双人：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在桌旁，手里握着筷子，安静地抬眼看着他，眼眶还泛着一点红；参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤，黑色皮鞋） 已经把一双竹筷平放在碗沿上，身子微微前倾，认真地注视着她，目光里带着一点心疼。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、招牌文字、菜单文字、价目表文字",
+      "refs": [
+        "lin_cf",
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch14/seg21/u2_f.png",
+      "clipPath": "assets/renders/ch14/seg21/raw/u2.mp4",
+      "status": "generated",
+      "attemptCount": 1,
+      "videoCostUsd": 0.019,
+      "notes": "节拍 6-9 → u2：顾深听完林晚的话，放下筷子，认真而心疼地看着她。只有旁白（画外音，两人全程嘴唇闭合、双唇静止），无现场对白。（subtitleTimings 为初排，出片后按实际出声校正）｜v5 转换：旁白 1 / 消息 0 只上字幕；prompt 去原文与朗读句"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景双人（顾深看着林晚，认真而郑重地说出承诺）",
+      "camera": "镜头缓缓推近顾深的脸，最后把林晚听着的侧脸收进画面",
+      "action": "顾深看着林晚的眼睛，声音低而稳、一字一句地开口；林晚听着，握着筷子的手慢慢松开，眼眶一点点热起来，嘴唇轻轻抿着，眼里映着他的样子和身后的灯火。",
+      "dialogues": [
+        {
+          "speaker": "顾深",
+          "text": "林晚，往后你可以慢慢习惯，这些都不是梦。",
+          "kind": "spoken"
+        }
+      ],
+      "subtitle": "林晚，往后你可以慢慢习惯，这些都不是梦。",
+      "subtitleTimings": [
+        {
+          "speaker": "顾深",
+          "text": "林晚，往后你可以慢慢习惯，这些都不是梦。",
+          "start": 10.3,
+          "end": 14.75
+        }
+      ],
+      "prompt": "广州江边一家不高档的小馆子，夜晚，暖黄灯串，简单的木桌与塑料椅，窗外珠江波光粼粼、倒映一城灯火，邻座人影虚化，低饱和，35mm 胶片质感，浅景深，都市电影实拍。灯光勾出两人的轮廓，窗外的珠江水光在玻璃上映出细碎的亮。近景双人：30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤，黑色皮鞋） 身子微微前倾，认真地看着对面的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫），目光沉静而笃定，嘴唇轻启，声音不高却一字一句说得清晰而郑重，说到最后眼神里泛起一点温软的暖意。林晚安静地听着，握着筷子的手渐渐松开，眼眶一点点热起来，睫毛轻轻一颤，双唇抿着，眼里映着灯串的光和他专注的脸。全片一个连续镜头，镜头缓缓推近顾深的脸，再轻轻带上林晚的脸，不切镜。画面无任何文字、无字幕、无水印、无 logo。林晚全程嘴唇闭合，只有顾深开口。 人物说话声：顾深，低沉克制的成熟男声，音高中低，标准普通话，语速偏慢，音量中等。顾深开口说（现场对白，日常原声、干声、无回音）：“林晚，往后你可以慢慢习惯，这些都不是梦。” 音效：小馆里隐约的邻桌谈笑与碗碟声、窗外江风掠过灯串的轻响、她放轻的一声呼吸。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、菜单、价目表、招牌上的可读文字、墙贴文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州江边小馆子，夜晚，暖黄灯串，窗外珠江灯火。近景双人：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在桌旁，手里松握着筷子，抬眼怔怔望着对面，眼眶微红、嘴唇抿着；参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤，黑色皮鞋） 身子微微前倾，认真地注视着她，目光温柔而笃定，正要郑重开口；桌上是那盘虾仁和放下的竹筷。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、招牌文字、菜单文字、价目表文字、灯箱文字",
+      "refs": [
+        "lin_cf",
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch14/seg21/u3_f.png",
+      "clipPath": "assets/renders/ch14/seg21/raw/u3.mp4",
+      "status": "generated",
+      "attemptCount": 1,
+      "videoCostUsd": 0.019,
+      "notes": "节拍 9-15 → u3：顾深放下筷子后郑重开口：「林晚，往后你可以慢慢习惯，这些都不是梦。」顾深现场开口（固定声线、干声无回音），林晚全程闭唇听着、眼眶发热；无内心独白。（subtitleTimings 为初排，出片后按实际出声校正）"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch14/seg21/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "0408437e-c83a-4d48-b68f-ba9a4ea4e9a8",
+      "status": "accepted",
+      "createdAt": "2026-12-26T19:22:34.696Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s21-frame-u1",
+      "openTvRelativePath": "assets/images/s21-frame-u1-1-cc9b66.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州江边小馆子，夜晚，暖黄灯串，窗外珠江灯火。中近景双人：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在旧木桌旁，筷子正夹起一只莹白的虾仁，眼眶还带着一点红，抬眼看向对面；参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤，黑色皮鞋） 坐在她对面，手里捏着竹筷停在碗沿，抬眼关切地望着她，正要开口。桌上是一盘剥好的虾仁。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、招牌文字、菜单文字、价目表文字、灯箱文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch14/seg21/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "6e0abf52-137a-4cca-aa67-1092e70a48bc",
+      "status": "accepted",
+      "createdAt": "2026-12-26T19:22:58.700Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s21-frame-u2",
+      "openTvRelativePath": "assets/images/s21-frame-u2-1-522cd3.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州江边小馆子，夜晚，暖黄灯串，旧木桌，窗外珠江灯火。近景双人：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在桌旁，手里握着筷子，安静地抬眼看着他，眼眶还泛着一点红；参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤，黑色皮鞋） 已经把一双竹筷平放在碗沿上，身子微微前倾，认真地注视着她，目光里带着一点心疼。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、招牌文字、菜单文字、价目表文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch14/seg21/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "262c8e52-aa9c-4bf1-acf6-d8eaaa670292",
+      "status": "accepted",
+      "createdAt": "2026-12-26T19:23:14.763Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s21-frame-u3",
+      "openTvRelativePath": "assets/images/s21-frame-u3-1-590e18.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州江边小馆子，夜晚，暖黄灯串，窗外珠江灯火。近景双人：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在桌旁，手里松握着筷子，抬眼怔怔望着对面，眼眶微红、嘴唇抿着；参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤，黑色皮鞋） 身子微微前倾，认真地注视着她，目光温柔而笃定，正要郑重开口；桌上是那盘虾仁和放下的竹筷。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、招牌文字、菜单文字、价目表文字、灯箱文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch14/seg21/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "e6c2a89b-8abf-448a-8478-f3cd695b8ac1",
+      "status": "generated",
+      "createdAt": "2026-12-26T20:12:59.140Z",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s21-video-u1",
+      "openTvRelativePath": "assets/videos/s21-video-u1-1-14eb1b.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch14/seg21/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "c4ec5288-f7cc-40cf-83c8-f148075d2f7f",
+      "status": "generated",
+      "createdAt": "2026-12-26T20:12:59.142Z",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s21-video-u2",
+      "openTvRelativePath": "assets/videos/s21-video-u2-1-bbb158.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch14/seg21/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "04c48b76-0712-4412-af34-d1d0b2ea20c6",
+      "status": "generated",
+      "createdAt": "2026-12-26T20:12:59.143Z",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s21-video-u3",
+      "openTvRelativePath": "assets/videos/s21-video-u3-1-6d925d.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "0408437e-c83a-4d48-b68f-ba9a4ea4e9a8",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T19:22:34.696Z",
+      "finishedAt": "2026-12-26T19:23:42.807Z",
+      "durationMs": 68111
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "6e0abf52-137a-4cca-aa67-1092e70a48bc",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T19:22:58.700Z",
+      "finishedAt": "2026-12-26T19:24:24.813Z",
+      "durationMs": 86113
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "262c8e52-aa9c-4bf1-acf6-d8eaaa670292",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T19:23:14.763Z",
+      "finishedAt": "2026-12-26T19:24:02.860Z",
+      "durationMs": 48097
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "e6c2a89b-8abf-448a-8478-f3cd695b8ac1",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T20:12:59.140Z",
+      "finishedAt": "2026-12-26T20:16:29.496Z",
+      "durationMs": 210355
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "c4ec5288-f7cc-40cf-83c8-f148075d2f7f",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T20:12:59.142Z",
+      "finishedAt": "2026-12-26T20:15:49.440Z",
+      "durationMs": 170298
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "04c48b76-0712-4412-af34-d1d0b2ea20c6",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T20:12:59.143Z",
+      "finishedAt": "2026-12-26T20:15:45.443Z",
+      "durationMs": 166300
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch14_seg21-my4fvlso",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-26T13:12:23.064Z",
+      "status": "pass",
+      "detail": "五节拍齐全（0-3/3-6/6-9/9-12/12-15）；按 ch_14.json 续拆；对白逐字正文；v3 按四问归属：只有心里话/念头为林晚内心独白，人物状态/动作/全知叙事为第三人称旁白；服装按定妆图；内心独白字幕（）、旁白字幕【】。"
+    },
+    {
+      "id": "prompts-ch14_seg21-my4fvm0f",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-26T13:12:23.343Z",
+      "status": "pass",
+      "detail": "check-prompts 通过（v3）：五时间码 / 台词表 5 行（逐字对白 + 林晚第一人称内心独白 + 第三人称旁白 + 顾深消息）/ 共 54 字 ≤70 / 音效 / 负向词含背景音乐、配乐、BGM / 内心独白含更轻更内收 + 更重回音混响 / 独白（）与旁白【】字幕括号。"
+    },
+    {
+      "id": "units-ch14_seg21-my4fvm4d",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-26T13:12:23.485Z",
+      "status": "pass",
+      "detail": "3×5s（0-5/5-10/10-15）连续；v3 四类发声（spoken/inner/message/narration）入 prompt、subtitle 与 subtitleTimings（独白（）/旁白【】/对白消息无括号）；固定声线短语 + 内心独白或旁白声线原句 + 原文 + 音效；negativePrompt 含背景音乐、配乐、BGM；subtitleTimings 初排。"
+    },
+    {
+      "id": "v5-convert-ch14_seg21-my4szf4m",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-26T19:19:16.053Z",
+      "status": "pass",
+      "detail": "xl-flow-run migrate-v5：{\"narr\":1,\"inner\":0,\"spoken\":4,\"msg\":0,\"removedVoiceBlocks\":1,\"units\":[{\"unit\":\"u1\",\"narr\":0,\"inner\":0,\"spoken\":3,\"msg\":0,\"promptChanged\":true},{\"unit\":\"u2\",\"narr\":1,\"inner\":0,\"spoken\":0,\"msg\":0,\"promptChanged\":true},{\"unit\":\"u3\",\"narr\":0,\"inner\":0,\"spoken\":1,\"msg\":0,\"promptChanged\":true}]}"
+    },
+    {
+      "id": "firstframe-ch14_seg21-my4tk4tk",
+      "gate": "xl-firstframe",
+      "at": "2026-12-26T19:35:22.472Z",
+      "status": "pass",
+      "detail": "首帧 3 张 accepted（u1:1344x756 u2:1344x756 u3:1344x756）：已看图检查脸部 / 服装 / 站位 / 光色 / 无字；frames[] 与 attempts[] 回填，unit frame_ready → xl-video-gate。"
+    },
+    {
+      "id": "flow-gate-ch14_seg21-my4tkho7",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T19:35:39.127Z",
+      "status": "pass",
+      "detail": "xl-flow-run gate：3 unit 机械检查全过（价格/画幅/时长/首帧 accepted/refs/提示词-v5/negative/预算 0.003+3×0.0095=0.0315 ≤ hardCap 0.06）；模型已确认视觉项 → gate_pass。"
+    }
+  ],
+  "route": [
+    "xl-clip-review",
+    "xl-stitch",
+    "xl-production-log",
+    "xl-verify-evolve"
+  ]
+}

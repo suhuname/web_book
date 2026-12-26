@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.80,0:00:04.70,Default,,0,0,0,,{\fad(120,120)}晚安。明天……程昱会来公司一趟。你准备好的话，就正常展示。
+Dialogue: 0,0:00:05.50,0:00:07.80,Default,,0,0,0,,{\fad(120,120)}林晚盯着这行字看了很久。
+Dialogue: 0,0:00:08.00,0:00:09.80,Default,,0,0,0,,{\fad(120,120)}他是在提醒她，也在保护她。
+Dialogue: 0,0:00:10.40,0:00:12.40,Default,,0,0,0,,{\fad(120,120)}屏幕上方忽然又弹出一条消息提示。
+Dialogue: 0,0:00:12.60,0:00:14.20,Default,,0,0,0,,{\fad(120,120)}是一个陌生号码。

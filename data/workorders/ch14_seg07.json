@@ -1,0 +1,558 @@
+{
+  "schemaVersion": 1,
+  "id": "ch14_seg07",
+  "chapter": 14,
+  "segment": 7,
+  "title": "正常上下班",
+  "createdAt": "2026-12-26T13:12:10.573Z",
+  "updatedAt": "2026-12-26T17:33:27.213Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_14.json",
+    "composeFile": "data/xl/ch14/seg07/compose.md",
+    "beatsFile": "data/xl/ch14/seg07/beats.md",
+    "promptsFile": "data/xl/ch14/seg07/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true,
+    "subtitleConvention": "v5"
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "中近景（茶水间小桌边，林晚脸颊绯红，结巴着开口）",
+      "camera": "镜头从林晚攥紧筷子的手缓缓上移到她通红的脸，轻微推近",
+      "action": "林晚耳根还红着，抬手挡了一下脸又放下，眼神闪躲，结结巴巴解释了两句；沈瑶在画前端着咖啡，嘴唇闭着，挑眉听着。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "我们——",
+          "kind": "spoken"
+        },
+        {
+          "speaker": "林晚",
+          "text": "我们就是正常上下班——",
+          "kind": "spoken"
+        }
+      ],
+      "subtitle": "我们——\n我们就是正常上下班——",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚",
+          "text": "我们——",
+          "start": 1.86,
+          "end": 2.3
+        },
+        {
+          "speaker": "林晚",
+          "text": "我们就是正常上下班——",
+          "start": 2.3,
+          "end": 4.76
+        }
+      ],
+      "prompt": "星澜文化茶水间，中午，暖白灯光，浅木色小桌、咖啡机与玻璃门，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中近景：28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在小桌边，脸颊和耳根还留着红晕，一只手攥着筷子，另一只手抬起挡脸又放下，眼睛躲着对面，嘴唇开合，结结巴巴地解释，声音越说越低。28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇） 端着咖啡站在桌对面，一侧肩膀入画，只是挑眉听着，嘴唇闭合，没有插话。镜头从她攥筷子的手缓缓上移到脸，再轻轻推近。全片一个连续镜头，不切镜。画面无任何文字、无字幕、无水印、无 logo。只有林晚开口说话，沈瑶全程嘴唇闭合、双唇静止、不对口型。 人物说话声：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚开口说（现场对白，日常原声、干声、无回音）：“我们——” 林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚开口说（现场对白，日常原声、干声、无回音）：“我们就是正常上下班——” 音效：茶水间空调送风底噪、筷子轻碰餐盒的细响、远处办公区模糊的人声。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、餐盒上的可读标签文字、背景玻璃门上的字、咖啡杯 logo",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，星澜文化茶水间，中午，暖白灯光，浅木色小桌、咖啡机与玻璃门，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在小桌边，脸颊绯红，一只手抬到脸侧，眼神闪躲，面前是餐盒；参考图2的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇） 端着咖啡站在桌对面，一侧肩膀入画，高马尾黑衬衫，正挑眉看着她。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、餐盒标签、咖啡杯 logo、玻璃门文字",
+      "refs": [
+        "lin_cf",
+        "shen"
+      ],
+      "framePath": "assets/keyframes/ch14/seg07/u1_f.png",
+      "clipPath": "assets/renders/ch14/seg07/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 0-6 → u1：林晚脸红结巴，连说两截「我们——」「我们就是正常上下班——」。只有林晚现场开口；沈瑶听、全程闭唇。（subtitleTimings 已按最终 raw 的 STT 词级时间戳校正；v5 旁白只上字幕不算出声）｜v5 转换：现场对白照旧（固定声线短语 + 逐字原文，干声无回音；字幕不加括号，听者闭唇）；prompt 原文未改。本单元无旁白、无手机消息。｜STT 校时（faster-whisper small，无 initial_prompt，clip 内词级时间 + unit.startSec=0）：STT：林晚「我们——」（词级首个「我们」1.86–2.30）紧接第二个「我们就是正常上下班——」（2.30–4.76）；实测两段同一句子连续说出、中间无长停顿，保留原破折号与两条初排字幕切分，首尾按词级改。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "近景（沈瑶挑眉打断，端着咖啡直起身，抬下巴点向走廊方向）",
+      "camera": "镜头从沈瑶的脸微微横移，带出她抬下巴示意的视线方向",
+      "action": "沈瑶挑眉打断林晚的话，端着咖啡直起身，抬了抬下巴朝走廊窗边示意，眼神笃定；林晚坐在对面，嘴唇抿紧，手停在餐盒边，不出声。",
+      "dialogues": [
+        {
+          "speaker": "沈瑶",
+          "text": "正常上下班？",
+          "kind": "spoken"
+        },
+        {
+          "speaker": "沈瑶",
+          "text": "你早上从顾总车上下来我看见了。",
+          "kind": "spoken"
+        }
+      ],
+      "subtitle": "正常上下班？\n你早上从顾总车上下来我看见了。",
+      "subtitleTimings": [
+        {
+          "speaker": "沈瑶",
+          "text": "正常上下班？",
+          "start": 5,
+          "end": 6.12
+        },
+        {
+          "speaker": "沈瑶",
+          "text": "你早上从顾总车上下来我看见了。",
+          "start": 6.7,
+          "end": 9.02
+        }
+      ],
+      "prompt": "星澜文化茶水间，中午，暖白灯光，浅木色小桌、咖啡机与玻璃门，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇） 站在小桌对面，挑了一下眉，毫不客气地打断对方，端着咖啡直起身，抬下巴朝走廊窗边示意，唇角带着看穿一切的笑，继续说道。28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在桌边，嘴唇抿成一条线，手指停在餐盒边，抬眼又飞快垂下，没有出声。镜头从她的脸微微横移，带出她下巴示意的方向。全片一个连续镜头，不切镜。画面无任何文字、无字幕、无水印、无 logo。只有沈瑶开口说话，林晚全程嘴唇闭合、双唇静止、不对口型。 人物说话声：沈瑶，清冷偏低的年轻女声，标准普通话，语速偏慢，音量偏小。沈瑶开口说（现场对白，日常原声、干声、无回音）：“正常上下班？” 沈瑶，清冷偏低的年轻女声，标准普通话，语速偏慢，音量偏小。沈瑶开口说（现场对白，日常原声、干声、无回音）：“你早上从顾总车上下来我看见了。” 音效：茶水间空调送风底噪、咖啡杯轻搁在桌面的细响、远处模糊的打印与说话声。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、餐盒标签文字、玻璃门贴字、咖啡杯 logo、墙面标识",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，星澜文化茶水间，中午，暖白灯光，浅木色小桌、咖啡机与玻璃门，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在小桌边，低头抿唇，面前是餐盒；参考图2的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇） 端着咖啡站在桌对面，抬下巴朝窗边示意，红唇微启正说话，眼神笃定带笑。暖白灯光落在桌前。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、餐盒标签、咖啡杯 logo、玻璃门文字",
+      "refs": [
+        "lin_cf",
+        "shen"
+      ],
+      "framePath": "assets/keyframes/ch14/seg07/u2_f.png",
+      "clipPath": "assets/renders/ch14/seg07/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 6-12 → u2：沈瑶挑眉打断，连说「正常上下班？」「你早上从顾总车上下来我看见了。」只有沈瑶开口；林晚全程闭唇、不抢话。（subtitleTimings 已按最终 raw 的 STT 词级时间戳校正；v5 旁白只上字幕不算出声）｜v5 转换：现场对白照旧（固定声线短语 + 逐字原文，干声无回音；字幕不加括号，听者闭唇）；prompt 原文未改。本单元无旁白、无手机消息。｜STT 校时（faster-whisper small，无 initial_prompt，clip 内词级时间 + unit.startSec=5）：STT：沈瑶「正常上下班？」5.00–6.12；「你早上从顾总车上下来」6.70–8.40 紧接「我看见了」8.40–9.02，后二段合为原第二条字幕 6.70–9.02（连续两小句，无标点改动）；句间实测停顿约0.58s。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "中近景→特写（沈瑶的目光扫向桌上的外卖粥盒，再回到林晚脸上）",
+      "camera": "镜头从沈瑶的脸缓缓下摇到她视线指向的餐盒，再上移到林晚噎住的脸",
+      "action": "沈瑶瞥了一眼桌上那只冒着热气的粥盒，抬手指了指，压着声音说出最后一句；林晚被堵得哑口无言，嘴唇闭紧，视线落在粥盒上，手指蜷起。",
+      "dialogues": [
+        {
+          "speaker": "沈瑶",
+          "text": "还有，他今天中午又给你带了那家你最爱吃的艇仔粥，当我看不见？",
+          "kind": "spoken"
+        }
+      ],
+      "subtitle": "还有，他今天中午又给你带了那家你最爱吃的艇仔粥，当我看不见？",
+      "subtitleTimings": [
+        {
+          "speaker": "沈瑶",
+          "text": "还有，他今天中午又给你带了那家你最爱吃的艇仔粥，当我看不见？",
+          "start": 10,
+          "end": 14.88
+        }
+      ],
+      "prompt": "星澜文化茶水间，中午，暖白灯光，浅木色小桌、咖啡机与玻璃门，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中近景：28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇） 站在对面，目光落在 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 手边冒着热气的餐盒上，抬手一指，红唇微启，压低声音开口。28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 哑口无言，抿紧嘴唇，视线落向餐盒。镜头从沈瑶的脸下摇到餐盒，再回到林晚。全片一个连续镜头，不切镜。画面无任何文字、无字幕、无水印、无 logo。只有沈瑶开口说话，林晚全程嘴唇闭合、双唇静止、不对口型。 人物说话声：沈瑶，清冷偏低的年轻女声，标准普通话，语速偏慢，音量偏小。沈瑶开口说（现场对白，日常原声、干声、无回音）：“还有，他今天中午又给你带了那家你最爱吃的艇仔粥，当我看不见？” 音效：指尖轻点桌面的两声、餐盒里热气细细的嘶响、茶水间外隐约的电话与人声底噪。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、餐盒上的可读标签文字、玻璃门贴字、咖啡杯 logo、墙面标识",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，星澜文化茶水间，中午，暖白灯光，浅木色小桌、咖啡机与玻璃门，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在桌边，低着头，嘴唇抿紧，手边一只掀开盖子的外卖餐盒，热气袅袅；参考图2的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇） 站在桌对面，指尖朝餐盒一指，看向林晚，红唇微启正说话。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、餐盒标签、咖啡杯 logo、玻璃门文字、墙面标语",
+      "refs": [
+        "lin_cf",
+        "shen"
+      ],
+      "framePath": "assets/keyframes/ch14/seg07/u3_f.png",
+      "clipPath": "assets/renders/ch14/seg07/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 12-15 → u3：沈瑶指了指林晚桌边的外卖粥盒，说出「还有，他今天中午……当我看不见？」。只有沈瑶开口；林晚被堵得全程闭唇、不对口型；粥盒无品牌文字。（subtitleTimings 已按最终 raw 的 STT 词级时间戳校正；v5 旁白只上字幕不算出声）｜v5 转换：现场对白照旧（固定声线短语 + 逐字原文，干声无回音；字幕不加括号，听者闭唇）；prompt 原文未改。本单元无旁白、无手机消息。｜STT 校时（faster-whisper small，无 initial_prompt，clip 内词级时间 + unit.startSec=10）：STT：沈瑶「还有」10.00–10.46；「他今天中午又给你带了那家」10.94–12.66；「你最爱吃的…粥」12.66–13.84；「当我看不见」13.84–14.88。同音误识「停载粥」→原文「艇仔粥」、「但我看不见」→原文「当我看不见」，保留逐字原文；整条字幕 10.00–14.88。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch14/seg07/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "9217da73-c0a2-44f7-b978-80c5c6e16fe8",
+      "status": "accepted",
+      "createdAt": "2026-12-26T13:18:41.933Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s07-frame-u1",
+      "openTvRelativePath": "assets/images/s07-frame-u1-1-f5d5ae.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/沈瑶_全身.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，星澜文化茶水间，中午，暖白灯光，浅木色小桌、咖啡机与玻璃门，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在小桌边，脸颊绯红，一只手抬到脸侧，眼神闪躲，面前是餐盒；参考图2的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇） 端着咖啡站在桌对面，一侧肩膀入画，高马尾黑衬衫，正挑眉看着她。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、餐盒标签、咖啡杯 logo、玻璃门文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch14/seg07/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "02a93d70-739a-4be3-97cf-ac29c8875dfd",
+      "status": "accepted",
+      "createdAt": "2026-12-26T13:19:37.993Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s07-frame-u2",
+      "openTvRelativePath": "assets/images/s07-frame-u2-1-812b6e.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/沈瑶_全身.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，星澜文化茶水间，中午，暖白灯光，浅木色小桌、咖啡机与玻璃门，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在小桌边，低头抿唇，面前是餐盒；参考图2的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇） 端着咖啡站在桌对面，抬下巴朝窗边示意，红唇微启正说话，眼神笃定带笑。暖白灯光落在桌前。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、餐盒标签、咖啡杯 logo、玻璃门文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch14/seg07/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "2adc6535-e801-45ff-8b7b-776a678120d0",
+      "status": "accepted",
+      "createdAt": "2026-12-26T13:20:02.049Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s07-frame-u3",
+      "openTvRelativePath": "assets/images/s07-frame-u3-1-837441.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/沈瑶_全身.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，星澜文化茶水间，中午，暖白灯光，浅木色小桌、咖啡机与玻璃门，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在桌边，低着头，嘴唇抿紧，手边一只掀开盖子的外卖餐盒，热气袅袅；参考图2的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇） 站在桌对面，指尖朝餐盒一指，看向林晚，红唇微启正说话。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、餐盒标签、咖啡杯 logo、玻璃门文字、墙面标语",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch14/seg07/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "e6fa95b9-35f1-484c-86bc-090cc9fa0e01",
+      "status": "pass",
+      "createdAt": "2026-12-26T16:33:54.817Z",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s07-video-u2",
+      "openTvRelativePath": "assets/videos/s07-video-u2-1-559cca.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000",
+      "meanVolumeDb": -23.4
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch14/seg07/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "67631040-c3e3-4e04-93be-462fd07e1fef",
+      "status": "pass",
+      "createdAt": "2026-12-26T16:33:54.817Z",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s07-video-u3",
+      "openTvRelativePath": "assets/videos/s07-video-u3-1-9465d4.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000",
+      "meanVolumeDb": -22.5
+    },
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch14/seg07/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "c9892f57-9073-4281-99f4-c970d0f643fc",
+      "status": "pass",
+      "createdAt": "2026-12-26T16:33:54.794Z",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s07-video-u1",
+      "openTvRelativePath": "assets/videos/s07-video-u1-1-334805.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000",
+      "meanVolumeDb": -24.7
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "9217da73-c0a2-44f7-b978-80c5c6e16fe8",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T13:18:41.933Z",
+      "finishedAt": "2026-12-26T13:20:02.048Z",
+      "durationMs": 80115
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "02a93d70-739a-4be3-97cf-ac29c8875dfd",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T13:19:37.993Z",
+      "finishedAt": "2026-12-26T13:21:16.158Z",
+      "durationMs": 98165
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "2adc6535-e801-45ff-8b7b-776a678120d0",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T13:20:02.049Z",
+      "finishedAt": "2026-12-26T13:22:04.204Z",
+      "durationMs": 122155
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "e6fa95b9-35f1-484c-86bc-090cc9fa0e01",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T16:33:54.817Z",
+      "finishedAt": "2026-12-26T16:36:23.045Z",
+      "durationMs": 148228
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "67631040-c3e3-4e04-93be-462fd07e1fef",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T16:33:54.817Z",
+      "finishedAt": "2026-12-26T16:36:45.064Z",
+      "durationMs": 170247
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "c9892f57-9073-4281-99f4-c970d0f643fc",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T16:33:54.794Z",
+      "finishedAt": "2026-12-26T16:39:27.220Z",
+      "durationMs": 332425
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch14_seg07-my4fvc7v",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-26T13:12:10.651Z",
+      "status": "pass",
+      "detail": "五节拍齐全（0-3/3-6/6-9/9-12/12-15）；按 ch_14.json 续拆；对白逐字正文；v3 按四问归属：只有心里话/念头为林晚内心独白，人物状态/动作/全知叙事为第三人称旁白；服装按定妆图；内心独白字幕（）、旁白字幕【】。"
+    },
+    {
+      "id": "prompts-ch14_seg07-my4fvcfd",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-26T13:12:10.921Z",
+      "status": "pass",
+      "detail": "check-prompts 通过（v3）：五时间码 / 台词表 5 行（逐字对白 + 林晚第一人称内心独白 + 第三人称旁白 + 顾深消息）/ 共 57 字 ≤70 / 音效 / 负向词含背景音乐、配乐、BGM / 内心独白含更轻更内收 + 更重回音混响 / 独白（）与旁白【】字幕括号。"
+    },
+    {
+      "id": "units-ch14_seg07-my4fvcjc",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-26T13:12:11.064Z",
+      "status": "pass",
+      "detail": "3×5s（0-5/5-10/10-15）连续；v3 四类发声（spoken/inner/message/narration）入 prompt、subtitle 与 subtitleTimings（独白（）/旁白【】/对白消息无括号）；固定声线短语 + 内心独白或旁白声线原句 + 原文 + 音效；negativePrompt 含背景音乐、配乐、BGM；subtitleTimings 初排。"
+    },
+    {
+      "id": "firstframe-ch14_seg07-my4g8t3y",
+      "gate": "xl-firstframe",
+      "at": "2026-12-26T13:22:39.070Z",
+      "status": "pass",
+      "detail": "首帧 3 张 accepted（u1:1344x756 u2:1344x756 u3:1344x756）：已看图检查脸部 / 服装 / 站位 / 光色 / 无字；frames[] 与 attempts[] 回填，unit frame_ready → xl-video-gate。"
+    },
+    {
+      "id": "gate-u1-ch14_seg07-my4g8tbm",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T13:22:39.346Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch14/seg07/u1_f.png），参考图 lin_cf+shen；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；现场对白（固定声线短语 + 逐字原文，干声无回音）；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "gate-u2-ch14_seg07-my4g8tbn",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T13:22:39.347Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch14/seg07/u2_f.png），参考图 lin_cf+shen；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；现场对白（固定声线短语 + 逐字原文，干声无回音）；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "gate-u3-ch14_seg07-my4g8tbn",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T13:22:39.347Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch14/seg07/u3_f.png），参考图 lin_cf+shen；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；现场对白（固定声线短语 + 逐字原文，干声无回音）；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "v5-convert-ch14_seg07-my4n23p8",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-26T16:33:23.514Z",
+      "status": "pass",
+      "detail": "v5 转换（2026-12-26）：ch14_seg07 共旁白 0 条→只上字幕【…】不念（5 秒 prompt 去原文/声线句）、内心独白 0 条沿用 v3 声线原文保留、现场对白 5 条照旧；params.subtitleConvention=v3→v5；不写背景音乐。u1(现场对白+现场对白) u2(现场对白+现场对白) u3(现场对白)"
+    },
+    {
+      "id": "v5-gate-source-ch14_seg07-my4n23p8",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T16:33:23.514Z",
+      "status": "pass",
+      "detail": "v5 转换：3 条首帧沿用 accepted（未重做、未改图）；subtitle-only；HappyWan Lite 480p 5s；已花 $0.003（首帧）+ 本次 3×$0.0095=$0.0285 → 合计 $0.0315 ≤ hardCapUsd $0.06。"
+    },
+    {
+      "id": "gate-v5-u1-ch14_seg07-my4n2mu2",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T16:33:48.314Z",
+      "status": "pass",
+      "detail": "v5 复闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch14/seg07/u1_f.png），参考图 lin_cf+shen；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + 本次计划 3×$0.0095 = $0.0315 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；现场对白（固定声线短语 + 逐字原文，干声无回音）：林晚「我们——」 / 林晚「我们就是正常上下班——」；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "gate-v5-u2-ch14_seg07-my4n2mu3",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T16:33:48.315Z",
+      "status": "pass",
+      "detail": "v5 复闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch14/seg07/u2_f.png），参考图 lin_cf+shen；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + 本次计划 3×$0.0095 = $0.0315 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；现场对白（固定声线短语 + 逐字原文，干声无回音）：沈瑶「正常上下班？」 / 沈瑶「你早上从顾总车上下来我看见了。」；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "gate-v5-u3-ch14_seg07-my4n2mu3",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T16:33:48.315Z",
+      "status": "pass",
+      "detail": "v5 复闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch14/seg07/u3_f.png），参考图 lin_cf+shen；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + 本次计划 3×$0.0095 = $0.0315 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；现场对白（固定声线短语 + 逐字原文，干声无回音）：沈瑶「还有，他今天中午又给你带了那家你最爱吃的艇仔粥，当我看不见？」；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "stt-timing-ch14_seg07-u1-my4oeq3e",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T17:11:12.026Z",
+      "status": "pass",
+      "detail": "STT 校时 ch14_seg07/u1（spoken，spoken；v5）：STT：林晚「我们——」（词级首个「我们」1.86–2.30）紧接第二个「我们就是正常上下班——」（2.30–4.76）；实测两段同一句子连续说出、中间无长停顿，保留原破折号与两条初排字幕切分，首尾按词级改。 本批 unit 单一 kind，无 Elevated/raised。"
+    },
+    {
+      "id": "stt-timing-ch14_seg07-u2-my4oeq3i",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T17:11:12.030Z",
+      "status": "pass",
+      "detail": "STT 校时 ch14_seg07/u2（spoken，spoken；v5）：STT：沈瑶「正常上下班？」5.00–6.12；「你早上从顾总车上下来」6.70–8.40 紧接「我看见了」8.40–9.02，后二段合为原第二条字幕 6.70–9.02（连续两小句，无标点改动）；句间实测停顿约0.58s。 本批 unit 单一 kind，无 Elevated/raised。"
+    },
+    {
+      "id": "stt-timing-ch14_seg07-u3-my4oeq3i",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T17:11:12.030Z",
+      "status": "pass",
+      "detail": "STT 校时 ch14_seg07/u3（spoken，spoken；v5）：STT：沈瑶「还有」10.00–10.46；「他今天中午又给你带了那家」10.94–12.66；「你最爱吃的…粥」12.66–13.84；「当我看不见」13.84–14.88。同音误识「停载粥」→原文「艇仔粥」、「但我看不见」→原文「当我看不见」，保留逐字原文；整条字幕 10.00–14.88。 本批 unit 单一 kind，无 Elevated/raised。"
+    },
+    {
+      "id": "clip-review-ch14_seg07-my4ol32q",
+      "gate": "xl-clip-review",
+      "at": "2026-12-26T17:16:08.786Z",
+      "status": "pass",
+      "detail": "3/3 PASS：u1 5.042s 854x480 24/1 h264+aac/2ch/48000 mean -24.7dB；u2 5.042s 854x480 24/1 h264+aac/2ch/48000 mean -23.4dB；u3 5.042s 854x480 24/1 h264+aac/2ch/48000 mean -22.5dB；每条 clip 保留原带 AAC；ffprobe 规格复核 + volumedetect 非静音 + 2fps 10 格接触表已人工目视；v5：旁白只上字幕不念、spoken 干声逐字、inner 画外内心声须实测有人声；字幕由 stitch 后期烧录。"
+    },
+    {
+      "id": "stitch-ch14_seg07-my4otcd2",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T17:22:34.069Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480 / 24/1 / h264 + aac 2ch 48000Hz（保留 HappyWan 原带音轨，不另配乐）；1922793 B；烧 5 条 ASS（v5：旁白【…】只上字幕、不念；内心独白全角（）画外音；现场对白不加括号；长字幕只在 ASS 显示层 \\N 换行）。"
+    },
+    {
+      "id": "stitch-audio-ch14_seg07-my4otcd2",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-26T17:22:34.069Z",
+      "status": "warn",
+      "detail": "audio-qc：u1 clip              -20.1        -6.9；u2 clip                -19        -4.3；u3 clip              -19.1        -6.3；final 15s            -19.4        -4.7；⚠ 成片 integrated -19.4 LUFS 不在建议 -18 ~ -14（偏小）；结论：通过（警告 1 项）"
+    },
+    {
+      "id": "log-ch14_seg07-v5b",
+      "gate": "xl-production-log",
+      "at": "2026-12-26T17:31:48.408Z",
+      "status": "pass",
+      "detail": "ledger $0.0315 = attempts 合计（首帧 3 成功 $0.0030；视频 3 成功 $0.0285）；3/3 PASS；成片 assets/renders/ch14/ch14_seg07_15s.mp4；画布 s07-final"
+    },
+    {
+      "id": "verify-ch14_seg07-v5b",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-26T17:33:27.152Z",
+      "status": "pass",
+      "detail": "validate-workorder + verify-workorder exit0；3×5s→15s；cost $0.0315 = attempts 合计 $0.0315（frame $0.003 + video $0.0285）；attempts 6 条；预算 $0.0315 ≤ hardCap $0.06；v5 原带 AAC；历史拒收 fail 记录原样保留，终版 clips 3/3 pass。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch14/ch14_seg07_15s.mp4",
+    "subtitlePath": "assets/renders/ch14/ch14_seg07_15s.ass",
+    "previewPath": "assets/renders/ch14/ch14_seg07_15s_preview.png",
+    "openTvProjectId": "proj-3fb6ed29",
+    "openTvCanvasId": "canvas-1",
+    "openTvNodeId": "s07-final"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 21.654,
+    "balanceAfterUsd": 21.4925,
+    "deltaUsd": 0.1615,
+    "attemptsSumUsd": 0.0315,
+    "matched": false,
+    "checkedAt": "2026-12-26T17:33:27.151Z",
+    "balanceBeforeAt": "2026-12-26T16:32:48.888Z",
+    "balanceAfterAt": "2026-12-26T17:32:00.307Z",
+    "batchAttemptsSumUsd": 0.1765,
+    "batchBalanceDeltaUsd": 0.1615,
+    "batchMatched": false,
+    "prepaidFrameAttemptsUsd": 0.015,
+    "incrementalClipAttemptsUsd": 0.1615,
+    "paidClipAttempts": 17,
+    "deltaEqualToIncrementalClipAttempts": true,
+    "note": "共享账号余额读数：快照 before $21.654（2026-12-26T16:32:48.888Z）→ 核验前 $21.4925（2026-12-26T17:32:00.307Z），整批差 $0.1615。按规则 matched=|deltaUsd−attemptsSumUsd|<0.0005：false（delta 是批次级读数，不归给单段）。整批 workorders attempts 累计 $0.1765（0.0150 已付首帧 + 0.1615 新视频），余额差恰好等于新视频 17 次付费生成 $0.1615，不含余额快照前已付首帧 $0.015；差 $-0.0150 即已付首帧。batchMatched=false（|0.1615−0.1765|>0.0005），另记 deltaEqualToIncrementalClipAttempts=true。逐段成本以 attempts 合计与 workorder.costUsd 为准，不用共享余额差报单段花费。"
+  }
+}

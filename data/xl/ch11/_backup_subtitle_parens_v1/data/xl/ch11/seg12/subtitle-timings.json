@@ -1,0 +1,56 @@
+[
+  {
+    "speaker": "顾深（消息）",
+    "text": "还没走？",
+    "start": 0.3,
+    "end": 0.94,
+    "kind": "message",
+    "sender": "顾深",
+    "render": true,
+    "style": "Message",
+    "displayText": "顾深：还没走？",
+    "displayStart": 0.3,
+    "displayEnd": 0.94
+  },
+  {
+    "speaker": "林晚·内心独白",
+    "text": "我下意识回头，他办公室的灯还亮着。",
+    "start": 1.04,
+    "end": 4.65
+  },
+  {
+    "speaker": "林晚（消息）",
+    "text": "快了。你呢？",
+    "start": 5.3,
+    "end": 5.9,
+    "kind": "message",
+    "sender": "林晚",
+    "render": true,
+    "style": "Message",
+    "displayText": "林晚：快了。你呢？",
+    "displayStart": 5.05,
+    "displayEnd": 6.24
+  },
+  {
+    "speaker": "顾深（消息）",
+    "text": "快了。一起走？",
+    "start": 6,
+    "end": 6.72,
+    "kind": "message",
+    "sender": "顾深",
+    "render": false,
+    "embedded": "diegetic-bubble"
+  },
+  {
+    "speaker": "林晚·内心独白",
+    "text": "我打了『好』，删掉；打了『不用了』，又删掉。",
+    "start": 6.82,
+    "end": 9.69
+  },
+  {
+    "speaker": "林晚·内心独白",
+    "text": "最后，我放下手机，站起来收拾东西。",
+    "start": 10.3,
+    "end": 14.75
+  }
+]

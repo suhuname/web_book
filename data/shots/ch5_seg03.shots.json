@@ -1,0 +1,145 @@
+{
+  "project": "星落之城 第五章 片段03 他们的光",
+  "style": "cinematic",
+  "model": "MiniMax-H3-Lite",
+  "resolution": "480P",
+  "ratio": "16:9",
+  "duration": 4,
+  "shots": [
+    {
+      "id": "s03-u1",
+      "title": "取景器里的一桌人",
+      "description": "主观视角近景，镜头从一桌打麻将的老人牌面上缓慢横移，画面前景露出她手里的相机和米色亚麻衬衫的袖口，檐口的光斑在牌面上移动",
+      "soundscape": "麻将牌碰撞的脆响、老人低声的吆喝、远处街道的车流、她手指碰到相机机身的轻响",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "主观视角横移",
+          "action": "牌面上的光斑缓缓移动"
+        },
+        {
+          "at": 2.0,
+          "camera": "继续横移",
+          "action": "扫过老人布满皱纹的手"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s03_u1_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261117_234124_s03-u1_取景器里的一桌人.mp4",
+      "task_id": "464392984293926",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s03-u2",
+      "title": "眼神停住",
+      "description": "中近景，她把相机放下垂在身侧，眼神停住，望向巷口的光，风吹动额前的碎发",
+      "soundscape": "巷子里的回声、一阵穿堂风、远处的麻将声变得很轻、她一次很慢的呼吸",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中近景固定",
+          "action": "她放下相机，眼神停住"
+        },
+        {
+          "at": 2.0,
+          "camera": "轻微推近",
+          "action": "风把碎发吹起来，她没动"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s03_u2_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261117_234201_s03-u2_眼神停住.mp4",
+      "task_id": "464393240789598",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s03-u3",
+      "title": "抬头看光",
+      "description": "中景，风把她的米色亚麻衬衫吹起来，她抬头看骑楼檐口漏下的光，微微眯眼",
+      "soundscape": "风穿过骑楼的呼呼声、亚麻布被吹动的摩擦声、远处鸟叫",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景固定",
+          "action": "衬衫被风掀起，她抬头"
+        },
+        {
+          "at": 2.0,
+          "camera": "轻微仰角",
+          "action": "阳光落在她脸上，她眯眼"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s03_u3_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261117_234232_s03-u3_抬头看光.mp4",
+      "task_id": "464392919106161",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s03-u4",
+      "title": "往前走",
+      "description": "中景固定，她沿着巷子往前走，镜头横移带过追跑的小孩和肠粉店门口冒出的白汽",
+      "soundscape": "小孩追跑的脚步和笑闹、肠粉店蒸汽的滋滋声、抽油烟机、单车的铃",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景横移",
+          "action": "她往前走，孩子从侧面跑过"
+        },
+        {
+          "at": 2.2,
+          "camera": "继续横移",
+          "action": "蒸笼白汽涌进画面"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s03_u4_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261117_234303_s03-u4_往前走.mp4",
+      "task_id": "464393103704690",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s03-u5",
+      "title": "笑了一下",
+      "description": "近景，她低着头笑了一下，脚步比刚才快，米白色帆布包随着步子轻轻晃",
+      "soundscape": "她的脚步声、帆布包晃动的摩擦声、巷子深处的市声",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景跟拍",
+          "action": "她低头笑了一下"
+        },
+        {
+          "at": 2.0,
+          "camera": "跟着她的步子",
+          "action": "脚步加快，包轻晃"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s03_u5_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261117_234339_s03-u5_笑了一下.mp4",
+      "task_id": "464393324896819",
+      "cost": 0.64,
+      "error": ""
+    }
+  ]
+}

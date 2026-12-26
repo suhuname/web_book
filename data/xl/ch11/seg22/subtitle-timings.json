@@ -1,0 +1,63 @@
+[
+  {
+    "speaker": "林晚·内心独白",
+    "text": "（回到家里，我换了睡衣，躺在床上。）",
+    "start": 0.3,
+    "end": 2.43,
+    "placement": "raised",
+    "style": "Elevated"
+  },
+  {
+    "speaker": "顾深（消息）",
+    "text": "到了说一声。",
+    "start": 2.53,
+    "end": 3.29,
+    "kind": "message",
+    "sender": "顾深",
+    "render": true,
+    "style": "Message",
+    "displayText": "顾深：到了说一声。",
+    "displayStart": 0.3,
+    "displayEnd": 5
+  },
+  {
+    "speaker": "林晚·内心独白",
+    "text": "（他总是这样对我说。）",
+    "start": 3.39,
+    "end": 4.66,
+    "placement": "raised",
+    "style": "Elevated"
+  },
+  {
+    "speaker": "林晚（消息）",
+    "text": "到了。",
+    "start": 5.3,
+    "end": 6.19,
+    "kind": "message",
+    "sender": "林晚",
+    "render": true,
+    "style": "Message",
+    "displayText": "林晚：到了。",
+    "displayStart": 5.05,
+    "displayEnd": 6.29
+  },
+  {
+    "speaker": "顾深（消息）",
+    "text": "早点休息。明天见。",
+    "start": 6.29,
+    "end": 9.65,
+    "kind": "message",
+    "sender": "顾深",
+    "render": true,
+    "style": "Message",
+    "displayText": "顾深：早点休息。明天见。",
+    "displayStart": 6.29,
+    "displayEnd": 10
+  },
+  {
+    "speaker": "林晚·内心独白",
+    "text": "（我盯着那四个字，心里有什么东西在慢慢融化。）",
+    "start": 10.3,
+    "end": 14.75
+  }
+]

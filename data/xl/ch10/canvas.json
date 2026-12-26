@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "chapter": 10,
+  "title": "第十章 误会重重",
+  "openTvProjectId": "proj-2532c180",
+  "openTvCanvasId": "canvas-1",
+  "canvasName": "第十章 · 全章",
+  "nodeIdRule": "新段节点：s{SS}-frame-u{K} / s{SS}-video-u{K}（同章唯一）；参考图全章共用 ref-{key}。ch10_seg01 已在旧脚本里建好，保留 frame-u{K} / video-u{K}，不回改。",
+  "adoptedFrom": "ch10_seg01（原分段项目改名，未搬运节点）",
+  "createdAt": "2026-12-25T19:45:00+08:00",
+  "mergedFrom": 1,
+  "migratedAt": "2026-12-25T11:55:54.904Z"
+}

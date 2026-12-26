@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "id": "ch9_seg31",
+  "chapter": 9,
+  "segment": 31,
+  "title": "我相信你",
+  "createdAt": "2026-12-24T21:21:32.539Z",
+  "updatedAt": "2026-12-25T11:55:32.830Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_9.json",
+    "composeFile": "data/xl/ch9/seg31/compose.md",
+    "beatsFile": "data/xl/ch9/seg31/beats.md",
+    "promptsFile": "data/xl/ch9/seg31/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "近景（林晚，手机屏光）",
+      "camera": "固定",
+      "action": "林晚低头看着手机，屏幕上跳出顾深的消息；她的睫毛轻轻动了一下，握着手机的手指不自觉收紧。",
+      "dialogues": [],
+      "subtitle": "",
+      "subtitleTimings": [
+        {
+          "speaker": "顾深（消息）",
+          "text": "今天的事，不要放在心上。",
+          "start": 0.35,
+          "end": 2.99
+        },
+        {
+          "speaker": "顾深（消息）",
+          "text": "我相信你。",
+          "start": 3.17,
+          "end": 4.75
+        }
+      ],
+      "prompt": "星澜文化开放办公区，夜晚，台灯暖黄与手机屏幕的冷光交织，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）低头看着手里的手机，屏幕的冷光映在她脸上；屏幕上一条又一条新消息浮现，她的睫毛轻轻动了一下，握着手机的手指不自觉地收紧。手机屏幕内容虚化，不显示任何可读文字。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，夜晚。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）低头看着手机，屏幕冷光映在脸上，睫毛轻颤，手指握紧手机；屏幕内容虚化，无任何可读文字。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg31/u1_f.png",
+      "clipPath": "assets/renders/ch9/seg31/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 31 段 u1：顾深消息“今天的事，不要放在心上。”“我相信你。”"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "特写（林晚的眼睛）",
+      "camera": "固定，极缓慢推近",
+      "action": "林晚盯着屏幕，眼眶慢慢湿了；她眨了眨眼，一滴泪停在睫毛上，却没落下来。",
+      "dialogues": [],
+      "subtitle": "就四个字。但林晚盯着屏幕，眼眶湿了。",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "就四个字。但林晚盯着屏幕，眼眶湿了。",
+          "start": 5.35,
+          "end": 9.75
+        }
+      ],
+      "prompt": "星澜文化开放办公区，夜晚，台灯暖黄与手机屏幕的冷光交织，低饱和，35mm 胶片质感，浅景深，都市电影实拍。特写：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的眼睛，她盯着手机屏幕，屏幕的光映在眼里，眼眶一点点湿了；她轻轻眨了眨眼，一滴泪停在睫毛上，却没有落下来。手机屏幕的冷光在画面边缘微微发亮，内容虚化，不显示任何可读文字。全片一个连续镜头，镜头极缓慢推近，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，夜晚。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的眼睛，盯着手机屏幕，眼眶湿润，睫毛上停着泪光。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg31/u2_f.png",
+      "clipPath": "assets/renders/ch9/seg31/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 31 段 u2：就四个字。她盯着屏幕，眼眶湿了。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（林晚，被托住的神情）",
+      "camera": "固定",
+      "action": "林晚慢慢抬起眼，望向窗外夜色，眼里有泪光，也有一点被托住的安心；她轻轻吸了一下鼻子，抿着嘴，努力忍住眼泪。",
+      "dialogues": [],
+      "subtitle": "不是因为委屈——而是因为，在这个陌生的城市里，有人无条件地站在她这边。",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "不是因为委屈——而是因为，在这个陌生的城市里，有人无条件地站在她这边。",
+          "start": 10.35,
+          "end": 14.75
+        }
+      ],
+      "prompt": "星澜文化开放办公区，夜晚，台灯暖黄与手机屏幕的冷光交织，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）慢慢抬起眼，望向窗外的夜色，眼里含着泪光，却也透出一点被托住的安心；她轻轻吸了一下鼻子，抿着嘴，努力把眼泪忍回去。台灯的暖光和手机的冷光落在她脸上。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和深蓝。星澜文化开放办公区，夜晚，台灯暖黄。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）含着泪光抬眼望向窗外，抿着嘴忍泪，神情柔软。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg31/u3_f.png",
+      "clipPath": "assets/renders/ch9/seg31/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 31 段 u3：不是因为委屈——而是因为有人无条件地站在她这边。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch9/seg31/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "21d18c15-682f-4de5-b5a4-f871082da7c0",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:38:33.996Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s31-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-47a385.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，夜晚。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）低头看着手机，屏幕冷光映在脸上，睫毛轻颤，手指握紧手机；屏幕内容虚化，无任何可读文字。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch9/seg31/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "3438f595-ae06-4316-bc2b-4b8b40ba51a4",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:38:35.996Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s31-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-d99c16.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，夜晚。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的眼睛，盯着手机屏幕，眼眶湿润，睫毛上停着泪光。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch9/seg31/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "8662b5e5-8c7c-45b8-8c05-7a74686dccea",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:38:41.999Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s31-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-1148fe.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和深蓝。星澜文化开放办公区，夜晚，台灯暖黄。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）含着泪光抬眼望向窗外，抿着嘴忍泪，神情柔软。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch9/seg31/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "efb2981a-aa14-45d3-8121-028918b2477c",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:30:49.974Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s31-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-e4f83f.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch9/seg31/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "a00cf00b-7ea9-409d-852e-5cb79a3456d3",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:32:01.622Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s31-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-82c4cf.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch9/seg31/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "b0184c08-e317-4e91-b5e4-011da6f97bab",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:32:28.073Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s31-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-0f94bb.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "21d18c15-682f-4de5-b5a4-f871082da7c0",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:38:33.996Z",
+      "finishedAt": "2026-12-24T21:39:04.021Z",
+      "durationMs": 30025
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "3438f595-ae06-4316-bc2b-4b8b40ba51a4",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:38:35.996Z",
+      "finishedAt": "2026-12-24T21:39:16.029Z",
+      "durationMs": 40033
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "8662b5e5-8c7c-45b8-8c05-7a74686dccea",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:38:41.999Z",
+      "finishedAt": "2026-12-24T21:39:22.033Z",
+      "durationMs": 40034
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "efb2981a-aa14-45d3-8121-028918b2477c",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:30:49.974Z",
+      "finishedAt": "2026-12-24T22:35:42.256Z",
+      "durationMs": 292282,
+      "reason": "林晚读消息时睫毛动、握机收紧，屏幕微光带出期待。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "a00cf00b-7ea9-409d-852e-5cb79a3456d3",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:32:01.622Z",
+      "finishedAt": "2026-12-24T22:36:33.836Z",
+      "durationMs": 272214,
+      "reason": "泪水在睫毛上、眼眶湿，特写情绪精准，无文字。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "b0184c08-e317-4e91-b5e4-011da6f97bab",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:32:28.073Z",
+      "finishedAt": "2026-12-24T22:36:50.313Z",
+      "durationMs": 262240,
+      "reason": "含泪抬眼望向窗外，柔软而安心，“有人站在她这边”成立。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch9_seg31-my22gyof",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T21:21:32.559Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_9.json；服装按定妆图；按 ch_9.json 新拆 35 段。"
+    },
+    {
+      "id": "prompts-ch9_seg31-my22gyof",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T21:21:32.559Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 4 行逐字命中 ch_9.json / 台词 59 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch9_seg31-my2386p9",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:42.669Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg31/u1_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u2-ch9_seg31-my2386p9",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:42.669Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg31/u2_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u3-ch9_seg31-my2386p9",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:42.669Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg31/u3_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "clip-review-ch9_seg31-my25qhua",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T22:52:56.145Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch9_seg31-my25siv7",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T22:54:30.787Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac 48k stereo（2026-12-25 音频修复：保留 HappyWan 原带音轨，不另配乐）；1200110 B；烧 4 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch9_seg31-my25uxz5",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T22:56:23.681Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch9_seg31 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-006-batch-ch9.md。"
+    },
+    {
+      "id": "verify-ch9_seg31-my25vgwi",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T22:56:48.210Z",
+      "status": "pass",
+      "detail": "2026-12-25 音频修复后复验：validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264 + AAC 48k stereo 保留原带音轨 / cost $0.0315 / attempts 6）；余额滚动差一致；xl-stitch v7 与 xl-verify-evolve v4 已按用户纠偏更新。"
+    },
+    {
+      "id": "stitch-audio-ch9_seg31-my2s8yg5",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-25T09:23:09.028Z",
+      "status": "warn",
+      "detail": "audio-qc（xl-stitch v7，保留原带音轨）：u1 -26.5/-10.4；u2 -26.6/-12.8；u3 -26.4/-12.1；final 15s -26.6/-10.3（LUFS/真峰值dBFS）；⚠ 成片 integrated -26.6 LUFS 不在建议 -18 ~ -14（偏小）"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch9/ch9_seg31_15s.mp4",
+    "subtitlePath": "assets/renders/ch9/ch9_seg31_15s.ass",
+    "previewPath": "assets/renders/ch9/ch9_seg31_15s_preview.png"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 26.5955,
+    "balanceAfterUsd": 26.564,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T22:56:48.210Z",
+    "note": "ch9 批次滚动余额：期初 $27.554（opentv doctor 2026-12-25 05:13 实测）→ 程昱商务定妆 $0.001 → 27.553；本段按 attempts 合计滚动扣减。批次末 opentv doctor 实测 $26.437，较滚动值 $26.438 差 $0.001（余额仅 3 位小数显示取整；见 data/xl/ch9/BATCH_REPORT.md）。"
+  }
+}

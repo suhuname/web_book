@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "id": "ch9_seg21",
+  "chapter": 9,
+  "segment": 21,
+  "title": "第一个站出来",
+  "createdAt": "2026-12-24T21:21:29.161Z",
+  "updatedAt": "2026-12-24T22:56:42.088Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_9.json",
+    "composeFile": "data/xl/ch9/seg21/compose.md",
+    "beatsFile": "data/xl/ch9/seg21/beats.md",
+    "promptsFile": "data/xl/ch9/seg21/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "近景（林晚）",
+      "camera": "固定，极缓慢推近",
+      "action": "林晚站在会议桌前，目光越过众人，落在会议桌另一端的沈瑶身上；她眼里满是意外，嘴唇微微张开。",
+      "dialogues": [],
+      "subtitle": "她没想到——第一个站出来为她说话的，居然是沈瑶。",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "她没想到——第一个站出来为她说话的，居然是沈瑶。",
+          "start": 0.35,
+          "end": 4.75
+        }
+      ],
+      "prompt": "星澜文化会议室，下午三点，冷白顶光，长条会议桌，投影仪亮着，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在会议桌前，手握文件夹，目光越过众人落在会议桌另一端；她的眼里满是意外，嘴唇微微张开，像是怎么也没料到会是这样。背景是虚化的同事们。全片一个连续镜头，镜头极缓慢推近，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在会议桌前，目光望向画外，眼里满是意外和动容。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg21/u1_f.png",
+      "clipPath": "assets/renders/ch9/seg21/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 21 段 u1：她没想到第一个站出来的是沈瑶。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "特写（林晚）",
+      "camera": "固定",
+      "action": "林晚的目光定在沈瑶身上，微微摇头，眼眶微微发热；她的嘴唇动了动，心底五味杂陈。",
+      "dialogues": [],
+      "subtitle": "是那个从她入职第一天就没有给过她好脸色的沈瑶。",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "是那个从她入职第一天就没有给过她好脸色的沈瑶。",
+          "start": 5.35,
+          "end": 9.75
+        }
+      ],
+      "prompt": "星澜文化会议室，下午三点，冷白顶光，长条会议桌，投影仪亮着，低饱和，35mm 胶片质感，浅景深，都市电影实拍。特写：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的脸，她的目光定定地落在画外沈瑶的方向，几乎是不敢相信地微微摇了一下头，眼眶微微发热，嘴唇轻轻抿住。背景是虚化的会议室。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的脸，目光望向画外，几乎不敢相信地微微摇头，眼眶微热。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg21/u2_f.png",
+      "clipPath": "assets/renders/ch9/seg21/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 21 段 u2：是那个从入职第一天就没给过她好脸色的沈瑶。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "中景（顾深打破沉默）",
+      "camera": "固定",
+      "action": "顾深坐在主位，目光扫过全场，沉声开口：“还有谁有疑问吗？”会议室里没有人说话。",
+      "dialogues": [
+        {
+          "speaker": "顾深",
+          "text": "还有谁有疑问吗？"
+        }
+      ],
+      "subtitle": "还有谁有疑问吗？",
+      "subtitleTimings": [
+        {
+          "speaker": "顾深",
+          "text": "还有谁有疑问吗？",
+          "start": 10.35,
+          "end": 12.09
+        },
+        {
+          "speaker": "字幕",
+          "text": "顾深的声音打破了沉默。",
+          "start": 12.27,
+          "end": 14.75
+        }
+      ],
+      "prompt": "星澜文化会议室，下午三点，冷白顶光，长条会议桌，投影仪亮着，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景：顾深（30 岁，轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤）坐在主位，双手交握放在桌面上，目光缓缓扫过会议室两侧，沉声开口；众人安静，没有人说话。顾深，低沉克制的成熟男声，音高中低，标准普通话，语速偏慢，音量中等。顾深的声音打破了沉默：“还有谁有疑问吗？”全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。中景：参考图1的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤）坐在主位，目光扫过会议室，神情沉稳，正在开口；同事们的身影虚化。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch9/seg21/u3_f.png",
+      "clipPath": "assets/renders/ch9/seg21/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 21 段 u3：顾深“还有谁有疑问吗？”打破沉默。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch9/seg21/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "bf1c0302-3e11-4969-bdba-3329bf8f4198",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:33:27.699Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-abacac2f",
+      "openTvNodeId": "frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-70dec6.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在会议桌前，目光望向画外，眼里满是意外和动容。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch9/seg21/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "8f988e6d-c54f-4cad-a568-920702420f26",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:33:37.712Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-abacac2f",
+      "openTvNodeId": "frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-52273f.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的脸，目光望向画外，几乎不敢相信地微微摇头，眼眶微热。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch9/seg21/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "0ec375f6-c7ae-46cd-9bd6-af0f37791e1e",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:33:39.686Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-abacac2f",
+      "openTvNodeId": "frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-0c66bb.jpg",
+      "referenceImages": [
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。中景：参考图1的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤）坐在主位，目光扫过会议室，神情沉稳，正在开口；同事们的身影虚化。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch9/seg21/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "77c6d7f9-daa3-4505-8678-0a2608b2966c",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:13:22.975Z",
+      "openTvProjectId": "proj-abacac2f",
+      "openTvNodeId": "video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-b890db.mp4",
+      "mimeType": "video/mp4"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch9/seg21/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "c6ea5655-0996-41bd-bea8-f13527761f5e",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:13:59.009Z",
+      "openTvProjectId": "proj-abacac2f",
+      "openTvNodeId": "video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-3f835b.mp4",
+      "mimeType": "video/mp4"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch9/seg21/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "4c84c46e-7144-4ea8-801b-b3d4efd6de83",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:15:15.075Z",
+      "openTvProjectId": "proj-abacac2f",
+      "openTvNodeId": "video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-27d54f.mp4",
+      "mimeType": "video/mp4"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "bf1c0302-3e11-4969-bdba-3329bf8f4198",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:33:27.699Z",
+      "finishedAt": "2026-12-24T21:34:05.733Z",
+      "durationMs": 38034
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "8f988e6d-c54f-4cad-a568-920702420f26",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:33:37.712Z",
+      "finishedAt": "2026-12-24T21:34:07.741Z",
+      "durationMs": 30029
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "0ec375f6-c7ae-46cd-9bd6-af0f37791e1e",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:33:39.686Z",
+      "finishedAt": "2026-12-24T21:34:21.735Z",
+      "durationMs": 42049
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "77c6d7f9-daa3-4505-8678-0a2608b2966c",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:13:22.975Z",
+      "finishedAt": "2026-12-24T22:18:43.264Z",
+      "durationMs": 320289,
+      "reason": "林晚近景震住、微张口，意外与动容可读。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "c6ea5655-0996-41bd-bea8-f13527761f5e",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:13:59.009Z",
+      "finishedAt": "2026-12-24T22:19:17.301Z",
+      "durationMs": 318292,
+      "reason": "林晚特写微微摇头、眼眶湿热，“居然是沈瑶”的不可置信成立。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "4c84c46e-7144-4ea8-801b-b3d4efd6de83",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:15:15.075Z",
+      "finishedAt": "2026-12-24T22:19:49.333Z",
+      "durationMs": 274258,
+      "reason": "顾深主位扫视全场，沉声“还有谁有疑问吗？”，全场静默。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch9_seg21-my22gw2i",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T21:21:29.178Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_9.json；服装按定妆图；按 ch_9.json 新拆 35 段。"
+    },
+    {
+      "id": "prompts-ch9_seg21-my22gw2i",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T21:21:29.178Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 4 行逐字命中 ch_9.json / 台词 59 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch9_seg21-my23854j",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:40.627Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg21/u1_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u2-ch9_seg21-my23854j",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:40.627Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg21/u2_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u3-ch9_seg21-my23854j",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:40.627Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg21/u3_f.png），参考图 gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "clip-review-ch9_seg21-my25qhbx",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T22:52:55.484Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch9_seg21-my25rx4a",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T22:54:02.602Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264（无音轨，subtitle-only 静音 -an）；1072155 B；烧 4 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch9_seg21-my25uxgd",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T22:56:23.005Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch9_seg21 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-006-batch-ch9.md。"
+    },
+    {
+      "id": "verify-ch9_seg21-my25vc4v",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T22:56:42.031Z",
+      "status": "pass",
+      "detail": "validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264 无音轨 subtitle-only 静音 / cost $0.0315 / attempts 6）；余额滚动差一致；无技能改动。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch9/ch9_seg21_15s.mp4",
+    "subtitlePath": "assets/renders/ch9/ch9_seg21_15s.ass",
+    "previewPath": "assets/renders/ch9/ch9_seg21_15s_preview.png"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 26.921,
+    "balanceAfterUsd": 26.8895,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T22:56:42.031Z",
+    "note": "ch9 批次滚动余额：期初 $27.554（opentv doctor 2026-12-25 05:13 实测）→ 程昱商务定妆 $0.001 → 27.553；本段按 attempts 合计滚动扣减。批次末 opentv doctor 实测 $26.437，较滚动值 $26.438 差 $0.001（余额仅 3 位小数显示取整；见 data/xl/ch9/BATCH_REPORT.md）。"
+  }
+}

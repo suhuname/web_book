@@ -1,0 +1,15 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.50,0:00:04.30,Default,,0,0,0,,{\fad(120,120)}星澜文化与微致设计：从兄弟公司到竞争对手的两年之路。
+Dialogue: 0,0:00:05.40,0:00:08.00,Default,,0,0,0,,{\fad(120,120)}林晚点了进去。
+Dialogue: 0,0:00:10.50,0:00:14.50,Default,,0,0,0,,{\fad(120,120)}两年前，程昱和顾深还是合伙人的时候，共同创立了星澜文化的前身。

@@ -1,0 +1,15 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.35,0:00:04.22,Default,,0,0,0,,{\fad(120,120)}程昱经过我工位时，目光在我屏幕上的设计稿上停了一秒。
+Dialogue: 0,0:00:05.35,0:00:09.24,Default,,0,0,0,,{\fad(120,120)}我莫名地感到一阵不舒服，像是被什么东西盯上了。
+Dialogue: 0,0:00:10.35,0:00:12.32,Default,,0,0,0,,{\fad(120,120)}我没多想，继续低头工作。

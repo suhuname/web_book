@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.60,0:00:03.80,Default,,0,0,0,,{\fad(120,120)}合作伙伴。分道扬镳。竞争对手。
+Dialogue: 0,0:00:05.50,0:00:08.20,Default,,0,0,0,,{\fad(120,120)}他看她的那个眼神——不是好奇，而是打量。
+Dialogue: 0,0:00:08.40,0:00:10.00,Default,,0,0,0,,{\fad(120,120)}像是在评估对手的棋子。
+Dialogue: 0,0:00:10.40,0:00:13.10,Default,,0,0,0,,{\fad(120,120)}她关掉了浏览器窗口，靠在椅背上，深吸了一口气。
+Dialogue: 0,0:00:13.20,0:00:14.80,Default,,0,0,0,,{\fad(120,120)}她突然有些担心顾深。

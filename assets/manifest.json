@@ -1,0 +1,521 @@
+{
+  "version": 1,
+  "updated": "2026-12-27",
+  "style": "都市电影实拍，电影感写实，35mm胶片质感，浅景深，电影级宽银幕画幅",
+  "negative": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、正脸说话特写",
+  "rules": {
+    "text_later": "Logo、招牌、字幕、命名框一律后期贴，不进生成图",
+    "one_action_per_unit": "一条单元只写一个主动作",
+    "no_lip_sync": "台词镜头只给侧脸/过肩/低头/手部，不给正脸口型",
+    "price_floor": "视频默认只用 HappyWan Lite 480P / 5 秒（$0.0019/秒）；构图与动作先定好再出片；升档先报预算等用户确认"
+  },
+  "characters": {
+    "1": {
+      "name": "林晚",
+      "slug": "linwan",
+      "dir": "assets/role",
+      "variants": [
+        "A 日常",
+        "B 雨夜",
+        "G 入职",
+        "H 周末采风",
+        "居家",
+        "白裙",
+        "深蓝礼服",
+        "豆绿针织",
+        "卡其风衣",
+        "蓝白条纹",
+        "灰蓝背带裙"
+      ],
+      "locks": [
+        {
+          "view": "face",
+          "variant": "基准",
+          "file": "assets/characters/linwan/lock_face.jpg",
+          "source": "E:/Project/model_video/role（既有角色库，2026-11-17 冻结入库）"
+        },
+        {
+          "view": "full",
+          "variant": "文艺",
+          "file": "assets/characters/linwan/lock_full_literary.jpg",
+          "source": "E:/Project/model_video/role（既有角色库，2026-11-17 冻结入库）"
+        },
+        {
+          "view": "full",
+          "variant": "职场",
+          "file": "assets/characters/linwan/lock_full_office.jpg",
+          "source": "E:/Project/model_video/role（既有角色库，2026-11-17 冻结入库）"
+        },
+        {
+          "view": "full",
+          "variant": "牛仔",
+          "file": "assets/characters/linwan/lock_full_jeans.jpg",
+          "source": "E:/Project/model_video/role（既有角色库，2026-11-17 冻结入库）"
+        },
+        {
+          "view": "full",
+          "variant": "运动",
+          "file": "assets/characters/linwan/lock_full_sport.jpg",
+          "source": "E:/Project/model_video/role（既有角色库，2026-11-17 冻结入库）"
+        },
+        {
+          "view": "full",
+          "variant": "采风 H",
+          "file": "assets/role/林晚_全身_采风.png",
+          "source": "定妆图 3:4（1380x1840），2026-11-17 生成入库"
+        },
+        {
+          "view": "full",
+          "variant": "运动",
+          "file": "assets/role/林晚_全身_运动.png",
+          "source": "定妆图 3:4（1380×1840），2026-11-23 生成入库"
+        },
+        {
+          "view": "full",
+          "variant": "居家",
+          "file": "assets/role/林晚_全身_居家.png",
+          "source": "2026-12-25 opendesign:nano-banana-3-lite 1K 3:4 参考采风全身+面部锁；白T+披发+米色家居裤"
+        },
+        {
+          "view": "full",
+          "variant": "白裙",
+          "file": "assets/role/林晚_全身_白裙.png",
+          "source": "2026-12-25 opendesign:nano-banana-3-lite 1K 3:4 参考采风全身+面部锁；三年前舞台白裙高马尾"
+        },
+        {
+          "view": "full",
+          "variant": "深蓝礼服",
+          "file": "assets/role/林晚_全身_深蓝礼服.png",
+          "source": "2026-12-26 opendesign:nano-banana-3-lite 1K 3:4 参考林晚面部锁 + 采风全身；深蓝色缎面连衣裙，简洁利落的小方领短袖、收腰A字及膝裙摆，低马尾；ch13 颁奖典礼"
+        },
+        {
+          "view": "full",
+          "variant": "豆绿针织",
+          "file": "assets/role/林晚_全身_豆绿针织.png",
+          "source": "2026-12-26 opendesign:nano-banana-3-lite 1K 3:4 参考林晚面部锁 + 既有全身；浅豆绿针织开衫 + 象牙白吊带 + 咖啡棕A字半裙；低马尾"
+        },
+        {
+          "view": "full",
+          "variant": "卡其风衣",
+          "file": "assets/role/林晚_全身_卡其风衣.png",
+          "source": "2026-12-26 opendesign:nano-banana-3-lite 1K 3:4 参考林晚面部锁 + 既有全身；卡其双排扣中长风衣 + 黑高领 + 深蓝直筒牛仔裤 + 黑短靴；低马尾"
+        },
+        {
+          "view": "full",
+          "variant": "蓝白条纹",
+          "file": "assets/role/林晚_全身_蓝白条纹.png",
+          "source": "2026-12-26 opendesign:nano-banana-3-lite 1K 3:4 第二轮改版重做（参考林晚面部锁 + 干净全身）；雾蓝白细竖条纹棉麻长袖衬衫 + 米白亚麻阔腿裤 + 棕色细腰带 + 米白帆布鞋；低马尾"
+        },
+        {
+          "view": "full",
+          "variant": "灰蓝背带裙",
+          "file": "assets/role/林晚_全身_灰蓝背带裙.png",
+          "source": "2026-12-27 opendesign:nano-banana-3-lite 1K 3:4 衣橱增补（参考林晚面部锁 + 豆绿针织全身）；雾灰蓝棉麻背带长裙叠穿白色圆领短袖T恤 + 深棕皮质乐福鞋；低马尾；干净松弛的简约文艺"
+        }
+      ]
+    },
+    "2": {
+      "name": "顾深",
+      "slug": "gushen",
+      "dir": "assets/role",
+      "variants": [
+        "A 咖啡厅",
+        "B 雨夜",
+        "F 黑 polo·会议",
+        "G 破产后旧衬衫",
+        "浅灰衬衫",
+        "深灰西装",
+        "驼色大衣",
+        "墨绿夹克",
+        "酒红针织",
+        "雾蓝半拉链"
+      ],
+      "locks": [
+        {
+          "view": "face",
+          "variant": "基准",
+          "file": "assets/characters/gushen/lock_face.jpg",
+          "source": "E:/Project/model_video/role（既有角色库，2026-11-17 冻结入库）"
+        },
+        {
+          "view": "full",
+          "variant": "基准",
+          "file": "assets/characters/gushen/lock_full.jpg",
+          "source": "E:/Project/model_video/role（既有角色库，2026-11-17 冻结入库）"
+        },
+        {
+          "view": "full",
+          "variant": "夜间办公",
+          "file": "assets/role/顾深_全身_夜间办公.png",
+          "source": "定妆图 3:4（1380×1840），2026-11-18 生成入库"
+        },
+        {
+          "view": "full",
+          "variant": "运动",
+          "file": "assets/role/顾深_全身_运动.png",
+          "source": "定妆图 3:4（1380×1840），2026-11-23 生成入库"
+        },
+        {
+          "view": "full",
+          "variant": "浅灰衬衫",
+          "file": "assets/role/顾深_全身_浅灰衬衫.png",
+          "source": "2026-12-25 opendesign:nano-banana-3-lite 1K 3:4 参考既有顾深面部锁 + 夜间办公全身（只沿用身形/发型/裤鞋）；浅灰色长袖衬衫、袖口挽到小臂、深色西裤；ch11 上午十点茶水间起"
+        },
+        {
+          "view": "full",
+          "variant": "深灰西装",
+          "file": "assets/role/顾深_全身_深灰西装.png",
+          "source": "2026-12-26 opendesign:nano-banana-3-lite 1K 3:4 参考顾深面部锁 + 夜间办公全身；深灰色西装、白衬衫、暗蓝色领带、深灰西裤、黑皮鞋；ch13 颁奖典礼"
+        },
+        {
+          "view": "full",
+          "variant": "驼色大衣",
+          "file": "assets/role/顾深_全身_驼色大衣.png",
+          "source": "2026-12-26 opendesign:nano-banana-3-lite 1K 3:4 参考顾深面部锁 + 既有全身；驼色双排扣羊毛大衣 + 黑高领 + 炭灰西裤 + 黑短靴"
+        },
+        {
+          "view": "full",
+          "variant": "墨绿夹克",
+          "file": "assets/role/顾深_全身_墨绿夹克.png",
+          "source": "2026-12-26 opendesign:nano-banana-3-lite 1K 3:4 参考顾深面部锁 + 既有全身；墨绿立领麂皮质感夹克 + 白T + 炭黑牛仔裤 + 深棕短靴"
+        },
+        {
+          "view": "full",
+          "variant": "酒红针织",
+          "file": "assets/role/顾深_全身_酒红针织.png",
+          "source": "2026-12-26 opendesign:nano-banana-3-lite 1K 3:4 参考顾深面部锁 + 既有全身；酒红针织长袖Polo + 燕麦白直筒西裤 + 深棕皮带与乐福鞋"
+        },
+        {
+          "view": "full",
+          "variant": "雾蓝半拉链",
+          "file": "assets/role/顾深_全身_雾蓝半拉链.png",
+          "source": "2026-12-27 opendesign:nano-banana-3-lite 1K 3:4 衣橱增补（参考顾深面部锁 + 酒红针织全身）；雾蓝细针织半拉链立领长袖衫（内搭白T露领边）+ 深炭灰直筒羊毛西裤 + 黑皮带 + 黑色德比鞋 + 简约腕表；短黑发中分微卷"
+        }
+      ]
+    },
+    "3": {
+      "name": "苏漫",
+      "slug": "suman",
+      "dir": "assets/role",
+      "variants": [
+        "A 全片",
+        "机车皮衣",
+        "橘色夹克",
+        "复古花衬衫",
+        "电光紫连体裤"
+      ],
+      "locks": [
+        {
+          "view": "face",
+          "variant": "基准",
+          "file": "assets/characters/suman/lock_face.jpg",
+          "source": "E:/Project/model_video/role（既有角色库，2026-11-17 冻结入库）"
+        },
+        {
+          "view": "full",
+          "variant": "基准",
+          "file": "assets/characters/suman/lock_full.jpg",
+          "source": "E:/Project/model_video/role（既有角色库，2026-11-17 冻结入库）"
+        },
+        {
+          "view": "full",
+          "variant": "基准",
+          "file": "assets/role/苏漫_全身.png",
+          "source": "定妆图 3:4（1380×1840），2026-11-23 生成入库"
+        },
+        {
+          "view": "full",
+          "variant": "机车皮衣",
+          "file": "assets/role/苏漫_全身_机车皮衣_v2.png",
+          "source": "2026-12-27 opendesign:nano-banana-3-lite 1K 3:4 苏漫定妆v2（自然闭嘴浅笑；参考中性面部锁 + 中性全身正面裁切）；黑色短款机车皮夹克 + 黑色T恤 + 炭灰高腰工装阔腿裤 + 黑色厚底马丁靴；自然浅笑 v2"
+        },
+        {
+          "view": "full",
+          "variant": "橘色夹克",
+          "file": "assets/role/苏漫_全身_橘色夹克_v2.png",
+          "source": "2026-12-27 opendesign:nano-banana-3-lite 1K 3:4 苏漫定妆v2（自然闭嘴浅笑；参考中性面部锁 + 中性全身正面裁切）；亮橘色短款飞行员夹克 + 黑色内搭 + 黑色高腰皮短裙 + 黑色厚底马丁靴；自然浅笑 v2"
+        },
+        {
+          "view": "full",
+          "variant": "复古花衬衫",
+          "file": "assets/role/苏漫_全身_复古花衬衫_v2.png",
+          "source": "2026-12-27 opendesign:nano-banana-3-lite 1K 3:4 苏漫定妆v2（自然闭嘴浅笑；参考中性面部锁 + 中性全身正面裁切）；奶油白底大朵撞色印花短袖衬衫 + 深靛蓝高腰微喇牛仔裤 + 黑色尖头短靴 + 金色圆环耳饰；自然浅笑 v2"
+        },
+        {
+          "view": "full",
+          "variant": "电光紫连体裤",
+          "file": "assets/role/苏漫_全身_电光紫连体裤.png",
+          "source": "2026-12-27 opendesign:nano-banana-3-lite 1K 3:4 衣橱增补（参考中性面部锁 + 中性全身正面裁切；自然闭嘴浅笑）；亮电光紫短袖工装连体裤（银色按扣、黑宽皮带银方扣、工装阔腿裤侧翻盖贴袋）+ 白色厚底运动鞋；银色小发夹、银色大圆环耳饰与银色链条项链；自然闭嘴浅笑"
+        }
+      ]
+    },
+    "4": {
+      "name": "沈瑶",
+      "slug": "shenyao",
+      "dir": "assets/role",
+      "variants": [
+        "A 全片",
+        "黑色西装裙"
+      ],
+      "locks": [
+        {
+          "view": "face",
+          "variant": "基准",
+          "file": "assets/characters/shenyao/lock_face.jpg",
+          "source": "E:/Project/model_video/role（既有角色库，2026-11-17 冻结入库）"
+        },
+        {
+          "view": "full",
+          "variant": "基准",
+          "file": "assets/characters/shenyao/lock_full.jpg",
+          "source": "E:/Project/model_video/role（既有角色库，2026-11-17 冻结入库）"
+        },
+        {
+          "view": "full",
+          "variant": "基准",
+          "file": "assets/role/沈瑶_全身.png",
+          "source": "定妆图 3:4（1380×1840），2026-11-23 生成入库"
+        },
+        {
+          "view": "full",
+          "variant": "黑色西装裙",
+          "file": "assets/role/沈瑶_全身_黑色西装裙.png",
+          "source": "2026-12-26 opendesign:nano-banana-3-lite 1K 3:4 参考沈瑶面部锁 + 既有全身；黑色收腰西装领上衣 + 同色及膝裙、高马尾、红唇；ch13 颁奖典礼"
+        }
+      ]
+    },
+    "5": {
+      "name": "周明",
+      "slug": "zhouming",
+      "dir": "assets/role",
+      "variants": [
+        "A 全片",
+        "典礼西装"
+      ],
+      "locks": [
+        {
+          "view": "face",
+          "variant": "基准",
+          "file": "assets/characters/zhouming/lock_face.jpg",
+          "source": "E:/Project/model_video/role（既有角色库，2026-11-17 冻结入库）"
+        },
+        {
+          "view": "full",
+          "variant": "基准",
+          "file": "assets/characters/zhouming/lock_full.jpg",
+          "source": "E:/Project/model_video/role（既有角色库，2026-11-17 冻结入库）"
+        },
+        {
+          "view": "full",
+          "variant": "基准",
+          "file": "assets/role/周明_全身.png",
+          "source": "定妆图 3:4（1380×1840），2026-11-23 生成入库"
+        },
+        {
+          "view": "full",
+          "variant": "典礼西装",
+          "file": "assets/role/周明_全身_典礼西装.png",
+          "source": "2026-12-26 opendesign:nano-banana-3-lite 1K 3:4 参考周明面部锁 + 既有全身；深灰西装、白衬衫、深色领带、无工牌；ch13 颁奖典礼"
+        }
+      ]
+    },
+    "6": {
+      "name": "程昱",
+      "slug": "chengyu",
+      "dir": "assets/characters/chengyu",
+      "variants": [
+        "A 全片",
+        "商务"
+      ],
+      "locks": [
+        {
+          "view": "face",
+          "variant": "基准",
+          "file": "assets/characters/chengyu/lock_face.jpg",
+          "source": "E:/Project/model_video/role（既有角色库，2026-11-17 冻结入库）"
+        },
+        {
+          "view": "full",
+          "variant": "基准",
+          "file": "assets/characters/chengyu/lock_full.jpg",
+          "source": "E:/Project/model_video/role（既有角色库，2026-11-17 冻结入库）"
+        },
+        {
+          "view": "full",
+          "variant": "商务",
+          "file": "assets/role/程昱_全身_商务.png",
+          "source": "2026-12-25 opendesign:nano-banana-3-lite 1K 3:4 参考既有程昱三视全身+面部锁；深蓝西装、白衬衫、深色领带"
+        }
+      ]
+    },
+    "7": {
+      "name": "顾母",
+      "slug": "gumu",
+      "dir": "assets/characters/gumu",
+      "variants": [
+        "A 全片"
+      ],
+      "locks": [
+        {
+          "view": "face",
+          "variant": "基准",
+          "file": "assets/characters/gumu/lock_face.jpg",
+          "source": "E:/Project/model_video/role（既有角色库，2026-11-17 冻结入库）"
+        },
+        {
+          "view": "full",
+          "variant": "基准",
+          "file": "assets/characters/gumu/lock_full.jpg",
+          "source": "E:/Project/model_video/role（既有角色库，2026-11-17 冻结入库）"
+        }
+      ]
+    },
+    "8": {
+      "name": "许知秋",
+      "slug": "xuzhiqiu",
+      "dir": "assets/characters/xuzhiqiu",
+      "variants": [
+        "A 全片"
+      ],
+      "locks": []
+    },
+    "9": {
+      "name": "阿凯",
+      "slug": "akai",
+      "dir": "assets/characters/akai",
+      "variants": [
+        "A 全片"
+      ],
+      "locks": []
+    },
+    "10": {
+      "name": "西安男生",
+      "slug": "xiannan",
+      "dir": "assets/role",
+      "variants": [
+        "A 全片"
+      ],
+      "locks": [
+        {
+          "view": "full",
+          "variant": "基准",
+          "file": "assets/role/西安男生_全身.png",
+          "source": "定妆图 3:4（1380x1840），2026-11-17 生成入库"
+        }
+      ]
+    },
+    "11": {
+      "name": "肠粉店大姐",
+      "slug": "changfen",
+      "dir": "assets/role",
+      "variants": [
+        "A 全片"
+      ],
+      "locks": [
+        {
+          "view": "full",
+          "variant": "基准",
+          "file": "assets/role/肠粉店大姐_全身.png",
+          "source": "定妆图 3:4（1380x1840），2026-11-17 生成入库"
+        }
+      ]
+    }
+  },
+  "scenes": {
+    "出租屋": {
+      "slug": "chuzuwu",
+      "dir": "assets/scenes/chuzuwu",
+      "establish": []
+    },
+    "星澜": {
+      "slug": "xilan",
+      "dir": "assets/scenes/xilan",
+      "establish": []
+    },
+    "咖啡厅": {
+      "slug": "yujian",
+      "dir": "assets/scenes/yujian",
+      "establish": []
+    },
+    "老西关": {
+      "slug": "laoxiguan",
+      "dir": "assets/scenes/laoxiguan",
+      "establish": []
+    },
+    "肠粉店": {
+      "slug": "changfendian",
+      "dir": "assets/scenes/changfendian",
+      "establish": []
+    },
+    "广州塔": {
+      "slug": "guangzhouta",
+      "dir": "assets/scenes/guangzhouta",
+      "establish": []
+    },
+    "观景台": {
+      "slug": "guangzhouta",
+      "dir": "assets/scenes/guangzhouta",
+      "establish": []
+    },
+    "地铁": {
+      "slug": "ditie",
+      "dir": "assets/scenes/ditie",
+      "establish": []
+    },
+    "天台": {
+      "slug": "tiantai",
+      "dir": "assets/scenes/tiantai",
+      "establish": []
+    },
+    "会议室": {
+      "slug": "huiyishi",
+      "dir": "assets/scenes/huiyishi",
+      "establish": []
+    },
+    "写字楼": {
+      "slug": "xiezilou",
+      "dir": "assets/scenes/xiezilou",
+      "establish": []
+    },
+    "大厅": {
+      "slug": "dating",
+      "dir": "assets/scenes/dating",
+      "establish": []
+    },
+    "街边": {
+      "slug": "jiebian",
+      "dir": "assets/scenes/jiebian",
+      "establish": []
+    },
+    "大学宿舍": {
+      "slug": "sushe",
+      "dir": "assets/scenes/sushe",
+      "establish": []
+    },
+    "顾深办公室": {
+      "slug": "gushenbangong",
+      "dir": "assets/scenes/gushenbangong",
+      "establish": []
+    },
+    "设计分享会": {
+      "slug": "fenxianghui",
+      "dir": "assets/scenes/fenxianghui",
+      "establish": []
+    },
+    "小公寓": {
+      "slug": "xiaogongyu",
+      "dir": "assets/scenes/xiaogongyu",
+      "establish": []
+    }
+  },
+  "props": {
+    "纸箱": "assets/props/paper_box.png",
+    "工卡": "assets/props/badge.png",
+    "帆布包": "assets/props/tote.png",
+    "速写本": "assets/props/sketchbook.png",
+    "单反": "assets/props/dslr.png",
+    "肠粉碟": "assets/props/rice_roll_plate.png",
+    "麻将桌": "assets/props/mahjong_table.png"
+  },
+  "lut": "assets/luts/lut_reference.png"
+}

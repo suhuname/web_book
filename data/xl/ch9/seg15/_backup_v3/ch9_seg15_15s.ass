@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.35,0:00:01.55,Default,,0,0,0,,{\fad(120,120)}我脸一下白了。
+Dialogue: 0,0:00:02.38,0:00:04.75,Default,,0,0,0,,{\fad(120,120)}我没有看过那个作品——
+Dialogue: 0,0:00:05.35,0:00:07.91,Default,,0,0,0,,{\fad(120,120)}没看过？那这个配色的相似度也太巧了吧。
+Dialogue: 0,0:00:08.09,0:00:09.75,Default,,0,0,0,,{\fad(120,120)}我听他语气不算尖锐。
+Dialogue: 0,0:00:10.35,0:00:12.83,Default,,0,0,0,,{\fad(120,120)}但话里的意思，我听得很明白。

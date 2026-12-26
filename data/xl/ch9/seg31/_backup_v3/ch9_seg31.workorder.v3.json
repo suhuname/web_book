@@ -1,0 +1,603 @@
+{
+  "schemaVersion": 1,
+  "id": "ch9_seg31",
+  "chapter": 9,
+  "segment": 31,
+  "title": "我相信你",
+  "createdAt": "2026-12-24T21:21:32.539Z",
+  "updatedAt": "2026-12-25T15:41:48.000Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_9.json",
+    "composeFile": "data/xl/ch9/seg31/compose.md",
+    "beatsFile": "data/xl/ch9/seg31/beats.md",
+    "promptsFile": "data/xl/ch9/seg31/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "近景（林晚，手机屏光）",
+      "camera": "固定",
+      "action": "林晚低头看着手机，屏幕上跳出顾深的消息；她的睫毛轻轻动了一下，握着手机的手指不自觉收紧。",
+      "dialogues": [],
+      "subtitle": "",
+      "subtitleTimings": [
+        {
+          "speaker": "顾深（消息）",
+          "text": "今天的事，不要放在心上。",
+          "start": 0.35,
+          "end": 2.99
+        },
+        {
+          "speaker": "顾深（消息）",
+          "text": "我相信你。",
+          "start": 3.17,
+          "end": 4.75
+        }
+      ],
+      "prompt": "星澜文化开放办公区，夜晚，台灯暖黄与手机屏幕的冷光交织，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）低头看着手里的手机，屏幕的冷光映在她脸上；屏幕上一条又一条新消息浮现，她的睫毛轻轻动了一下，握着手机的手指不自觉地收紧。手机屏幕内容虚化，不显示任何可读文字。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，夜晚。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）低头看着手机，屏幕冷光映在脸上，睫毛轻颤，手指握紧手机；屏幕内容虚化，无任何可读文字。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg31/u1_f.png",
+      "clipPath": "assets/renders/ch9/seg31/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 31 段 u1：顾深消息“今天的事，不要放在心上。”“我相信你。”"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "特写（林晚的眼睛）",
+      "camera": "固定，极缓慢推近",
+      "action": "林晚盯着屏幕，眼眶慢慢湿了；她眨了眨眼，一滴泪停在睫毛上，却没落下来。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "就四个字。我盯着屏幕，眼眶湿了。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "就四个字。我盯着屏幕，眼眶湿了。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "就四个字。我盯着屏幕，眼眶湿了。",
+          "start": 5.35,
+          "end": 9.54
+        }
+      ],
+      "prompt": "星澜文化开放办公区，夜晚，台灯暖黄与手机屏幕的冷光交织，低饱和，35mm 胶片质感，浅景深，都市电影实拍。特写：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的眼睛，她盯着手机屏幕，屏幕的光映在眼里，眼眶一点点湿了；她轻轻眨了眨眼，一滴泪停在睫毛上，却没有落下来。手机屏幕的冷光在画面边缘微微发亮，内容虚化，不显示任何可读文字。全片一个连续镜头，镜头极缓慢推近，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“就四个字。我盯着屏幕，眼眶湿了。” 音效：安静的办公区底噪、键盘轻敲、轻微的呼吸声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，夜晚。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的眼睛，盯着手机屏幕，眼眶湿润，睫毛上停着泪光。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg31/u2_f.png",
+      "clipPath": "assets/renders/ch9/seg31/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 31 段 u2：就四个字。她盯着屏幕，眼眶湿了。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户点名「把第九章里面的旁白也换成角色的内心独白」：旁白 → 人物独白（保留原人物台词语音，不覆盖）。",
+        "fix": "字幕旁白改林晚第一人称内心独白（kind=inner，画外音）；Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录；字幕同步并按实际出声时段摆放；原音轨完整保留（不降、不替换），画面沿用 v1。"
+      }
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（林晚，被托住的神情）",
+      "camera": "固定",
+      "action": "林晚慢慢抬起眼，望向窗外夜色，眼里有泪光，也有一点被托住的安心；她轻轻吸了一下鼻子，抿着嘴，努力忍住眼泪。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "不是委屈，而是这座城市里，有人无条件站在我这边。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "不是委屈，而是这座城市里，有人无条件站在我这边。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "不是委屈，而是这座城市里，有人无条件站在我这边。",
+          "start": 10.35,
+          "end": 14.39
+        }
+      ],
+      "prompt": "星澜文化开放办公区，夜晚，台灯暖黄与手机屏幕的冷光交织，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）慢慢抬起眼，望向窗外的夜色，眼里含着泪光，却也透出一点被托住的安心；她轻轻吸了一下鼻子，抿着嘴，努力把眼泪忍回去。台灯的暖光和手机的冷光落在她脸上。全片一个连续镜头，镜头固定，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“不是委屈，而是这座城市里，有人无条件站在我这边。” 音效：安静的办公区底噪、键盘轻敲、轻微的呼吸声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和深蓝。星澜文化开放办公区，夜晚，台灯暖黄。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）含着泪光抬眼望向窗外，抿着嘴忍泪，神情柔软。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg31/u3_f.png",
+      "clipPath": "assets/renders/ch9/seg31/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 31 段 u3：不是因为委屈——而是因为有人无条件地站在她这边。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户点名「把第九章里面的旁白也换成角色的内心独白」：旁白 → 人物独白（保留原人物台词语音，不覆盖）。",
+        "fix": "字幕旁白改林晚第一人称内心独白（kind=inner，画外音）；Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录；字幕同步并按实际出声时段摆放；原音轨完整保留（不降、不替换），画面沿用 v1。"
+      }
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch9/seg31/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "21d18c15-682f-4de5-b5a4-f871082da7c0",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:38:33.996Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s31-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-47a385.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，夜晚。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）低头看着手机，屏幕冷光映在脸上，睫毛轻颤，手指握紧手机；屏幕内容虚化，无任何可读文字。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch9/seg31/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "3438f595-ae06-4316-bc2b-4b8b40ba51a4",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:38:35.996Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s31-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-d99c16.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，夜晚。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的眼睛，盯着手机屏幕，眼眶湿润，睫毛上停着泪光。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch9/seg31/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "8662b5e5-8c7c-45b8-8c05-7a74686dccea",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:38:41.999Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s31-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-1148fe.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和深蓝。星澜文化开放办公区，夜晚，台灯暖黄。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）含着泪光抬眼望向窗外，抿着嘴忍泪，神情柔软。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch9/seg31/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "efb2981a-aa14-45d3-8121-028918b2477c",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:30:49.974Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s31-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-e4f83f.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch9/seg31/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "a00cf00b-7ea9-409d-852e-5cb79a3456d3",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:32:01.622Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s31-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-82c4cf.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch9/seg31/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "b0184c08-e317-4e91-b5e4-011da6f97bab",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:32:28.073Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s31-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-0f94bb.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "21d18c15-682f-4de5-b5a4-f871082da7c0",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:38:33.996Z",
+      "finishedAt": "2026-12-24T21:39:04.021Z",
+      "durationMs": 30025
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "3438f595-ae06-4316-bc2b-4b8b40ba51a4",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:38:35.996Z",
+      "finishedAt": "2026-12-24T21:39:16.029Z",
+      "durationMs": 40033
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "8662b5e5-8c7c-45b8-8c05-7a74686dccea",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:38:41.999Z",
+      "finishedAt": "2026-12-24T21:39:22.033Z",
+      "durationMs": 40034
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "efb2981a-aa14-45d3-8121-028918b2477c",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:30:49.974Z",
+      "finishedAt": "2026-12-24T22:35:42.256Z",
+      "durationMs": 292282,
+      "reason": "林晚读消息时睫毛动、握机收紧，屏幕微光带出期待。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "a00cf00b-7ea9-409d-852e-5cb79a3456d3",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:32:01.622Z",
+      "finishedAt": "2026-12-24T22:36:33.836Z",
+      "durationMs": 272214,
+      "reason": "泪水在睫毛上、眼眶湿，特写情绪精准，无文字。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "b0184c08-e317-4e91-b5e4-011da6f97bab",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:32:28.073Z",
+      "finishedAt": "2026-12-24T22:36:50.313Z",
+      "durationMs": 262240,
+      "reason": "含泪抬眼望向窗外，柔软而安心，“有人站在她这边”成立。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch9_seg31-my22gyof",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T21:21:32.559Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_9.json；服装按定妆图；按 ch_9.json 新拆 35 段。"
+    },
+    {
+      "id": "prompts-ch9_seg31-my22gyof",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T21:21:32.559Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 4 行逐字命中 ch_9.json / 台词 59 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch9_seg31-my2386p9",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:42.669Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg31/u1_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u2-ch9_seg31-my2386p9",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:42.669Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg31/u2_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u3-ch9_seg31-my2386p9",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:42.669Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg31/u3_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "clip-review-ch9_seg31-my25qhua",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T22:52:56.145Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch9_seg31-my25siv7",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T22:54:30.787Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac 48k stereo（2026-12-25 音频修复：保留 HappyWan 原带音轨，不另配乐）；1200110 B；烧 4 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch9_seg31-my25uxz5",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T22:56:23.681Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch9_seg31 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-006-batch-ch9.md。"
+    },
+    {
+      "id": "verify-ch9_seg31-my25vgwi",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T22:56:48.210Z",
+      "status": "pass",
+      "detail": "2026-12-25 音频修复后复验：validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264 + AAC 48k stereo 保留原带音轨 / cost $0.0315 / attempts 6）；余额滚动差一致；xl-stitch v7 与 xl-verify-evolve v4 已按用户纠偏更新。"
+    },
+    {
+      "id": "stitch-audio-ch9_seg31-my2s8yg5",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-25T09:23:09.028Z",
+      "status": "warn",
+      "detail": "audio-qc（xl-stitch v7，保留原带音轨）：u1 -26.5/-10.4；u2 -26.6/-12.8；u3 -26.4/-12.1；final 15s -26.6/-10.3（LUFS/真峰值dBFS）；⚠ 成片 integrated -26.6 LUFS 不在建议 -18 ~ -14（偏小）"
+    },
+    {
+      "id": "voice-post-ch9_seg31-20261225-01",
+      "gate": "xl-dialogue-voice-post",
+      "at": "2026-12-25T15:03:31.000Z",
+      "status": "pass",
+      "detail": "用户点名把 ch9 剩下片段旁白改人物独白；Qwen3-TTS-12Hz-0.6B-Base + 参考音克隆林晚音色补录 2 条画外独白（u: u2,u3）；原音轨 0 dB 完整保留（原人物台词语音未降/未替换）；新 ASS 按实际出声时段；成片 15.000s/854x480/24fps/360帧/h264+aac；-17.8 LUFS / -1.5 dBTP；$0。详见 data/xl/ch9/seg31/voice.md。"
+    },
+    {
+      "id": "stitch-rework-ch9_seg31-20261225-01",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T15:03:31.000Z",
+      "status": "pass",
+      "detail": "v2 内心独白版：data/xl/ch9/seg31/concat.mp4（无字幕基片）+ 新 ASS + 新混音（原音轨 0 dB + 2 条 TTS 于空档 adelay，amix normalize=0，alimiter limit=0.84 level=0，post 3.0dB）；15.000s/854x480/24fps/h264+aac 192k。"
+    },
+    {
+      "id": "voice-post-ch9_seg31-20261225-02",
+      "gate": "xl-dialogue-voice-post",
+      "at": "2026-12-25T15:41:48.000Z",
+      "status": "pass",
+      "detail": "用户要求把第九章去掉背景音乐。无对白 unit（u1,u2,u3）HPSS 只留 percussive + seg02 提取纯底噪床；TTS 独白干声与字幕不变；成片 15.000s/854x480/24fps/360帧/h264+aac；-17.9 LUFS / -3.5 dBTP；ASR 命中；$0。详见 data/xl/ch9/seg31/voice.md。"
+    },
+    {
+      "id": "stitch-rework-ch9_seg31-20261225-02",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T15:41:48.000Z",
+      "status": "pass",
+      "detail": "v3 去背景音乐版：data/xl/ch9/seg31/concat.mp4 + 原 ASS + 新混音（bed: 无对白 P-only+amb / 有对白 demucs vocals+amb；TTS 各 −21.5 LUFS；amix normalize=0；post 1.1 dB；alimiter limit=0.84:level=0）；15.000s/854x480/24fps/360 帧/h264+aac 192k；备份 data/xl/ch9/seg31/_backup_v2/。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch9/ch9_seg31_15s.mp4",
+    "subtitlePath": "assets/renders/ch9/ch9_seg31_15s.ass",
+    "previewPath": "assets/renders/ch9/ch9_seg31_15s_preview.png",
+    "voiceNotes": "data/xl/ch9/seg31/voice.md",
+    "originalBackup": "data/xl/ch9/seg31/_backup_v1/ch9_seg31_15s.v1.mp4"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 26.5955,
+    "balanceAfterUsd": 26.564,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T22:56:48.210Z",
+    "note": "ch9 批次滚动余额：期初 $27.554（opentv doctor 2026-12-25 05:13 实测）→ 程昱商务定妆 $0.001 → 27.553；本段按 attempts 合计滚动扣减。批次末 opentv doctor 实测 $26.437，较滚动值 $26.438 差 $0.001（余额仅 3 位小数显示取整；见 data/xl/ch9/BATCH_REPORT.md）。"
+  },
+  "rework": {
+    "by": "user",
+    "at": "2026-12-25T15:03:31.000Z",
+    "request": "把第九章里面的旁白也换成角色的内心独白",
+    "scope": "只做 ch9_seg31；字幕旁白 → 林晚第一人称内心独白（kind=inner，画外音）；原人物台词语音与音轨完整保留（原音轨 0 dB 不降、不替换，TTS 只放在无对白的空档）；画面/首帧/raw clips 沿用 v1，不重生成；Qwen3-TTS 0.6B 克隆林晚音色后期补录；重烧 ASS 并重出 15s 成片。",
+    "v1Archive": "data/xl/ch9/seg31/_backup_v1/（beats/prompts/compose/gate/review/verify/workorder/ASS/成片）",
+    "rules": "2026-12-25 晚新规：旁白改主视角第一人称内心独白；固定声线画外音、嘴唇闭合不对口型；声音只写人物说话声+音效、无 BGM；不得覆盖/压过原人物台词语音。"
+  },
+  "voicePatch": {
+    "kind": "post-production-tts",
+    "requestedBy": "user",
+    "at": "2026-12-25T15:03:31.000Z",
+    "engine": "Qwen3-TTS-12Hz-0.6B-Base (local, CUDA bfloat16, sdpa; qwen_webui :7862 /_tts)",
+    "costUsd": 0,
+    "notes": "data/xl/ch9/seg31/voice.md",
+    "voiceDir": "assets/renders/ch9/seg31/voice",
+    "reference": {
+      "audio": "assets/renders/ch9/by_segment/12月25日 (1).mp3",
+      "audioSec": 2.952,
+      "text": "没有，就是……不太擅长这种集体活动。"
+    },
+    "originalBackup": "data/xl/ch9/seg31/_backup_v1/ch9_seg31_15s.v1.mp4",
+    "changed": [
+      "text/subtitles: third-person narration lines -> 林晚 first-person inner monologue (kind=inner); multi-line narration merged into one TTS line per unit",
+      "audio: added Qwen3-TTS cloned inner monologue lines into narration slots; ORIGINAL AUDIO TRACK KEPT UNTOUCHED at 0 dB (all original character dialogue/ambient preserved, no volume reduction, no replacement)",
+      "video: re-rendered from data/xl/ch9/seg31/concat.mp4 with new ASS; picture content unchanged but stream re-encoded",
+      "audio v3: background music removed (speech-free units HPSS P-only+ambience; dialogue units htdemucs vocals+ambience); TTS/picture unchanged"
+    ],
+    "voiceTimingsSec": {
+      "u2": [
+        5.35,
+        9.41
+      ],
+      "u3": [
+        10.35,
+        14.26
+      ]
+    },
+    "subtitleTimingsSec": {
+      "u2": [
+        5.35,
+        9.54
+      ],
+      "u3": [
+        10.35,
+        14.39
+      ]
+    },
+    "voiceGainsDb": {
+      "u2": 3.4,
+      "u3": 7.9,
+      "bed": 0,
+      "post": 1.1,
+      "limiter": 0.84
+    },
+    "loudness": {
+      "integratedLufs": -17.9,
+      "truePeakDbtp": -3.5
+    },
+    "video": {
+      "durationSec": 15.0,
+      "width": 854,
+      "height": 480,
+      "fps": 24,
+      "frames": 360,
+      "audio": "aac 48000 Hz stereo 192 kbps",
+      "sizeBytes": 1283936
+    },
+    "finalSha256": "8ca5185fe11b85f3a5a8e560055bcb701c491d42d1989d66f91948fcae153530",
+    "files": {
+      "u2": "assets/renders/ch9/seg31/voice/u2_linwan_inner.wav",
+      "u3": "assets/renders/ch9/seg31/voice/u3_linwan_inner.wav"
+    },
+    "asr": {
+      "engine": "faster-whisper small (zh, CPU)",
+      "text": "我盯着屏幕眼眶湿了不是委屈而是这座城市里有人无条件站在我这边",
+      "expected": "今天的事，不要放在心上。 我相信你。 就四个字。我盯着屏幕，眼眶湿了。 不是委屈，而是这座城市里，有人无条件站在我这边。",
+      "note": "全片 ASR 回读；同音字需归一后核对；原人物台词应原样出现（原音轨未改）。"
+    },
+    "musicRemoval": {
+      "at": "2026-12-25T15:41:48.000Z",
+      "requestedBy": "user",
+      "request": "把第九章的背景音乐也去了",
+      "method": "逐 unit 5s 48k stereo：无对白 unit 用 librosa HPSS (n_fft=2048/hop=512/margin=3.0) 只留 percussive（丢 H 与 residual），增益 min(0.0075/rms, 0.22/peak)，叠纯底噪床（seg02 u1 提取的 HPSS P+0.30residual 无谐波，rms 0.0035）；有对白 unit 用 htdemucs vocals stem（对白在 vocals、音乐进 other）+ 同底噪床；TTS 独白干声各自 −21.5 LUFS；amix normalize=0；post 到 −17.8 LUFS；alimiter limit=0.84:level=0；从 concat.mp4 + 原 ASS 重编码。",
+      "evidence": "v1 原轨频谱（每 unit）有稳定水平谐波线；处理后无对白 unit 只余瞬态+噪声；有对白 unit vocals stem ASR 逐字得到原对白（含 HappyWan 原带里工作单未列的对白）；成片 ASR 文案命中。",
+      "sha256Before": "1e5721d3c0f62290631cd0191d5f6f9014a5dc6695f4ec16bef31ea5787755e2",
+      "sha256After": "8ca5185fe11b85f3a5a8e560055bcb701c491d42d1989d66f91948fcae153530",
+      "savedAs": "v3(monologue+clean)",
+      "backup": "data/xl/ch9/seg31/_backup_v2/",
+      "metrics": {
+        "integratedLufs": -17.9,
+        "truePeakDbtp": -3.5,
+        "durationSec": 15.0,
+        "sizeBytes": 1283936
+      },
+      "voiceGainsDb": {
+        "u2": 3.4,
+        "u3": 7.9,
+        "bed": 0,
+        "post": 1.1,
+        "limiter": 0.84
+      },
+      "units": [
+        {
+          "unit": "u1",
+          "mode": "HPSS-P-only+amb",
+          "hasSpeech": false,
+          "gain": 2.23,
+          "rms": 0.0075
+        },
+        {
+          "unit": "u2",
+          "mode": "HPSS-P-only+amb",
+          "hasSpeech": false,
+          "gain": 2.57,
+          "rms": 0.0075
+        },
+        {
+          "unit": "u3",
+          "mode": "HPSS-P-only+amb",
+          "hasSpeech": false,
+          "gain": 2.33,
+          "rms": 0.0075
+        }
+      ],
+      "asr": "我盯着屏幕 眼眶湿了不是委屈而是这座城市里有人无条件站在我这边我看着屏幕 眼眶湿了不是委屈而是这座城市里有人无条件站在我这边"
+    }
+  }
+}

@@ -1,0 +1,868 @@
+{
+  "project": "星落之城 第五章 片段05-16",
+  "style": "cinematic",
+  "model": "MiniMax-H3-Lite",
+  "resolution": "480P",
+  "ratio": "16:9",
+  "duration": 4,
+  "shots": [
+    {
+      "id": "s05-u1",
+      "title": "过肩中景",
+      "description": "过肩中景，大姐靠着台面往巷子外看，手在围裙上擦了一下，前景的林晚安静听着",
+      "soundscape": "抽油烟机、蒸汽、巷子远处的人声",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "过肩中景",
+          "action": "过肩中景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s05_u1_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:/Project/video_gen/output/20261118_004629_task_770711.mp4",
+      "task_id": "464401102770711",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s05-u2",
+      "title": "特写",
+      "description": "特写，她的手背和腕上的红绳，手指慢慢握紧又松开",
+      "soundscape": "蒸汽的嘶声、碟子轻碰",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "特写",
+          "action": "特写"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s05_u2_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_001450_s05-u2_特写.mp4",
+      "task_id": "464401049772582",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s05-u3",
+      "title": "近景",
+      "description": "近景，她捧着杯子没说话，白汽升起又散开，她轻轻眨了下眼",
+      "soundscape": "蒸汽、杯壁轻响、店外车声",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景",
+          "action": "近景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s05_u3_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_001551_s05-u3_近景.mp4",
+      "task_id": "464401703268888",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s06-u1",
+      "title": "中景",
+      "description": "中景，大姐掀开蒸笼盖，白汽腾起来，她隔着汽说话",
+      "soundscape": "蒸汽喷出、铁盖碰撞",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景",
+          "action": "中景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s06_u1_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_001638_s06-u1_中景.mp4",
+      "task_id": "464401996902978",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s06-u2",
+      "title": "特写",
+      "description": "特写，她用手指把碟边的酱汁抹净，指尖在碟沿停了停",
+      "soundscape": "碟子刮擦、蒸汽",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "特写",
+          "action": "特写"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s06_u2_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_001719_s06-u2_特写.mp4",
+      "task_id": "464401795265046",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s06-u3",
+      "title": "近景",
+      "description": "近景，她低头吃了一口，筷子停在半空",
+      "soundscape": "筷子轻碰、咀嚼声",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景",
+          "action": "近景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s06_u3_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_001747_s06-u3_近景.mp4",
+      "task_id": "464402012353058",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s06-u4",
+      "title": "中景",
+      "description": "中景，她抬头看向大姐的方向，眼睛有点湿",
+      "soundscape": "店里的环境声、蒸汽",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景",
+          "action": "中景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s06_u4_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_001831_s06-u4_中景.mp4",
+      "task_id": "464402188182106",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s07-u1",
+      "title": "中景",
+      "description": "中景，她走出店门，影子被斜光拉长，脚步慢下来",
+      "soundscape": "巷子回声、拖鞋踩石板",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景",
+          "action": "中景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s07_u1_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_001911_s07-u1_中景.mp4",
+      "task_id": "464402278994522",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s07-u2",
+      "title": "近景",
+      "description": "近景，视线扫过晾晒的衣物和滴水的排水管",
+      "soundscape": "水声、风、远处电视",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景",
+          "action": "近景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s07_u2_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_002000_s07-u2_近景.mp4",
+      "task_id": "464402226983537",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s07-u3",
+      "title": "中景",
+      "description": "中景，她举相机拍巷子深处，按下快门",
+      "soundscape": "快门、单车铃",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景",
+          "action": "中景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s07_u3_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_002052_s07-u3_中景.mp4",
+      "task_id": "464402269897342",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s08-u1",
+      "title": "广角",
+      "description": "广角，二楼窗户敞着，窗帘被风掀起",
+      "soundscape": "风、鸟叫、远处麻将",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "广角",
+          "action": "广角"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s08_u1_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_002131_s08-u1_广角.mp4",
+      "task_id": "464402610831985",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s08-u2",
+      "title": "长焦",
+      "description": "长焦，窗里的女孩看书，侧脸被光镀亮",
+      "soundscape": "翻书声、风",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "长焦",
+          "action": "长焦"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s08_u2_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_002224_s08-u2_长焦.mp4",
+      "task_id": "464403442737666",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s08-u3",
+      "title": "中景仰角",
+      "description": "中景，她举相机对准二楼，快门轻响",
+      "soundscape": "快门、巷子回声",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景仰角",
+          "action": "中景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s08_u3_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_002255_s08-u3_中景仰角.mp4",
+      "task_id": "464403119108637",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s08-u4",
+      "title": "近景",
+      "description": "近景，她笑着抬手挥了一下",
+      "soundscape": "风、鸟叫",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景",
+          "action": "近景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s08_u4_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_002356_s08-u4_近景.mp4",
+      "task_id": "464403386061347",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s09-u1",
+      "title": "低机位仰拍",
+      "description": "仰拍，塔身向上延伸，云慢慢移过塔腰",
+      "soundscape": "风声、远处车流",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "低机位仰拍",
+          "action": "仰拍"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s09_u1_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_002428_s09-u1_低机位仰拍.mp4",
+      "task_id": "464403249926773",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s09-u2",
+      "title": "中景",
+      "description": "中景，她在队伍里捏着票，回头看塔",
+      "soundscape": "人群、闸机提示音",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景",
+          "action": "中景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s09_u2_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_002520_s09-u2_中景.mp4",
+      "task_id": "464403097547326",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s09-u3",
+      "title": "近景",
+      "description": "近景，楼层数字飞快跳动，她靠着电梯角落",
+      "soundscape": "电梯提示音、缆绳嗡鸣",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景",
+          "action": "近景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s09_u3_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_002636_s09-u3_近景.mp4",
+      "task_id": "464404184265301",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s10-u1",
+      "title": "特写",
+      "description": "特写，手掌贴玻璃，指腹压出一小片雾",
+      "soundscape": "观景台风噪、人群低语",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "特写",
+          "action": "特写"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s10_u1_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_002718_s10-u1_特写.mp4",
+      "task_id": "464404483764810",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s10-u2",
+      "title": "近景侧脸",
+      "description": "近景侧脸，她轻声开口，玻璃反光扫过脸",
+      "soundscape": "风噪、远处电梯提示音",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景侧脸",
+          "action": "近景侧脸"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s10_u2_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_002802_s10-u2_近景侧脸.mp4",
+      "task_id": "464404505174554",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s10-u3",
+      "title": "过肩",
+      "description": "过肩，男生贴着玻璃往下看，转头对她说话",
+      "soundscape": "人群、快门",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "过肩",
+          "action": "过肩"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s10_u3_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_002842_s10-u3_过肩.mp4",
+      "task_id": "464404172952124",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s10-u4",
+      "title": "近景",
+      "description": "近景，她笑了一下，眼睛弯起来",
+      "soundscape": "人群、风",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景",
+          "action": "近景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s10_u4_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_002943_s10-u4_近景.mp4",
+      "task_id": "464404443902580",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s11-u1",
+      "title": "近景",
+      "description": "近景，他笑得露出虎牙，单反在胸前轻晃",
+      "soundscape": "人群、快门",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景",
+          "action": "近景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s11_u1_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_003029_s11-u1_近景.mp4",
+      "task_id": "464405067072049",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s11-u2",
+      "title": "中景",
+      "description": "中景，他转身指着玻璃外的城",
+      "soundscape": "风、人群",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景",
+          "action": "中景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s11_u2_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_003127_s11-u2_中景.mp4",
+      "task_id": "464404943770173",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s11-u3",
+      "title": "近景",
+      "description": "近景，他挠了挠后颈，笑得有点不好意思",
+      "soundscape": "人群、风",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景",
+          "action": "近景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s11_u3_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_003219_s11-u3_近景.mp4",
+      "task_id": "464405490766430",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s12-u1",
+      "title": "中景",
+      "description": "中景，她侧头问了一句，他转过来",
+      "soundscape": "人群、风",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景",
+          "action": "中景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s12_u1_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_003328_s12-u1_中景.mp4",
+      "task_id": "464405244109368",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s12-u2",
+      "title": "近景",
+      "description": "近景，他望着远处，眼睛亮了一下",
+      "soundscape": "风、快门",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景",
+          "action": "近景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s12_u2_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_003436_s12-u2_近景.mp4",
+      "task_id": "464406082884123",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s12-u3",
+      "title": "中景",
+      "description": "中景，两人并排看着窗外，玻璃上叠着影子",
+      "soundscape": "风、人群退远",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景",
+          "action": "中景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s12_u3_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_003521_s12-u3_中景.mp4",
+      "task_id": "464406611157571",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s13-u1",
+      "title": "近景",
+      "description": "近景，他收起笑，认真看着窗外",
+      "soundscape": "风、远处电梯提示音",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景",
+          "action": "近景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s13_u1_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_003600_s13-u1_近景.mp4",
+      "task_id": "464406588719694",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s13-u2",
+      "title": "中景",
+      "description": "中景，他侧身，手掌撑在玻璃上",
+      "soundscape": "风、人群",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景",
+          "action": "中景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s13_u2_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_003641_s13-u2_中景.mp4",
+      "task_id": "464406777147991",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s13-u3",
+      "title": "近景",
+      "description": "近景，她看着他，眼神慢慢变了",
+      "soundscape": "风、人群退远",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景",
+          "action": "近景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s13_u3_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:/Project/video_gen/output/20261118_004633_task_926536.mp4",
+      "task_id": "464407068926536",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s14-u1",
+      "title": "近景",
+      "description": "近景，他挠头笑，窗外泛起橘色",
+      "soundscape": "风、快门",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景",
+          "action": "近景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s14_u1_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_003849_s14-u1_近景.mp4",
+      "task_id": "464407267193361",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s14-u2",
+      "title": "中景",
+      "description": "中景，她摇头，轻声说了句什么",
+      "soundscape": "风、人群",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景",
+          "action": "中景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s14_u2_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_003932_s14-u2_中景.mp4",
+      "task_id": "464407315890717",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s14-u3",
+      "title": "全景",
+      "description": "全景，人群走动，远处第一盏灯亮起",
+      "soundscape": "人群渐起、快门",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "全景",
+          "action": "全景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s14_u3_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_004038_s14-u3_全景.mp4",
+      "task_id": "464407611834963",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s15-u1",
+      "title": "特写",
+      "description": "特写，一格窗户亮起，反光在玻璃上移动",
+      "soundscape": "风、远处船笛",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "特写",
+          "action": "特写"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s15_u1_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_004109_s15-u1_特写.mp4",
+      "task_id": "464407442915940",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s15-u2",
+      "title": "全景",
+      "description": "全景，灯海铺开，她的剪影立在玻璃前",
+      "soundscape": "风、人群",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "全景",
+          "action": "全景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s15_u2_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:/Project/video_gen/output/20261118_004635_task_074057.mp4",
+      "task_id": "464408100074057",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s15-u3",
+      "title": "近景",
+      "description": "近景，灯海倒映在她眼睛里，她久久不动",
+      "soundscape": "风、远处船笛",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景",
+          "action": "近景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s15_u3_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_004253_s15-u3_近景.mp4",
+      "task_id": "464408142209620",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s16-u1",
+      "title": "中景",
+      "description": "中景，她推门进来，径直走到电脑前坐下",
+      "soundscape": "门锁、空调、窗外车流",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景",
+          "action": "中景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s16_u1_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_004351_s16-u1_中景.mp4",
+      "task_id": "464408333369878",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s16-u2",
+      "title": "近景",
+      "description": "近景，笔尖落下，线条在屏幕上延伸",
+      "soundscape": "数位笔摩擦、键盘",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "近景",
+          "action": "近景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s16_u2_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_004442_s16-u2_近景.mp4",
+      "task_id": "464408350757430",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s16-u3",
+      "title": "中景",
+      "description": "中景，她靠回椅背，起身走向窗边",
+      "soundscape": "空调、窗外车流",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景",
+          "action": "中景"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s16_u3_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261118_004526_s16-u3_中景.mp4",
+      "task_id": "464408229630516",
+      "cost": 0.64,
+      "error": ""
+    }
+  ]
+}

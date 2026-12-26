@@ -1,0 +1,25 @@
+# ch14_seg04 STT 抽检摘要（v5）
+
+- 模型：faster-whisper small（本地 CPU int8），无 initial_prompt，词级时间戳；以下时间已加 unit.startSec 转为全局秒。
+- v5 口径：旁白只上字幕、不念（STT 应 0 命中）；只有现场对白应有人声。
+
+## u1
+- 期望 spoken（0）：无（纯旁白）；旁白 1 条只上字幕。
+- STT：0.00–4.84「我這陣子沒有人去幫我揮手」 avg_logprob -1.505 / nsp 0.567
+- STT：4.84–4.98「你幫我揮手」 avg_logprob -1.505 / nsp 0.567
+- STT：4.98–5.02「字幕by索兰娅」 avg_logprob -0.708 / nsp 0.737
+- 判读：no-prompt 转写出现「我這陣子… / 字幕by索兰娅」clip 内 0–5.02（avg_logprob -1.50，no_speech_prob 0.567/0.737）；再跑 vad_filter=True → 0 segments，判为 Whisper 静音幻听，**无人声** ✓
+
+## u2
+- 期望 spoken（0）：无（纯旁白）；旁白 1 条只上字幕。
+- STT：0 segments（静音/无语音）。
+- 判定：PASS — 纯旁白 unit STT 无命中，旁白无人声 ✓
+
+## u3
+- 期望 spoken（1）：周明「我进来了啊」；旁白 1 条只上字幕。
+- STT：11.42–12.44「我进来了啊」 avg_logprob -0.568 / nsp 0.001
+- 判定：spoken 命中「我进来了啊」(11.42–12.44)；无旁白人声 ✓
+
+## 校时
+- spoken 的 subtitleTimings 按 STT 词级时间戳校正（全局秒），并写入工作单 checks=`xl-stitch` pass。
+- 旁白 subtitleTimings 保留原显示时段（不对出声点）；混合 unit 中 spoken 用 placement=raised / style=Elevated，避免与底部旁白重叠。

@@ -1,0 +1,19 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.00,0:00:02.00,Default,,0,0,0,,{\fad(120,120)}那个——
+Dialogue: 0,0:00:02.20,0:00:04.40,Default,,0,0,0,,{\fad(120,120)}你今天早上……
+Dialogue: 0,0:00:05.50,0:00:06.60,Default,,0,0,0,,{\fad(120,120)}但顾深像是听懂了。
+Dialogue: 0,0:00:06.80,0:00:09.80,Default,,0,0,0,,{\fad(120,120)}我觉得，应该保持一点距离。
+Dialogue: 0,0:00:10.50,0:00:11.80,Default,,0,0,0,,{\fad(120,120)}……为什么？
+Dialogue: 0,0:00:12.00,0:00:12.90,Default,,0,0,0,,{\fad(120,120)}因为——
+Dialogue: 0,0:00:13.00,0:00:14.95,Default,,0,0,0,,{\fad(120,120)}我怕我再靠近一点，就没办法退回去了。

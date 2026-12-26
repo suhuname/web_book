@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.35,0:00:04.75,Default,,0,0,0,,{\fad(120,120)}她只是一个刚入职两周的设计师，有什么值得一个大赛评委"久仰大名"的？
+Dialogue: 0,0:00:05.35,0:00:08.08,Default,,0,0,0,,{\fad(120,120)}但她还是礼貌地握了握手：
+Dialogue: 0,0:00:08.26,0:00:09.75,Default,,0,0,0,,{\fad(120,120)}程总您好。
+Dialogue: 0,0:00:10.35,0:00:11.96,Default,,0,0,0,,{\fad(120,120)}顾总在办公室等您。
+Dialogue: 0,0:00:12.14,0:00:14.75,Default,,0,0,0,,{\fad(120,120)}周明引着程昱往走廊尽头走去。

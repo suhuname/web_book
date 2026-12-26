@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+Style: Elevated,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,92,1
+Style: Message,Microsoft YaHei,26,&H001B1B1B,&H000000FF,&H00F4F1EA,&H00000000,0,0,0,0,100,100,0,0,3,15,0,2,32,32,24,1
+Style: MessageLeft,Microsoft YaHei,26,&H001B1B1B,&H000000FF,&H00F4F1EA,&H00000000,0,0,0,0,100,100,0,0,3,15,0,1,32,32,59,1
+Style: MessageTop,Microsoft YaHei,28,&H001B1B1B,&H000000FF,&H00F4F1EA,&H00000000,0,0,0,0,100,100,0,0,3,34,0,7,44,44,334,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.43,Elevated,,0,0,0,,{\fad(120,120)}回到家里，我换了睡衣，躺在床上。
+Dialogue: 1,0:00:00.30,0:00:05.00,Message,,0,0,0,,{\b1}顾深：{\b0}到了说一声。
+Dialogue: 0,0:00:03.39,0:00:04.66,Elevated,,0,0,0,,{\fad(120,120)}他总是这样对我说。
+Dialogue: 1,0:00:05.05,0:00:06.29,Message,,0,0,0,,{\b1}林晚：{\b0}到了。
+Dialogue: 1,0:00:06.29,0:00:10.00,Message,,0,0,0,,{\b1}顾深：{\b0}早点休息。明天见。
+Dialogue: 0,0:00:10.30,0:00:14.75,Default,,0,0,0,,{\fad(120,120)}我盯着那四个字，心里有什么东西在慢慢融化。

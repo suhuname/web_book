@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.54,0:00:04.16,Default,,0,0,0,,{\fad(120,120)}团建回来的那个周末，我过得有些心不在焉。
+Dialogue: 0,0:00:04.90,0:00:07.46,Default,,0,0,0,,{\fad(120,120)}那个拥抱的画面总会不自觉地浮现在我脑海里
+Dialogue: 0,0:00:07.46,0:00:10.04,Default,,0,0,0,,{\fad(120,120)}白水寨的山风中，顾深的手臂环在我腰间
+Dialogue: 0,0:00:11.80,0:00:12.88,Default,,0,0,0,,{\fad(120,120)}别想了。
+Dialogue: 0,0:00:13.42,0:00:14.90,Default,,0,0,0,,{\fad(120,120)}但我的心跳不听话。

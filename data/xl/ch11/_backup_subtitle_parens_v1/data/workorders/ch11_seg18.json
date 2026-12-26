@@ -1,0 +1,500 @@
+{
+  "schemaVersion": 1,
+  "id": "ch11_seg18",
+  "chapter": 11,
+  "segment": 18,
+  "title": "你以后不用这样",
+  "createdAt": "2026-12-25T15:32:11.514Z",
+  "updatedAt": "2026-12-25T17:03:22.101Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_11.json",
+    "composeFile": "data/xl/ch11/seg18/compose.md",
+    "beatsFile": "data/xl/ch11/seg18/beats.md",
+    "promptsFile": "data/xl/ch11/seg18/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "近景（车内，林晚低头）",
+      "camera": "极缓慢推近",
+      "action": "林晚低着头，看着自己放在膝盖上的手指，沉默了很久，终于抬起头，轻声叫了他的名字。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "我低着头，看着自己放在膝盖上的手指。车内安静了很久。",
+          "kind": "inner"
+        },
+        {
+          "speaker": "林晚",
+          "text": "顾深。",
+          "kind": "spoken"
+        }
+      ],
+      "subtitle": "我低着头，看着自己放在膝盖上的手指。车内安静了很久。\n顾深。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "我低着头，看着自己放在膝盖上的手指。车内安静了很久。",
+          "start": 0.3,
+          "end": 4.29
+        },
+        {
+          "speaker": "林晚",
+          "text": "顾深。",
+          "start": 4.39,
+          "end": 4.85
+        }
+      ],
+      "prompt": "顾深的车内，周一夜晚，细雨敲打车窗，路灯暖黄的光透过雨幕洒进车内，雨刷在挡风玻璃上有节奏地摆动，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在副驾驶，低着头，看着自己放在膝盖上的手指，沉默了很久；车窗外的路灯光影一圈圈掠过她的侧脸。她终于抬起头，轻轻开口叫了他。全片一个连续镜头，镜头极缓慢推近，不切镜。 人物说话声：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“我低着头，看着自己放在膝盖上的手指。车内安静了很久。” 林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚开口说（现场对白，日常原声、干声、无回音）：“顾深。” 音效：雨点敲打车窗的声音、雨刷摆动声、车内低低的引擎声。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、车内屏幕可读文字、路牌文字、导航文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，周一夜晚，顾深的车内，周一夜晚，细雨敲打车窗，路灯暖黄的光透过雨幕洒进车内，雨刷在挡风玻璃上有节奏地摆动。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）（低马尾，白 T 外搭米色亚麻衬衫）坐在副驾驶，低着头，双手放在膝盖上，神情安静而犹豫；车窗外雨幕与暖黄路灯模糊成光斑。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、车内屏幕可读文字、路牌文字、导航文字",
+      "refs": [
+        "lin_cf",
+        "gu_lightgray"
+      ],
+      "framePath": "assets/keyframes/ch11/seg18/u1_f.png",
+      "clipPath": "assets/renders/ch11/seg18/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 0-3 → u1 前半：林晚第一人称内心独白（画外音，嘴唇闭合不对口型，更轻更内收 + 更重回音）「我低着头，看着自己放在膝盖上的手指。车内安静了很久。」；节拍 3-6 → u1 后半：林晚「顾深。」。（subtitleTimings 为初排，出片后按实际出声校正）"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "近景（顾深应答→林晚说话）",
+      "camera": "缓慢推近",
+      "action": "顾深侧过脸看她，轻轻「嗯？」了一声；林晚声音有些发涩，说「你以后……不用这样的。」又说「你想跟我说话，直接说就行了。你想找我，也不用在咖啡厅等。」",
+      "dialogues": [
+        {
+          "speaker": "顾深",
+          "text": "嗯？",
+          "kind": "spoken"
+        },
+        {
+          "speaker": "林晚",
+          "text": "你以后……不用这样的。",
+          "kind": "spoken"
+        },
+        {
+          "speaker": "林晚",
+          "text": "你想跟我说话，直接说就行了。你想找我，也不用在咖啡厅等。",
+          "kind": "spoken"
+        }
+      ],
+      "subtitle": "嗯？\n你以后……不用这样的。\n你想跟我说话，直接说就行了。你想找我，也不用在咖啡厅等。",
+      "subtitleTimings": [
+        {
+          "speaker": "顾深",
+          "text": "嗯？",
+          "start": 5.3,
+          "end": 5.9
+        },
+        {
+          "speaker": "林晚",
+          "text": "你以后……不用这样的。",
+          "start": 6,
+          "end": 6.98
+        },
+        {
+          "speaker": "林晚",
+          "text": "你想跟我说话，直接说就行了。你想找我，也不用在咖啡厅等。",
+          "start": 7.08,
+          "end": 9.85
+        }
+      ],
+      "prompt": "顾深的车内，周一夜晚，细雨敲打车窗，路灯暖黄的光透过雨幕洒进车内，雨刷在挡风玻璃上有节奏地摆动，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景双人：30 岁顾深（轮廓分明，剑眉，短黑发，浅灰色长袖衬衫，袖口挽到小臂，深色西裤） 握着方向盘，侧过脸看了 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 一眼，轻轻应了一声；28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 的声音有些发涩，她低声慢慢地把话说出来，目光落在前方。车窗外的路灯一盏盏掠过。全片一个连续镜头，镜头缓慢推近，不切镜。 人物说话声：顾深，低沉克制的成熟男声，音高中低，标准普通话，语速偏慢，音量中等。顾深开口说（现场对白，日常原声、干声、无回音）：“嗯？” 林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚开口说（现场对白，日常原声、干声、无回音）：“你以后……不用这样的。” 林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚开口说（现场对白，日常原声、干声、无回音）：“你想跟我说话，直接说就行了。你想找我，也不用在咖啡厅等。” 音效：雨点敲打车窗的声音、雨刷摆动声、林晚略哑的呼吸声。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、车内屏幕可读文字、路牌文字、导航文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，周一夜晚，顾深的车内，周一夜晚，细雨敲打车窗，路灯暖黄的光透过雨幕洒进车内，雨刷在挡风玻璃上有节奏地摆动。近景双人：参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，浅灰色长袖衬衫，袖口挽到小臂，深色西裤）（浅灰色长袖衬衫，袖口挽到小臂）坐在驾驶座，侧过脸看向副驾驶；参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）（低马尾，白 T 外搭米色亚麻衬衫）坐在副驾驶，垂着眼，神情认真又有些发涩。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、车内屏幕可读文字、路牌文字、导航文字",
+      "refs": [
+        "lin_cf",
+        "gu_lightgray"
+      ],
+      "framePath": "assets/keyframes/ch11/seg18/u2_f.png",
+      "clipPath": "assets/renders/ch11/seg18/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 6-9 → u2 开头：顾深「嗯？」；节拍 9-12 → u2 主体：林晚「你以后……不用这样的。」「你想跟我说话，直接说就行了。你想找我，也不用在咖啡厅等。」。（subtitleTimings 为初排，出片后按实际出声校正）"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（顾深，试探地开口）",
+      "camera": "极缓慢推近",
+      "action": "车里安静了一秒，顾深的声音响起来，带着一丝小心翼翼的试探，问出「你的意思是——」。",
+      "dialogues": [
+        {
+          "speaker": "顾深",
+          "text": "你的意思是——",
+          "kind": "spoken"
+        }
+      ],
+      "subtitle": "你的意思是——",
+      "subtitleTimings": [
+        {
+          "speaker": "顾深",
+          "text": "你的意思是——",
+          "start": 10.3,
+          "end": 14.75
+        }
+      ],
+      "prompt": "顾深的车内，周一夜晚，细雨敲打车窗，路灯暖黄的光透过雨幕洒进车内，雨刷在挡风玻璃上有节奏地摆动，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：30 岁顾深（轮廓分明，剑眉，短黑发，浅灰色长袖衬衫，袖口挽到小臂，深色西裤） 坐在驾驶座，握着方向盘的手轻轻动了一下，侧过一点脸看着 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫），声音里带着一丝小心翼翼。28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 安静地听着，没有立刻回答。全片一个连续镜头，镜头极缓慢推近，不切镜。 人物说话声：顾深，低沉克制的成熟男声，音高中低，标准普通话，语速偏慢，音量中等。顾深开口说（现场对白，日常原声、干声、无回音）：“你的意思是——” 音效：雨点敲打车窗的声音、雨刷摆动声、车内安静的低鸣。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、车内屏幕可读文字、路牌文字、导航文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，周一夜晚，顾深的车内，周一夜晚，细雨敲打车窗，路灯暖黄的光透过雨幕洒进车内，雨刷在挡风玻璃上有节奏地摆动。近景：参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，浅灰色长袖衬衫，袖口挽到小臂，深色西裤）（浅灰色长袖衬衫，袖口挽到小臂）坐在驾驶座，侧过脸看向副驾驶，眼神里有小心翼翼的试探；参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 虚化在画面一侧。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、车内屏幕可读文字、路牌文字、导航文字",
+      "refs": [
+        "lin_cf",
+        "gu_lightgray"
+      ],
+      "framePath": "assets/keyframes/ch11/seg18/u3_f.png",
+      "clipPath": "assets/renders/ch11/seg18/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 12-15 → u3：顾深带着试探开口「你的意思是——」，停在问句上，把回答留给下一段。（subtitleTimings 为初排，出片后按实际出声校正）"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch11/seg18/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "dd0c1a26-62b5-4366-9af5-a0cea7ccd487",
+      "status": "accepted",
+      "createdAt": "2026-12-25T15:44:07.363Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e2eaf005",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s18-frame-u1",
+      "openTvRelativePath": "assets/images/s18-frame-u1-1-e81be1.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_浅灰衬衫.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，周一夜晚，顾深的车内，周一夜晚，细雨敲打车窗，路灯暖黄的光透过雨幕洒进车内，雨刷在挡风玻璃上有节奏地摆动。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）（低马尾，白 T 外搭米色亚麻衬衫）坐在副驾驶，低着头，双手放在膝盖上，神情安静而犹豫；车窗外雨幕与暖黄路灯模糊成光斑。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、车内屏幕可读文字、路牌文字、导航文字",
+      "note": "v1 accepted（首帧 QC 通过）"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch11/seg18/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "c0c5d848-bdcf-4c26-aabe-9ed5819dfc5f",
+      "status": "accepted",
+      "createdAt": "2026-12-25T15:44:45.547Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e2eaf005",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s18-frame-u2",
+      "openTvRelativePath": "assets/images/s18-frame-u2-1-fab3b2.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_浅灰衬衫.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，周一夜晚，顾深的车内，周一夜晚，细雨敲打车窗，路灯暖黄的光透过雨幕洒进车内，雨刷在挡风玻璃上有节奏地摆动。近景双人：参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，浅灰色长袖衬衫，袖口挽到小臂，深色西裤）（浅灰色长袖衬衫，袖口挽到小臂）坐在驾驶座，侧过脸看向副驾驶；参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）（低马尾，白 T 外搭米色亚麻衬衫）坐在副驾驶，垂着眼，神情认真又有些发涩。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、车内屏幕可读文字、路牌文字、导航文字",
+      "note": "v1 accepted（首帧 QC 通过）"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch11/seg18/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "408809df-fa72-47c6-9b67-ce067dc7c011",
+      "status": "accepted",
+      "createdAt": "2026-12-25T15:44:55.557Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e2eaf005",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s18-frame-u3",
+      "openTvRelativePath": "assets/images/s18-frame-u3-1-04793c.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_浅灰衬衫.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，周一夜晚，顾深的车内，周一夜晚，细雨敲打车窗，路灯暖黄的光透过雨幕洒进车内，雨刷在挡风玻璃上有节奏地摆动。近景：参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，浅灰色长袖衬衫，袖口挽到小臂，深色西裤）（浅灰色长袖衬衫，袖口挽到小臂）坐在驾驶座，侧过脸看向副驾驶，眼神里有小心翼翼的试探；参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 虚化在画面一侧。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、车内屏幕可读文字、路牌文字、导航文字",
+      "note": "v1 accepted（首帧 QC 通过）"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch11/seg18/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "45556bb8-5488-4d31-b33f-218109a7e665",
+      "status": "pass",
+      "createdAt": "2026-12-25T16:16:27.633Z",
+      "openTvProjectId": "proj-e2eaf005",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s18-video-u1",
+      "openTvRelativePath": "assets/videos/s18-video-u1-1-00480a.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch11/seg18/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "f73b778a-bfd7-4264-98c1-b356a7b0a8cb",
+      "status": "pass",
+      "createdAt": "2026-12-25T16:16:57.645Z",
+      "openTvProjectId": "proj-e2eaf005",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s18-video-u2",
+      "openTvRelativePath": "assets/videos/s18-video-u2-1-abae3e.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch11/seg18/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "4829cb67-fa73-48dd-98c2-178847a28deb",
+      "status": "pass",
+      "createdAt": "2026-12-25T16:17:19.649Z",
+      "openTvProjectId": "proj-e2eaf005",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s18-video-u3",
+      "openTvRelativePath": "assets/videos/s18-video-u3-1-b1597f.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "dd0c1a26-62b5-4366-9af5-a0cea7ccd487",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-25T15:44:07.363Z",
+      "finishedAt": "2026-12-25T15:45:59.477Z",
+      "durationMs": 112115
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "c0c5d848-bdcf-4c26-aabe-9ed5819dfc5f",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-25T15:44:45.547Z",
+      "finishedAt": "2026-12-25T15:46:13.651Z",
+      "durationMs": 88104
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "408809df-fa72-47c6-9b67-ce067dc7c011",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-25T15:44:55.557Z",
+      "finishedAt": "2026-12-25T15:46:45.692Z",
+      "durationMs": 110135
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "45556bb8-5488-4d31-b33f-218109a7e665",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-25T16:16:27.633Z",
+      "finishedAt": "2026-12-25T16:21:57.932Z",
+      "durationMs": 330299
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "f73b778a-bfd7-4264-98c1-b356a7b0a8cb",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-25T16:16:57.645Z",
+      "finishedAt": "2026-12-25T16:22:41.953Z",
+      "durationMs": 344308
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "4829cb67-fa73-48dd-98c2-178847a28deb",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-25T16:17:19.649Z",
+      "finishedAt": "2026-12-25T16:23:01.977Z",
+      "durationMs": 342328
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch11_seg18-my35fjqt",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-25T15:32:11.573Z",
+      "status": "pass",
+      "detail": "五节拍齐全（0-3/3-6/6-9/9-12/12-15）；按 ch_11.json 续拆；对白逐字正文、非对白叙事改林晚第一人称内心独白（画外音）；服装按定妆图；短信用消息字幕。"
+    },
+    {
+      "id": "prompts-ch11_seg18-my35fk3r",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-25T15:32:12.039Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 6 行（逐字正文对白 + 林晚第一人称内心独白 + 消息字幕）/ 共 63 字 ≤70 / 音效 / 负向词含背景音乐、配乐、BGM / 内心独白含更轻更内收 + 更重回音混响。"
+    },
+    {
+      "id": "units-ch11_seg18-my35fkat",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-25T15:32:12.293Z",
+      "status": "pass",
+      "detail": "3×5s（0-5/5-10/10-15）连续；台词/内心独白逐字入 prompt 与 subtitle；固定声线短语 + 内心独白声线原句 + 原文 + 音效；短信为消息字幕；negativePrompt 含背景音乐、配乐、BGM；subtitleTimings 初排。"
+    },
+    {
+      "id": "firstframe-ch11_seg18-my3690vr",
+      "gate": "xl-firstframe",
+      "at": "2026-12-25T15:55:06.807Z",
+      "status": "pass",
+      "detail": "首帧 3 张 accepted（1344×756，16:9，nano-banana-3-lite 1K）：已检查脸部 / 服装 / 站位 / 光色 / 无字；frames[] 与 attempts[] 回填，unit frame_ready → xl-video-gate。"
+    },
+    {
+      "id": "gate-u1-ch11_seg18-my3695w0",
+      "gate": "xl-video-gate",
+      "at": "2026-12-25T15:55:13.296Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch11/seg18/u1_f.png），参考图 lin_cf+gu_lightgray；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；画外第一人称内心独白（固定声线 + 内心独白声线原句 + 原文，嘴唇闭合、不对口型） + 现场对白（固定声线短语 + 逐字原文，干声无回音）；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "gate-u2-ch11_seg18-my3695w0",
+      "gate": "xl-video-gate",
+      "at": "2026-12-25T15:55:13.296Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch11/seg18/u2_f.png），参考图 lin_cf+gu_lightgray；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；现场对白（固定声线短语 + 逐字原文，干声无回音）；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "gate-u3-ch11_seg18-my3695w0",
+      "gate": "xl-video-gate",
+      "at": "2026-12-25T15:55:13.296Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch11/seg18/u3_f.png），参考图 lin_cf+gu_lightgray；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；现场对白（固定声线短语 + 逐字原文，干声无回音）；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "clip-review-ch11_seg18-my37lkwj",
+      "gate": "xl-clip-review",
+      "at": "2026-12-25T16:32:52.243Z",
+      "status": "pass",
+      "detail": "3/3 PASS：u1 5.042s 854x480 24/1 h264+aac/2ch；u2 5.042s 854x480 24/1 h264+aac/2ch；u3 5.042s 854x480 24/1 h264+aac/2ch；原带 AAC 保留；画面按抽帧接触表（2fps 10 格/单元）复核，字幕由 xl-stitch 后期烧。"
+    },
+    {
+      "id": "stitch-ch11_seg18-my37n6z0",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T16:34:07.500Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480 / 24/1 / h264 + aac 2ch 48000Hz（保留 HappyWan 原带音轨，不另配乐）；2167317 B；烧 6 条 ASS（subtitleTimings 为 EST 初排，未逐句 STT）；preview 已抽 6 条字幕中点。"
+    },
+    {
+      "id": "stitch-audio-ch11_seg18-my37n6z0",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-25T16:34:07.500Z",
+      "status": "warn",
+      "detail": "audio-qc：u1 clip              -18.6        -7.1；u2 clip              -19.5        -6.3；u3 clip              -23.9        -8.3；final 15s            -20.2        -6.4；⚠ 成片 integrated -20.2 LUFS 不在建议 -18 ~ -14（偏小）；⚠ u2 → u3 响度差 4.4 LU > 3；结论：通过（警告 2 项）"
+    },
+    {
+      "id": "log-ch11_seg18-my38nel8",
+      "gate": "xl-production-log",
+      "at": "2026-12-25T17:02:16.988Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch11_seg18：frame $0.003 + video $0.0285 = $0.0315（attempts 合计一致）；PROGRESS.md 行已追加；经验记忆 2026-12-25-014-ch11-seg04-23-batch.md；章节画布 s18-final 已挂。"
+    },
+    {
+      "id": "verify-ch11_seg18-my38nr1g",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-25T17:02:33.124Z",
+      "status": "pass",
+      "detail": "validate-workorder + verify-workorder 通过；3×5s→15.000s / 854×480 / 24fps / h264+AAC 48k stereo / 原带音轨保留；cost $0.0315 = attempts 合计；frames 3 accepted + clip 3 success；subtitleTimings ×6。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch11/ch11_seg18_15s.mp4",
+    "subtitlePath": "assets/renders/ch11/ch11_seg18_15s.ass",
+    "previewPath": "assets/renders/ch11/ch11_seg18_15s_preview.png",
+    "openTvProjectId": "proj-e2eaf005",
+    "openTvCanvasId": "canvas-1",
+    "openTvNodeId": "s18-final"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 25.402,
+    "balanceAfterUsd": 24.765,
+    "deltaUsd": 0.637,
+    "attemptsSumUsd": 0.0315,
+    "matched": false,
+    "checkedAt": "2026-12-25T17:03:22.082Z",
+    "note": "全批 20 段共用同一账号读数（开工前 $25.402 → 全批完成后 $24.765，总差 $0.637，全批入账 $0.4745，差 $0.1625）。单段 attempts 合计 = 本单 costUsd $0.0315；余额差无法逐段归因（账号同期别会话/延迟入账），不做 matched 假对账。"
+  }
+}

@@ -1,0 +1,537 @@
+{
+  "schemaVersion": 1,
+  "id": "ch8_seg22",
+  "chapter": 8,
+  "segment": 22,
+  "title": "不用担心我",
+  "createdAt": "2026-12-24T19:07:46.688Z",
+  "updatedAt": "2026-12-25T14:06:37.000Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_8.json",
+    "composeFile": "data/xl/ch8/seg22/compose.md",
+    "beatsFile": "data/xl/ch8/seg22/beats.md",
+    "promptsFile": "data/xl/ch8/seg22/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "近景（林晚，副驾）",
+      "camera": "固定",
+      "action": "林晚声音不大：“我今天听到你和周明的对话了。”“我在担心你。”",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "我今天听到你和周明的对话了。"
+        },
+        {
+          "speaker": "林晚",
+          "text": "我在担心你。"
+        }
+      ],
+      "subtitle": "我今天听到你和周明的对话了。\n我在担心你。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚",
+          "text": "我今天听到你和周明的对话了。",
+          "start": 0.6,
+          "end": 4
+        },
+        {
+          "speaker": "林晚",
+          "text": "我在担心你。",
+          "start": 4.2,
+          "end": 4.95
+        }
+      ],
+      "prompt": "顾深的车里，夜，路灯的暖黄光透过挡风玻璃，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在副驾驶座上，侧过头看着驾驶座上的顾深，声音不大，却很认真；车厢里很暗，路灯的光落在她半边脸上。林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚轻声说：“我今天听到你和周明的对话了。”她的目光很软：“我在担心你。”全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。顾深的车里，夜，路灯暖黄。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在副驾驶座上，侧头看着驾驶座，神情认真而柔软；路灯的光落在她半边脸上。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch8/seg22/u1_f.png",
+      "clipPath": "assets/renders/ch8/seg22/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 22 段 u1：“我今天听到你和周明的对话了。”“我在担心你。”"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "近景（顾深，沉默）",
+      "camera": "固定，极缓慢推近",
+      "action": "顾深没有说话，沉默了很久，久到林晚以为他不打算回答了；然后他转过头，看着她。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "顾深没有说话，沉默了很久，久到我以为他不打算回答了。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "顾深没有说话，沉默了很久，久到我以为他不打算回答了。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "顾深没有说话，沉默了很久，久到我以为他不打算回答了。",
+          "start": 5.2,
+          "end": 9.99
+        }
+      ],
+      "prompt": "顾深的车里，夜，路灯的暖黄光透过挡风玻璃，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：顾深（30 岁，轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起）坐在驾驶座上，没有立刻回答，目光落在前方的挡风玻璃上；他沉默了很久，车厢里安静得能听见呼吸，久到旁边的林晚以为他不打算回答了；终于，他转过头，看着她。全片一个连续镜头，镜头极缓慢推近，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“顾深没有说话，沉默了很久，久到我以为他不打算回答了。” 音效：车里很轻的音乐、窗外的夜路底噪。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。顾深的车里，夜，路灯暖黄。近景：参考图1的 30 岁顾深（短黑发，深蓝色长袖衬衫，袖口挽起）坐在驾驶座上，沉默地看着前方，随即微微转头看向副驾的方向；路灯光在车窗上流动，他的侧脸一半在暗处，一半被照亮。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch8/seg22/u2_f.png",
+      "clipPath": "assets/renders/ch8/seg22/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 22 段 u2：顾深长久沉默，然后转头。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户点名「把第八章剩下片段也改下」：旁白 → 人物独白（保留原人物台词语音，不覆盖）。",
+        "fix": "字幕旁白改林晚第一人称内心独白（kind=inner，画外音）；Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录；字幕同步并按实际出声时段摆放；原音轨完整保留（不降、不替换），画面沿用 v1。"
+      }
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（双人，侧脸）",
+      "camera": "固定，极缓慢推近",
+      "action": "顾深转过头看着她，声音很轻：“不用担心我。”“但——谢谢你。”",
+      "dialogues": [
+        {
+          "speaker": "顾深",
+          "text": "不用担心我。"
+        },
+        {
+          "speaker": "顾深",
+          "text": "但——谢谢你。"
+        }
+      ],
+      "subtitle": "不用担心我。\n但——谢谢你。",
+      "subtitleTimings": [
+        {
+          "speaker": "顾深",
+          "text": "不用担心我。",
+          "start": 10.4,
+          "end": 12
+        },
+        {
+          "speaker": "顾深",
+          "text": "但——谢谢你。",
+          "start": 12.2,
+          "end": 14.2
+        }
+      ],
+      "prompt": "顾深的车里，夜，路灯的暖黄光透过挡风玻璃，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景双人：顾深（30 岁，轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起）转过头，看着副驾驶座上的林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）；车厢里很暗，路灯的光透过挡风玻璃照进来，在他的侧脸上勾勒出一道柔和的轮廓。他的眼神很轻，很温柔。顾深，低沉克制的成熟男声，音高中低，标准普通话，语速偏慢，音量中等。顾深轻声说：“不用担心我。”他顿了顿，声音更轻了一点：“但——谢谢你。”全片一个连续镜头，镜头极缓慢推近，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。顾深的车里，夜，路灯暖黄。近景：参考图1的 30 岁顾深（短黑发，深蓝色长袖衬衫，袖口挽起）转头看着副驾，神情柔和；参考图2的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在旁边，安静地看着他；车窗外的路灯光照进来。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "gu_office",
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch8/seg22/u3_f.png",
+      "clipPath": "assets/renders/ch8/seg22/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 22 段 u3：“不用担心我。”“但——谢谢你。”"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch8/seg22/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "032995cb-31a3-4840-b73c-6eb33fa04ce5",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:28:37.116Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s22-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-598dce.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。顾深的车里，夜，路灯暖黄。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在副驾驶座上，侧头看着驾驶座，神情认真而柔软；路灯的光落在她半边脸上。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch8/seg22/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "57d46396-2922-4ab2-b955-be5c3b2bc208",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:28:39.100Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s22-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-1a86b0.jpg",
+      "referenceImages": [
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。顾深的车里，夜，路灯暖黄。近景：参考图1的 30 岁顾深（短黑发，深蓝色长袖衬衫，袖口挽起）坐在驾驶座上，沉默地看着前方，随即微微转头看向副驾的方向；路灯光在车窗上流动，他的侧脸一半在暗处，一半被照亮。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch8/seg22/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "32262a2c-34cc-4a82-97fe-b59811aa8b4d",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:28:45.061Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s22-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-a4b74e.jpg",
+      "referenceImages": [
+        "assets/role/顾深_全身_夜间办公.png",
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。顾深的车里，夜，路灯暖黄。近景：参考图1的 30 岁顾深（短黑发，深蓝色长袖衬衫，袖口挽起）转头看着副驾，神情柔和；参考图2的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在旁边，安静地看着他；车窗外的路灯光照进来。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch8/seg22/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "9f2e2943-4ea1-4531-afdf-f42388b2fcb1",
+      "status": "pass",
+      "createdAt": "2026-12-24T20:29:46.589Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s22-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-42ffee.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch8/seg22/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "a4ff3b47-a059-41d1-9ada-8434dc9e7a6f",
+      "status": "pass",
+      "createdAt": "2026-12-24T20:30:05.099Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s22-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-399cfc.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch8/seg22/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "d722ff82-f69a-4ede-95a7-6cbb344721b7",
+      "status": "pass",
+      "createdAt": "2026-12-24T20:30:06.645Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s22-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-45022f.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "032995cb-31a3-4840-b73c-6eb33fa04ce5",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:28:37.116Z",
+      "finishedAt": "2026-12-24T19:29:31.164Z",
+      "durationMs": 54048
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "57d46396-2922-4ab2-b955-be5c3b2bc208",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:28:39.100Z",
+      "finishedAt": "2026-12-24T19:29:35.149Z",
+      "durationMs": 56049
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "32262a2c-34cc-4a82-97fe-b59811aa8b4d",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:28:45.061Z",
+      "finishedAt": "2026-12-24T19:30:23.147Z",
+      "durationMs": 98086
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "9f2e2943-4ea1-4531-afdf-f42388b2fcb1",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T20:29:46.589Z",
+      "finishedAt": "2026-12-24T20:33:50.811Z",
+      "durationMs": 244222,
+      "reason": "林晚侧头低声说“我今天听到你和周明的对话了”“我在担心你”；神情认真柔软。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "a4ff3b47-a059-41d1-9ada-8434dc9e7a6f",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T20:30:05.099Z",
+      "finishedAt": "2026-12-24T20:34:25.324Z",
+      "durationMs": 260225,
+      "reason": "顾深沉默望着前方，长久的停顿后缓缓转头；车内安静氛围成立。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "d722ff82-f69a-4ede-95a7-6cbb344721b7",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T20:30:06.645Z",
+      "finishedAt": "2026-12-24T20:34:40.906Z",
+      "durationMs": 274261,
+      "reason": "两人同框对视，顾深轻声说“不用担心我”“但——谢谢你”；眼神与口型到位。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch8_seg22-my1xoxw1",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T19:07:46.705Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_8.json；服装按定妆图；按 ch_8.json 新拆。"
+    },
+    {
+      "id": "prompts-ch8_seg22-my1xoxw1",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T19:07:46.705Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 5 行逐字命中 ch_8.json / 台词 52 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch8_seg22-my1ynruo",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:51.840Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg22/u1_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u2-ch8_seg22-my1ynruo",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:51.840Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg22/u2_f.png），参考图 gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u3-ch8_seg22-my1ynruo",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:51.840Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg22/u3_f.png），参考图 gu_office+lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "clip-review-ch8_seg22-my2104h2",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T20:40:27.301Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch8_seg22-my210a0h",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T20:40:34.481Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac；1470354 B；烧 5 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch8_seg22-my210cqp",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T20:40:38.017Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch8_seg22 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-005-batch-ch7-06-18-ch8.md。"
+    },
+    {
+      "id": "verify-ch8_seg22-my210dfs",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T20:40:38.920Z",
+      "status": "pass",
+      "detail": "validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264+aac / cost $0.0315 / attempts 6）；余额滚动差一致；无技能改动。"
+    },
+    {
+      "id": "voice-post-ch8_seg22-20261225-01",
+      "gate": "xl-dialogue-voice-post",
+      "at": "2026-12-25T14:05:33.000Z",
+      "status": "pass",
+      "detail": "用户点名把 ch8 剩下片段旁白改人物独白；Qwen3-TTS-12Hz-0.6B-Base + 参考音克隆林晚音色补录 1 条画外独白（u: u2）；原音轨 0 dB 完整保留（原人物台词语音未降/未替换）；新 ASS 按实际出声时段；成片 15.000s/854x480/24fps/360帧/h264+aac；-17.8 LUFS / -3.4 dBTP；$0。详见 data/xl/ch8/seg22/voice.md。"
+    },
+    {
+      "id": "stitch-rework-ch8_seg22-20261225-01",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T14:05:33.000Z",
+      "status": "pass",
+      "detail": "v2 内心独白版：data/xl/ch8/seg22/concat.mp4（无字幕基片）+ 新 ASS + 新混音（原音轨 0 dB + 1 条 TTS 于空档 adelay，amix normalize=0，alimiter limit=0.84 level=0，post 2.7dB）；15.000s/854x480/24fps/h264+aac 192k。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch8/ch8_seg22_15s.mp4",
+    "subtitlePath": "assets/renders/ch8/ch8_seg22_15s.ass",
+    "previewPath": "assets/renders/ch8/ch8_seg22_15s_preview.png",
+    "voiceNotes": "data/xl/ch8/seg22/voice.md",
+    "originalBackup": "data/xl/ch8/seg22/_backup_v1/ch8_seg22_15s.v1.mp4"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 27.68,
+    "balanceAfterUsd": 27.6485,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T20:40:38.920Z",
+    "note": "批次滚动余额：期初 $28.753（opentv doctor 2026-12-25 02:52 实测）→ 定妆补充 $0.002 → 28.751；本段按 attempts 合计滚动扣减，批次结束 opentv doctor 余额实测复核一致。"
+  },
+  "rework": {
+    "by": "user",
+    "at": "2026-12-25T14:05:33.000Z",
+    "request": "把第八章剩下片段也改下",
+    "scope": "只做 ch8_seg22；字幕旁白 → 林晚第一人称内心独白（kind=inner，画外音）；原人物台词语音与音轨完整保留（原音轨 0 dB 不降、不替换，TTS 只放在无对白的空档）；画面/首帧/raw clips 沿用 v1，不重生成；Qwen3-TTS 0.6B 克隆林晚音色后期补录；重烧 ASS 并重出 15s 成片。",
+    "v1Archive": "data/xl/ch8/seg22/_backup_v1/（beats/prompts/compose/gate/review/verify/workorder/ASS/成片）",
+    "rules": "2026-12-25 晚新规：旁白改主视角第一人称内心独白；固定声线画外音、嘴唇闭合不对口型；声音只写人物说话声+音效、无 BGM；不得覆盖/压过原人物台词语音。"
+  },
+  "voicePatch": {
+    "kind": "post-production-tts",
+    "requestedBy": "user",
+    "at": "2026-12-25T14:05:33.000Z",
+    "engine": "Qwen3-TTS-12Hz-0.6B-Base (local, CUDA bfloat16, sdpa; qwen_webui :7862 /_tts)",
+    "costUsd": 0,
+    "notes": "data/xl/ch8/seg22/voice.md",
+    "voiceDir": "assets/renders/ch8/seg22/voice",
+    "reference": {
+      "audio": "assets/renders/ch8/by_segment/12月25日 (1).mp3",
+      "audioSec": 2.952,
+      "text": "没有，就是……不太擅长这种集体活动。"
+    },
+    "originalBackup": "data/xl/ch8/seg22/_backup_v1/ch8_seg22_15s.v1.mp4",
+    "changed": [
+      "text/subtitles: third-person narration lines -> 林晚 first-person inner monologue (kind=inner); multi-line narration merged into one TTS line per unit",
+      "audio: added Qwen3-TTS cloned inner monologue lines into narration slots; ORIGINAL AUDIO TRACK KEPT UNTOUCHED at 0 dB (all original character dialogue/ambient preserved, no volume reduction, no replacement)",
+      "video: re-rendered from data/xl/ch8/seg22/concat.mp4 with new ASS; picture content unchanged but stream re-encoded"
+    ],
+    "voiceTimingsSec": {
+      "u2": [
+        5.2,
+        9.97
+      ]
+    },
+    "subtitleTimingsSec": {
+      "u2": [
+        5.2,
+        9.99
+      ]
+    },
+    "voiceGainsDb": {
+      "u2": 2.1,
+      "bg": 0,
+      "post": 2.7
+    },
+    "loudness": {
+      "integratedLufs": -17.8,
+      "truePeakDbtp": -3.4
+    },
+    "video": {
+      "durationSec": 15.0,
+      "width": 854,
+      "height": 480,
+      "fps": 24,
+      "frames": 360,
+      "audio": "aac 48000 Hz stereo 192 kbps",
+      "sizeBytes": 1588668
+    },
+    "finalSha256": "01c878e41ee5c18e5e01f67d126afb87b9085cf3528af715c33d93339b5a25d4",
+    "files": {
+      "u2": "assets/renders/ch8/seg22/voice/u2_linwan_inner.wav"
+    },
+    "asr": {
+      "engine": "faster-whisper small (zh, CPU)",
+      "text": "我今天聽到你和周明的對話了我在擔心你顧山沒有說話沉默了很久久到我以為他不打算回答了不用擔心我但謝謝你",
+      "expected": "我今天听到你和周明的对话了。 我在担心你。 顾深没有说话，沉默了很久，久到我以为他不打算回答了。 不用担心我。 但——谢谢你。",
+      "note": "全片 ASR 回读；同音字需归一后核对；原人物台词应原样出现（原音轨未改）。"
+    }
+  }
+}

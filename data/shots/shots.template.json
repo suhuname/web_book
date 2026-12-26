@@ -1,0 +1,28 @@
+{
+  "project": "星落之城 <章> 片段<NN> <标题>",
+  "style": "cinematic",
+  "model": "MiniMax-H3-Lite",
+  "resolution": "480P",
+  "ratio": "16:9",
+  "duration": 4,
+  "shots": [
+    {
+      "id": "s<NN>-u1",
+      "title": "<单元标题>",
+      "description": "<镜头语言>，<一个主动作>",
+      "soundscape": "<环境声 1>、<环境声 2>、<拟音>；<角色>（<音色描述，如 28岁女性，温和克制，普通话>）：\"<台词原话>\"",
+      "music": "none",
+      "beats": [
+        { "at": 0, "camera": "<景别/机位>", "action": "<动作>" }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch<N>\\s<NN>_u1_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "pending",
+      "file": "",
+      "task_id": "",
+      "cost": null,
+      "error": ""
+    }
+  ]
+}

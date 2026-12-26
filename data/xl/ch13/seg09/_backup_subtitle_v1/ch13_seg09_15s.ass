@@ -1,0 +1,15 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.36,0:00:04.94,Default,,0,0,0,,{\fad(120,120)}【灯光暗了下来。主持人走上舞台，颁奖典礼开始。最先公布的是铜奖。】
+Dialogue: 0,0:00:05.00,0:00:09.86,Default,,0,0,0,,{\fad(120,120)}【不是星澜文化。林晚的心跳得更快了。她偷偷看向邻桌的顾深。】
+Dialogue: 0,0:00:11.04,0:00:14.80,Default,,0,0,0,,{\fad(120,120)}【顾深坐在邻桌，侧脸在昏暗中显得格外沉静。】

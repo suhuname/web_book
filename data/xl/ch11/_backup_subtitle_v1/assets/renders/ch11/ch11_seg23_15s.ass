@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:04.75,Default,,0,0,0,,{\fad(120,120)}对了，截稿日是后天晚上十一点。别熬太晚。
+Dialogue: 0,0:00:05.30,0:00:09.75,Default,,0,0,0,,{\fad(120,120)}我插上移动硬盘，进度条慢慢往前爬。
+Dialogue: 0,0:00:10.30,0:00:11.95,Default,,0,0,0,,{\fad(120,120)}我看着进度条爬到一半，停住了。
+Dialogue: 0,0:00:12.05,0:00:14.65,Default,,0,0,0,,{\fad(120,120)}我点了一下鼠标，整块画面就定在那里，一动不动。

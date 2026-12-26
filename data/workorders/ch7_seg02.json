@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 1,
+  "id": "ch7_seg02",
+  "chapter": 7,
+  "segment": 2,
+  "title": "你怎么知道我的口味",
+  "createdAt": "2026-12-24T17:00:26.960Z",
+  "updatedAt": "2026-12-25T11:55:32.766Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_7.json",
+    "storyboardRef": "data/storyboard_ch7.md",
+    "beatsFile": "data/xl/ch7/seg02/beats.md",
+    "promptsFile": "data/xl/ch7/seg02/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.042,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "中近景",
+      "camera": "极缓慢推近",
+      "action": "林晚捧着热拿铁犹豫，指尖轻轻摩挲杯壁，随后抬眼望向画面右侧，嘴唇轻启，像在轻声发问。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "你怎么知道我的口味？"
+        }
+      ],
+      "subtitle": "你怎么知道我的口味？",
+      "prompt": "清晨的星澜文化开放办公区，冷白顶光混合柔和晨光，35mm 胶片质感，浅景深，低饱和。中近景：28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色纯棉 T 恤外搭米色亚麻衬衫）坐在工位前，双手捧着一杯白色纸杯热拿铁，杯口有细白水汽。她低头看着杯子，指尖轻轻摩挲杯壁，犹豫了一下，随后抬眼望向画面右侧，嘴唇轻启，像在轻声发问。背景虚化处，深蓝色衬衫的顾深背对镜头站在两步外，端着美式。镜头极缓慢推近，办公室空调低鸣、远处键盘轻响。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePath": "assets/keyframes/ch7/seg02/u1_f.png",
+      "clipPath": "assets/renders/ch7/seg02/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 0-3（她犹豫后开口问）落入 u1。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "过肩中景",
+      "camera": "随脚步轻轻横移",
+      "action": "顾深背对林晚、头也不回地开口回答，说完端着美式稳步走回自己的办公室；林晚的视线跟着他移动。",
+      "dialogues": [
+        {
+          "speaker": "顾深",
+          "text": "面试那天你拿着的咖啡杯上写着订单标签。"
+        }
+      ],
+      "subtitle": "面试那天你拿着的咖啡杯上写着订单标签。",
+      "prompt": "同一间清晨的星澜文化开放办公区，冷白顶光混合柔和晨光，35mm 胶片质感，浅景深，低饱和。过肩中景：前景右侧是顾深的后脑勺和背影（短黑发，深蓝色长袖衬衫，袖口挽到小臂，黑色西裤），他端着美式咖啡站在两步外，后脑勺始终正对镜头；画面左侧中景是林晚（白色纯棉 T 恤外搭米色亚麻衬衫，低马尾）坐在工位前，双手捧着拿铁，抬头望着他的背影。顾深始终背对镜头、头一动不动、绝不扭头也不露侧脸，只让肩背和手臂有细微呼吸起伏，就这样背对着她平静说完；随后他端着杯子稳稳迈步，走向画面右后方自己的办公室。林晚的视线跟着他移动。镜头随脚步轻轻横移，空调低鸣、键盘声和沉稳脚步声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、转头、回头、侧脸、正脸、面对面",
+      "framePath": "assets/keyframes/ch7/seg02/u2_f.png",
+      "clipPath": "assets/renders/ch7/seg02/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 2,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 3-6（他背对着答）与 9-12（他端着杯子走回办公室）并入 u2。 ｜v2：v1 转头被 reject；版 prompt 强调「后脑勺正对镜头、头一动不动、绝不扭头不露侧脸」，negative 加 转头/回头/侧脸。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（85mm）",
+      "camera": "缓慢推近",
+      "action": "林晚愣住，手指在杯身上慢慢收紧，随后低头、耳尖泛红，假装在看屏幕。",
+      "dialogues": [],
+      "subtitle": "",
+      "prompt": "清晨的星澜文化开放办公区，冷白顶光混合柔和晨光，35mm 胶片质感，85mm 定焦浅景深，低饱和。近景：28 岁林晚（清瘦鹅蛋脸，杏眼，中长黑发低马尾，白色纯棉 T 恤外搭米色亚麻衬衫）坐在工位前，双手捧着白色纸杯热拿铁，怔怔望着画面右侧他离开的方向，目光定住。她的手指在杯身上慢慢收紧，睫毛轻颤，随后低下头，耳尖一点点泛红，假装把视线移回电脑屏幕。背景远处，深蓝色衬衫的顾深背影走进办公室，微微虚化。镜头缓慢推近她的侧脸，空调低鸣、键盘轻响。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePath": "assets/keyframes/ch7/seg02/u3_f.png",
+      "clipPath": "assets/renders/ch7/seg02/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 6-9（她愣住、手指收紧）与 12-15（低头、耳尖泛红、假装看屏幕）并入 u3。u3 无台词、无字幕。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch7/seg02/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "b93a1f5a-5953-4a9a-94ee-e7d2eacf0673",
+      "status": "accepted",
+      "createdAt": "2026-12-24T17:07:06.387Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-f49e49.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，清晨的星澜文化开放办公区，冷白顶光混合柔和晨光。中近景：参考图1的 28 岁女设计师林晚（清瘦鹅蛋脸，中长黑发低马尾），身穿白色纯棉圆领 T 恤，外搭米色亚麻衬衫，坐在工位前，双手捧着一只白色纸质热咖啡杯，杯口有细白水汽；她微微低头，目光落在杯子上，神情若有所思。画面右后方两步之外，参考图2的 30 岁顾深（短黑发，轮廓分明，身形挺拔）背对镜头站着，身穿深蓝色长袖衬衫、黑色西裤，手里端着一杯美式咖啡，处于虚焦。背景是虚化的现代开放办公区：电脑屏幕微光、办公桌、落地窗晨光。85mm 定焦，前景清晰后景柔和。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch7/seg02/u2_f.v1.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "ba276f4f-8ab6-43de-a51b-310d5c8c6b75",
+      "status": "superseded",
+      "createdAt": "2026-12-24T17:07:06.390Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/png",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-2b8e46.png",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，清晨的星澜文化开放办公区，冷白顶光混合柔和晨光。过肩中景：前景右侧是参考图2的 30 岁顾深（短黑发，身形挺拔）的背影，身穿深蓝色长袖衬衫，袖口挽到小臂，黑色西裤；他站在两步外，背对镜头、头也不回，右手端着一杯美式咖啡。画面左侧中景是参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾），身穿白色纯棉 T 恤、外搭米色亚麻衬衫，坐在工位上，双手捧着白色纸质热拿铁，抬头望着顾深的背影。背景是虚化的现代开放办公区：电脑屏幕微光、办公桌、落地窗晨光。85mm 定焦，中景，前后景层次清楚。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、过度磨皮、塑料感、画面抖动",
+      "note": "v1 首帧本身合格；视频转头，重做时换更严的背面 prompt。",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch7/seg02/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "2c5ede2f-17af-464d-9886-515e5cdf95bf",
+      "status": "accepted",
+      "createdAt": "2026-12-24T17:07:06.392Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/png",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-ba0b6d.png",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，清晨的星澜文化开放办公区，冷白顶光混合柔和晨光。85mm 定焦近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，杏眼，中长黑发低马尾），身穿白色纯棉 T 恤、外搭米色亚麻衬衫，坐在工位前，双手捧着一杯白色纸质热拿铁，怔怔地望着画面右侧，眼神定了半秒、神情微怔。背景远处虚化，参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫）的背影正走向右后方的办公室。前景桌面有电脑屏幕微光和键盘。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch7/seg02/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "1ca88685-fb05-4dc7-ab12-c4d08b852a02",
+      "status": "accepted",
+      "createdAt": "2026-12-24T17:19:53.541Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-6133d3.jpg",
+      "note": "v2 首帧：更严格正背面，仅后脑勺+双肩",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch7/seg02/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.042,
+      "costUsd": 0.0095,
+      "jobId": "2f688da0-a38d-4ee8-9824-abeed0ad50ba",
+      "status": "pass",
+      "createdAt": "2026-12-24T17:17:21.489Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-b6ead7.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch7/seg02/raw/u2.v1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.042,
+      "costUsd": 0.0095,
+      "jobId": "57615b79-44d6-4fb2-8116-3c19da7c34a1",
+      "status": "reject",
+      "createdAt": "2026-12-24T17:17:21.493Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-7b57e7.mp4",
+      "mimeType": "video/mp4",
+      "archivedFrom": "assets/renders/ch7/seg02/raw/u2.mp4",
+      "note": "v1 reject：顾深开口时转头露侧脸，违反「头也没回」。",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch7/seg02/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.042,
+      "costUsd": 0.0095,
+      "jobId": "68105f08-c78d-499a-be25-9d34a1c5d1b6",
+      "status": "pass",
+      "createdAt": "2026-12-24T17:17:21.496Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-ee0904.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch7/seg02/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.042,
+      "costUsd": 0.0095,
+      "jobId": "9db0c47b-334c-48cb-9614-651225331627",
+      "status": "pass",
+      "createdAt": "2026-12-24T17:23:16.014Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-858363.mp4",
+      "mimeType": "video/mp4",
+      "note": "v2 重试：保持背对不转头，走回办公室",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "b93a1f5a-5953-4a9a-94ee-e7d2eacf0673",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T17:01:15.036Z",
+      "finishedAt": "2026-12-24T17:02:07.046Z",
+      "durationMs": 52010
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "ba276f4f-8ab6-43de-a51b-310d5c8c6b75",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T17:02:28.285Z",
+      "finishedAt": "2026-12-24T17:04:24.201Z",
+      "durationMs": 115916
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "2c5ede2f-17af-464d-9886-515e5cdf95bf",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T17:04:33.992Z",
+      "finishedAt": "2026-12-24T17:06:48.635Z",
+      "durationMs": 134643
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "2f688da0-a38d-4ee8-9824-abeed0ad50ba",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T17:07:25.663Z",
+      "finishedAt": "2026-12-24T17:10:13.616Z",
+      "durationMs": 167953,
+      "reason": "PASS: 捧杯犹豫→抬眼望向右侧→嘴唇轻启发问，节拍齐。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "57615b79-44d6-4fb2-8116-3c19da7c34a1",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T17:10:34.866Z",
+      "finishedAt": "2026-12-24T17:13:21.494Z",
+      "durationMs": 166628,
+      "reason": "REJECT: 顾深开口时把头转向左后方露出侧脸（约0-2.5s），违反「头也没回」；后半段走回办公室正常。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "68105f08-c78d-499a-be25-9d34a1c5d1b6",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T17:13:49.564Z",
+      "finishedAt": "2026-12-24T17:16:58.225Z",
+      "durationMs": 188661,
+      "reason": "PASS with warn: 耳尖泛红不明显，但「怔住→低头→假装看屏幕」的节拍在。"
+    },
+    {
+      "id": "att-frame-u2-2",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 2,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "1ca88685-fb05-4dc7-ab12-c4d08b852a02",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T17:18:16.674Z",
+      "finishedAt": "2026-12-24T17:19:42.349Z",
+      "durationMs": 85675
+    },
+    {
+      "id": "att-clip-u2-2",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 2,
+      "model": "opendesign:happywan-lite",
+      "jobId": "9db0c47b-334c-48cb-9614-651225331627",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T17:20:08.138Z",
+      "finishedAt": "2026-12-24T17:22:57.042Z",
+      "durationMs": 168904,
+      "reason": "PASS: v2 始终背对镜头未转头，说完稳步走回办公室；林晚视线跟随。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-20261225-01",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T17:00:26.960Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_7.json；服装按片段02正文裁定用顾深深蓝衬衫（顾深_全身_夜间办公.png）。"
+    },
+    {
+      "id": "prompts-20261225-01",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T17:00:26.960Z",
+      "status": "pass",
+      "detail": "check-prompts.mjs 通过：五时间码、台词表 2 行逐字、字符合 ≤70、字幕=台词。"
+    },
+    {
+      "id": "gate-20261225-01",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T17:07:22.440Z",
+      "status": "pass",
+      "detail": "模型=opendesign:happywan-lite / 480p / 5s / 16:9；3 units 连续 0-15s；3 张 1344×756 首帧存在且 accepted；成本 $0.003 + 预计 3×$0.0095 = $0.0315 ≤ budgetUsd $0.0315 ≤ hardCapUsd $0.06；attemptCount 0；可通过。"
+    },
+    {
+      "id": "clip-review-20261225-01",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T17:17:52.211Z",
+      "status": "fail",
+      "detail": "u1 PASS；u2 REJECT（顾深转头露侧脸，违反「头也没回」）；u3 PASS（耳尖泛红偏弱，warn）。u2 回 xl-firstframe 重做，已用尝试 1/3。"
+    },
+    {
+      "id": "gate-20261225-02-u2-retry",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T17:20:01.818Z",
+      "status": "pass",
+      "detail": "u2 retry1/2 花钱前重闸：frame_ready，1344x756 16:9，v2 prompt 强化「后脑勺正对镜头/绝不扭头不露侧脸」；costUsd $0.0325 + $0.0095 = $0.042 ≤ hardCapUsd $0.06（超出计划预算 $0.0315 的部分为同档重试，attemptCount=1<3）"
+    },
+    {
+      "id": "clip-review-20261225-02",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T17:23:16.015Z",
+      "status": "pass",
+      "detail": "第2轮：u2 v2 PASS（始终背对、未转头；稳步走回办公室）；u1/u3 第1轮已 PASS。3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-20261225-01",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T17:24:27.948Z",
+      "status": "pass",
+      "detail": "3 条 pass 的 clip 各裁到 5.000s → concat 15.000s；854×480 / 24fps / h264 + aac；烧 2 条 ASS 字幕（u1 2.80–4.80s，u2 5.40–9.80s；u3 无字幕）；preview 抽帧看过。"
+    },
+    {
+      "id": "log-20261225-01",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T17:24:45.589Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch7_seg02 行（总 $0.042，retries 1，3/3 pass）；PROGRESS.md 更新；memory/2026-12-25-001 已记 + INDEX 已追加。"
+    },
+    {
+      "id": "verify-20261225-01",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T17:25:59.707Z",
+      "status": "pass",
+      "detail": "verify-workorder.mjs 通过：3×5s、15.000s、854×480、cost $0.042 ≤ hardCap $0.06、attempts 8 条一致、字幕 2 条抽帧对齐；case CASE-20261225-ch7-seg02 与 2 个提案已落；v2 回归 check-skills 通过。"
+    },
+    {
+      "id": "voice-post-20261225-01",
+      "gate": "xl-dialogue-voice-post",
+      "at": "2026-12-24T18:52:43.000Z",
+      "status": "pass",
+      "detail": "用户要求对既有 subtitle-only 成片只补人物说话声：本地 Qwen3-TTS 0.6B 后期补录 u1 林晚、u2 顾深（u3 无台词不补）；台词逐字照旧；成片 ASR 逐字回读全对；15.000s、视频流 MD5 未变、−18.89 LUFS / −1.45 dBTP；费用 $0。详见 data/xl/ch7/seg02/voice.md。"
+    }
+  ],
+  "deliverables": {
+    "finalPath": "assets/renders/ch7/ch7_seg02_15s.mp4",
+    "subtitlePath": "assets/renders/ch7/ch7_seg02_15s.ass",
+    "previewPath": "assets/renders/ch7/ch7_seg02_15s_preview.png",
+    "voiceNotes": "data/xl/ch7/seg02/voice.md",
+    "voicedCopy": "assets/renders/ch7/ch7_seg02_15s_voiced.mp4",
+    "originalBackup": "assets/renders/ch7/seg02/ch7_seg02_15s_subtitle_only.mp4"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 28.8905,
+    "balanceAfterUsd": 28.8485,
+    "deltaUsd": 0.042,
+    "attemptsSumUsd": 0.042,
+    "matched": true,
+    "checkedAt": "2026-12-24T17:24:27.948Z",
+    "note": "opentv status account.balanceUsd 余额差 = 0.042 = attempts 合计。"
+  },
+  "voicePatch": {
+    "kind": "post-production-tts",
+    "requestedBy": "user",
+    "at": "2026-12-24T18:52:43.000Z",
+    "engine": "Qwen3-TTS-12Hz-0.6B-Base (local, CUDA bfloat16)",
+    "costUsd": 0,
+    "notes": "data/xl/ch7/seg02/voice.md",
+    "voiceDir": "assets/renders/ch7/seg02/voice",
+    "voicedCopy": "assets/renders/ch7/ch7_seg02_15s_voiced.mp4",
+    "originalBackup": "assets/renders/ch7/seg02/ch7_seg02_15s_subtitle_only.mp4",
+    "changed": [
+      "audio only (post-production dialogue added); video stream copied unchanged"
+    ],
+    "timingsSec": {
+      "u1": [
+        3.15,
+        4.73
+      ],
+      "u2": [
+        5.42,
+        9.58
+      ]
+    },
+    "loudness": {
+      "integratedLufs": -18.89,
+      "truePeakDbtp": -1.45
+    },
+    "videoStreamMd5": "0f999951b26c98d23faffb35957773c4",
+    "asr": {
+      "engine": "faster-whisper small (zh, CPU)",
+      "text": "你怎么知道我的口味面试那天你拿着的咖啡杯上写着订单标签",
+      "verbatim": true
+    }
+  }
+}

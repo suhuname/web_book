@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.35,0:00:02.84,Default,,0,0,0,,{\fad(120,120)}讲到一半，我被人打断了。
+Dialogue: 0,0:00:03.02,0:00:04.75,Default,,0,0,0,,{\fad(120,120)}林晚，你这个配色方案，
+Dialogue: 0,0:00:05.35,0:00:09.75,Default,,0,0,0,,{\fad(120,120)}和去年 IDEA 大奖的银奖作品 Liquid City 很像啊。
+Dialogue: 0,0:00:10.35,0:00:13.41,Default,,0,0,0,,{\fad(120,120)}我听见会议室里响起一阵低低的议论声。

@@ -1,0 +1,18 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.35,0:00:03.16,Default,,0,0,0,,{\fad(120,120)}手机亮了一下。是顾深的消息：
+Dialogue: 0,0:00:03.34,0:00:04.75,Default,,0,0,0,,{\fad(120,120)}还没走？
+Dialogue: 0,0:00:05.35,0:00:07.30,Default,,0,0,0,,{\fad(120,120)}你怎么知道？
+Dialogue: 0,0:00:07.48,0:00:09.75,Default,,0,0,0,,{\fad(120,120)}办公室灯还亮着。
+Dialogue: 0,0:00:10.35,0:00:12.58,Default,,0,0,0,,{\fad(120,120)}林晚抬头看向窗外——顾深办公室的灯也亮着。
+Dialogue: 0,0:00:12.76,0:00:14.75,Default,,0,0,0,,{\fad(120,120)}隔着玻璃，她能看到他站在窗边的轮廓。

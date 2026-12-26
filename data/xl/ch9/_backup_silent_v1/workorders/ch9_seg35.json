@@ -1,0 +1,404 @@
+{
+  "schemaVersion": 1,
+  "id": "ch9_seg35",
+  "chapter": 9,
+  "segment": 35,
+  "title": "讲台上的女孩",
+  "createdAt": "2026-12-24T21:21:33.898Z",
+  "updatedAt": "2026-12-24T22:56:50.746Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_9.json",
+    "composeFile": "data/xl/ch9/seg35/compose.md",
+    "beatsFile": "data/xl/ch9/seg35/beats.md",
+    "promptsFile": "data/xl/ch9/seg35/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "特写（旧照片：讲台上的女孩）",
+      "camera": "固定，极缓慢推近",
+      "action": "旧照片的模糊画面里，一个穿白裙、扎高马尾的年轻女孩站在讲台上，身姿挺拔。",
+      "dialogues": [],
+      "subtitle": "那上面是一个站在讲台上的女孩，",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "那上面是一个站在讲台上的女孩，",
+          "start": 0.35,
+          "end": 4.75
+        }
+      ],
+      "prompt": "一张很旧的照片：过曝、发白、带颗粒与轻微模糊的舞台现场，低饱和偏暖，35mm 胶片质感，浅景深，都市电影实拍。特写：一张很旧、过曝、泛白、带着粗颗粒的舞台照片——一个二十五岁左右的年轻女孩（25 岁，清瘦鹅蛋脸，高马尾，白色小圆领短袖过膝连衣裙）站在讲台上，身姿挺拔，面朝前方，背景是虚化的舞台灯光与幕布。整张照片被放大占满画面，边缘发虚。画面不出现任何可读文字。全片一个连续镜头，镜头极缓慢推近，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和偏暖，过曝泛白，粗颗粒。特写：一张旧舞台照片，参考图1的 25 岁林晚（清瘦鹅蛋脸，高马尾，白色小圆领短袖过膝连衣裙）站在讲台上，身姿挺拔，背景是虚化的舞台灯光。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_white"
+      ],
+      "framePath": "assets/keyframes/ch9/seg35/u1_f.png",
+      "clipPath": "assets/renders/ch9/seg35/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 35 段 u1：那上面是一个站在讲台上的女孩。参考图1=25 岁白裙林晚（旧照）。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "特写（旧照片：举起的一只手）",
+      "camera": "固定",
+      "action": "照片里的女孩举起一只手，手指微微张开，像是在比划什么；旧照片的颗粒在光里浮动。",
+      "dialogues": [],
+      "subtitle": "举着一只手，像是在比划什么。",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "举着一只手，像是在比划什么。",
+          "start": 5.35,
+          "end": 9.75
+        }
+      ],
+      "prompt": "一张很旧的照片：过曝、发白、带颗粒与轻微模糊的舞台现场，低饱和偏暖，35mm 胶片质感，浅景深，都市电影实拍。特写：旧照片里，那个穿白色连衣裙、扎高马尾的年轻女孩（25 岁，清瘦鹅蛋脸）举起一只手，手指微微张开，像是正在讲台上比划着什么；画面过曝泛白、满是粗颗粒，边缘虚化。她的脸有些模糊，但轮廓清楚。画面不出现任何可读文字。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和偏暖，过曝泛白，粗颗粒。特写：旧照片里参考图1的 25 岁林晚（高马尾，白色小圆领短袖过膝连衣裙）举起一只手，手指微张，像在比划；背景是虚化的舞台。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_white"
+      ],
+      "framePath": "assets/keyframes/ch9/seg35/u2_f.png",
+      "clipPath": "assets/renders/ch9/seg35/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 35 段 u2：举着一只手，像是在比划什么。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "中景（夜晚的工位，屏幕光熄灭）",
+      "camera": "固定",
+      "action": "画面回到夜晚的工位：手机屏幕的光在桌面上铺开，又慢慢灭了下去；林晚的脸重新沉进黑暗，只剩台灯的一点余光。",
+      "dialogues": [],
+      "subtitle": "屏幕的光在桌面上铺开，又灭了下去。",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "屏幕的光在桌面上铺开，又灭了下去。",
+          "start": 10.35,
+          "end": 14.75
+        }
+      ],
+      "prompt": "星澜文化开放办公区，夜晚，只亮着林晚工位的一盏暖黄台灯，四周安静，窗外是城市的夜色，低饱和深蓝，35mm 胶片质感，浅景深，都市电影实拍。中景：夜晚的工位前，林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）握着手机坐在那里；手机屏幕的光在桌面上铺开一小片，随后悠悠暗了下去，熄灭了，她的脸重新沉进昏暗里，只剩台灯的一点余光和一动不动的轮廓。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和深蓝。星澜文化开放办公区，夜晚。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在工位前握着手机，手机屏幕的微光在桌面上铺开，她的身影半沉在黑暗里，一动不动。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg35/u3_f.png",
+      "clipPath": "assets/renders/ch9/seg35/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 35 段 u3：屏幕的光在桌面上铺开，又灭了下去。全章收尾钩子。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch9/seg35/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "bb495d8a-f58a-4c7b-8b8b-bc2f420b47ec",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:40:28.096Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-881c6d58",
+      "openTvNodeId": "frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-19e024.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_白裙.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和偏暖，过曝泛白，粗颗粒。特写：一张旧舞台照片，参考图1的 25 岁林晚（清瘦鹅蛋脸，高马尾，白色小圆领短袖过膝连衣裙）站在讲台上，身姿挺拔，背景是虚化的舞台灯光。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch9/seg35/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "67879824-c4cd-4efb-9066-6d0ef1aee72f",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:40:44.114Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-881c6d58",
+      "openTvNodeId": "frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-5fe84b.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_白裙.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和偏暖，过曝泛白，粗颗粒。特写：旧照片里参考图1的 25 岁林晚（高马尾，白色小圆领短袖过膝连衣裙）举起一只手，手指微张，像在比划；背景是虚化的舞台。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch9/seg35/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "2dfb4fd1-1b56-45ee-8fbc-a723f8a0eee8",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:40:44.128Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-881c6d58",
+      "openTvNodeId": "frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-94d7ac.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和深蓝。星澜文化开放办公区，夜晚。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在工位前握着手机，手机屏幕的微光在桌面上铺开，她的身影半沉在黑暗里，一动不动。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch9/seg35/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "f374d46c-8037-4495-b016-ff4b0f68c60d",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:38:10.399Z",
+      "openTvProjectId": "proj-881c6d58",
+      "openTvNodeId": "video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-eb8c6b.mp4",
+      "mimeType": "video/mp4"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch9/seg35/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "9857d1e5-0b50-47e3-8501-1bfb3941459b",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:38:56.443Z",
+      "openTvProjectId": "proj-881c6d58",
+      "openTvNodeId": "video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-1696e1.mp4",
+      "mimeType": "video/mp4"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch9/seg35/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "0812442f-a3a3-4a58-957d-71c210144769",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:38:58.446Z",
+      "openTvProjectId": "proj-881c6d58",
+      "openTvNodeId": "video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-99c37b.mp4",
+      "mimeType": "video/mp4"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "bb495d8a-f58a-4c7b-8b8b-bc2f420b47ec",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:40:28.096Z",
+      "finishedAt": "2026-12-24T21:41:06.133Z",
+      "durationMs": 38037
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "67879824-c4cd-4efb-9066-6d0ef1aee72f",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:40:44.114Z",
+      "finishedAt": "2026-12-24T21:41:16.143Z",
+      "durationMs": 32029
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "2dfb4fd1-1b56-45ee-8fbc-a723f8a0eee8",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:40:44.128Z",
+      "finishedAt": "2026-12-24T21:41:24.167Z",
+      "durationMs": 40039
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "f374d46c-8037-4495-b016-ff4b0f68c60d",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:38:10.399Z",
+      "finishedAt": "2026-12-24T22:42:58.651Z",
+      "durationMs": 288252,
+      "reason": "旧照里白裙高马尾女孩站讲台、话筒与舞台光可读；上衣呈白色短袖，裙摆未入镜（warn）。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "9857d1e5-0b50-47e3-8501-1bfb3941459b",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:38:56.443Z",
+      "finishedAt": "2026-12-24T22:43:18.666Z",
+      "durationMs": 262223,
+      "reason": "旧照近景里女孩举起一只手、手指微张，与“比划什么”对应；白裙未显出（warn）。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "0812442f-a3a3-4a58-957d-71c210144769",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:38:58.446Z",
+      "finishedAt": "2026-12-24T22:43:30.674Z",
+      "durationMs": 272228,
+      "reason": "回到夜晚工位，手机微光在桌面铺开又熄灭，林晚沉入黑暗，钩子收束到位。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch9_seg35-my22gzq4",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T21:21:33.916Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_9.json；服装按定妆图；按 ch_9.json 新拆 35 段。"
+    },
+    {
+      "id": "prompts-ch9_seg35-my22gzq4",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T21:21:33.916Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 3 行逐字命中 ch_9.json / 台词 41 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch9_seg35-my2387c0",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:43.488Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg35/u1_f.png），参考图 lin_white；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u2-ch9_seg35-my2387c0",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:43.488Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg35/u2_f.png），参考图 lin_white；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u3-ch9_seg35-my2387c0",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:43.488Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg35/u3_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "clip-review-ch9_seg35-my25qi1t",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T22:52:56.416Z",
+      "status": "pass",
+      "detail": "u1 PASS（warn：旧照里是白色短袖上衣（非白色过膝裙），裙摆未入镜）；u2 PASS（warn：旧照近景中白裙未显出（白色短袖），与第7章白裙造型略有出入）；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch9_seg35-my25srof",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T22:54:42.207Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264（无音轨，subtitle-only 静音 -an）；1075307 B；烧 3 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch9_seg35-my25uy72",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T22:56:23.966Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch9_seg35 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-006-batch-ch9.md。"
+    },
+    {
+      "id": "verify-ch9_seg35-my25vit8",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T22:56:50.684Z",
+      "status": "pass",
+      "detail": "validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264 无音轨 subtitle-only 静音 / cost $0.0315 / attempts 6）；余额滚动差一致；无技能改动。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch9/ch9_seg35_15s.mp4",
+    "subtitlePath": "assets/renders/ch9/ch9_seg35_15s.ass",
+    "previewPath": "assets/renders/ch9/ch9_seg35_15s_preview.png"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 26.4695,
+    "balanceAfterUsd": 26.438,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T22:56:50.684Z",
+    "note": "ch9 批次滚动余额：期初 $27.554（opentv doctor 2026-12-25 05:13 实测）→ 程昱商务定妆 $0.001 → 27.553；本段按 attempts 合计滚动扣减。批次末 opentv doctor 实测 $26.437，较滚动值 $26.438 差 $0.001（余额仅 3 位小数显示取整；见 data/xl/ch9/BATCH_REPORT.md）。"
+  }
+}

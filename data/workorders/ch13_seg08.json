@@ -1,0 +1,567 @@
+{
+  "schemaVersion": 1,
+  "id": "ch13_seg08",
+  "chapter": 13,
+  "segment": 8,
+  "title": "明年再来",
+  "createdAt": "2026-12-26T09:23:06.982Z",
+  "updatedAt": "2026-12-26T10:31:43.124Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_13.json",
+    "composeFile": "data/xl/ch13/seg08/compose.md",
+    "beatsFile": "data/xl/ch13/seg08/beats.md",
+    "promptsFile": "data/xl/ch13/seg08/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true,
+    "subtitleConvention": "v3"
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "近景（沈瑶抬起眼，红唇轻启）",
+      "camera": "固定机位",
+      "action": "沈瑶看着林晚，神色淡淡的，说出自己的答案：「告诉自己：如果输了，明年再来。」",
+      "dialogues": [
+        {
+          "speaker": "沈瑶",
+          "text": "告诉自己：如果输了，明年再来。",
+          "kind": "spoken"
+        }
+      ],
+      "subtitle": "告诉自己：如果输了，明年再来。",
+      "subtitleTimings": [
+        {
+          "speaker": "沈瑶",
+          "text": "告诉自己：如果输了，明年再来。",
+          "start": 0.98,
+          "end": 4.72
+        }
+      ],
+      "prompt": "广州珠江新城五星级酒店宴会厅内，暖金色灯光，天花板上垂下满天星般的灯饰，圆桌铺着白桌布，座无虚席的盛装宾客，靠前的桌位。近景：28 岁沈瑶（高马尾黑发，精致妆容，红唇，黑色收腰西装领上衣与同色及膝裙摆，气质清冷） 坐在靠前的圆桌旁，微微侧过脸，看着身旁的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋），红唇轻启，语气平淡地说出一句话。暖金灯光照着她的高马尾与黑色西装裙的肩线。全片一个连续镜头，镜头固定不动，不切镜。画面无任何文字、无字幕、无水印。 声音：沈瑶，清冷偏低的年轻女声，标准普通话，语速偏慢，音量偏小。沈瑶开口说（现场对白，日常原声、干声、无回音）：“告诉自己：如果输了，明年再来。” 音效：宴会厅人声底噪、沈瑶清冷平缓的说话声、杯盏轻碰。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、背景板文字、舞台屏幕文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，暖金色灯光。近景：参考图2的 28 岁沈瑶（高马尾黑发，精致妆容，红唇，黑色收腰西装领上衣与同色及膝裙摆，气质清冷） 坐在桌旁，黑色西装裙，高马尾，红唇，微微侧着脸，神情淡然，嘴唇微启；近侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 的肩线。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、背景板文字、舞台屏幕文字",
+      "refs": [
+        "lin_gala",
+        "shen_gala"
+      ],
+      "framePath": "assets/keyframes/ch13/seg08/u1_f.png",
+      "clipPath": "assets/renders/ch13/seg08/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 0-3 → u1：沈瑶答「告诉自己：如果输了，明年再来。」沈瑶现场对白（固定声线、干声无回音）。（subtitleTimings 已按 STT 词级时间戳校正）｜STT 校时：本地 faster-whisper small 词级时间戳校正 subtitleTimings 起止。｜字幕显示层 2026-12-26 按标点 \\N 换行（长行超屏）；原句与时间码未改，只重烧 ASS/成片，$0。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "特写（林晚的眼睛，微微动容）",
+      "camera": "缓慢推近",
+      "action": "林晚看着沈瑶，眼里有一点动容，安静地听着。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "但我知道，这句话从沈瑶嘴里说出来，是一种难得的安慰。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "（但我知道，这句话从沈瑶嘴里说出来，是一种难得的安慰。）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（但我知道，这句话从沈瑶嘴里说出来，是一种难得的安慰。）",
+          "start": 5,
+          "end": 9.86
+        }
+      ],
+      "prompt": "都市电影实拍，酒店宴会厅内，暖色灯光。特写：林晚侧着脸，看着身旁的沈瑶，眼神柔和。一个连续镜头，镜头缓慢推近，不切镜。画面无文字、无字幕、无水印。 林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚嘴唇闭合、不对口型，画外内心独白，比现场对白更轻、更内收，气声更多，回音和空间混响明显更重：“但我知道，这句话从沈瑶嘴里说出来，是一种难得的安慰。” 音效：宴会厅人声底噪。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、背景板文字、舞台屏幕文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，暖金色灯光。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 的眼睛与半张侧脸，目光落在画外的沈瑶身上，眼神微微动容，嘴唇轻闭；背景暖金灯光虚化。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、背景板文字、舞台屏幕文字",
+      "refs": [
+        "lin_gala"
+      ],
+      "framePath": "assets/keyframes/ch13/seg08/u2_f.png",
+      "clipPath": "assets/renders/ch13/seg08/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 3,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 3-6 → u2：林晚知道，这句话从沈瑶嘴里说出来，是一种难得的安慰。林晚内心独白（第一人称、画外内心声、闭唇不对口型、字幕（））。（subtitleTimings 已按 STT 词级时间戳校正）｜回炉 u2 v2（content_policy 1 次未扣费）：简化中性版 prompt，保留固定声线短语 + 逐字原文 + v3 旁白 / 内心独白标记 + 音效；首帧复用。｜第 2 次 content_policy（未扣费）→ 第 3 次尝试前再做极简中性版 prompt（只留必要场景 / 人物 / 原文 / 声线与音效标记；首帧复用）。｜STT 校时：本地 faster-whisper small 词级时间戳校正 subtitleTimings 起止。｜字幕显示层 2026-12-26 按标点 \\N 换行（长行超屏）；原句与时间码未改，只重烧 ASS/成片，$0。",
+      "rework": {
+        "from": "v1",
+        "kind": "prompt-safety-rewrite-simplified-neutral",
+        "at": "2026-12-26T09:44:13.331Z",
+        "reason": "u2 prompt 连续 2 次 content_policy_violation（未扣费）",
+        "fix": "第 3 次尝试前极简中性版 prompt：只保留必要场景、人物、逐字原文、声线与音效标记；首帧复用，结构 / 预算不变。"
+      }
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景双人（林晚认真说谢谢；沈瑶嘴角微动）",
+      "camera": "镜头在两人之间轻轻横移",
+      "action": "林晚认真地说「谢谢。」沈瑶没有再说话，嘴角却微微动了一下。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "谢谢。",
+          "kind": "spoken"
+        },
+        {
+          "speaker": "旁白",
+          "text": "沈瑶没有再说话，嘴角却微微动了一下。",
+          "kind": "narration"
+        },
+        {
+          "speaker": "林晚",
+          "text": "我想，那大概是她所理解的「微笑」。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "谢谢。\n【沈瑶没有再说话，嘴角却微微动了一下。】\n（我想，那大概是她所理解的「微笑」。）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚",
+          "text": "谢谢。",
+          "start": 10,
+          "end": 10.44
+        },
+        {
+          "speaker": "旁白",
+          "text": "【沈瑶没有再说话，嘴角却微微动了一下。】",
+          "start": 10.76,
+          "end": 12.94
+        },
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（我想，那大概是她所理解的「微笑」。）",
+          "start": 13.02,
+          "end": 14.96
+        }
+      ],
+      "prompt": "广州珠江新城五星级酒店宴会厅内，暖金色灯光，天花板上垂下满天星般的灯饰，圆桌铺着白桌布，座无虚席的盛装宾客，靠前的桌位。近景双人：28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 看着身旁的 28 岁沈瑶（高马尾黑发，精致妆容，红唇，黑色收腰西装领上衣与同色及膝裙摆，气质清冷），认真而轻地说了一声谢谢；沈瑶没有回答，只是看着她，嘴角几不可见地微微动了一下，那大概是她所理解的微笑。暖金色灯光落在两人身上。镜头在两人之间轻轻横移。全片一个连续镜头，不切镜。画面无任何文字、无字幕、无水印。 声音：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚开口说（现场对白，日常原声、干声、无回音）：“谢谢。” 旁白，沉稳清晰的叙述声，音高中等，标准普通话，语速平稳，音量中等。画外旁白，叙述者声音，不是任何角色；画面中人物嘴唇闭合、不对口型：“沈瑶没有再说话，嘴角却微微动了一下。” 林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“我想，那大概是她所理解的「微笑」。” 音效：林晚轻声的一句谢谢、宴会厅人声底噪、衣料轻响。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、背景板文字、舞台屏幕文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，暖金色灯光。近景双人：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 侧过脸认真地看着沈瑶，神情柔和；参考图2的 28 岁沈瑶（高马尾黑发，精致妆容，红唇，黑色收腰西装领上衣与同色及膝裙摆，气质清冷） 看着她，眉眼清淡，嘴角几不可见地弯了一下。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、背景板文字、舞台屏幕文字",
+      "refs": [
+        "lin_gala",
+        "shen_gala"
+      ],
+      "framePath": "assets/keyframes/ch13/seg08/u3_f.png",
+      "clipPath": "assets/renders/ch13/seg08/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 6-15 → u3：林晚认真说「谢谢。」（现场对白）；旁白叙述沈瑶没再说话、嘴角微动（第三人称、旁白声线画外、【】）；随后林晚内心独白「我想，那大概是她所理解的「微笑」。」（画外内心声、闭唇、（））。（subtitleTimings 已按 STT 词级时间戳校正）｜STT 校时：本地 faster-whisper small 词级时间戳校正 subtitleTimings 起止。｜字幕显示层 2026-12-26 按标点 \\N 换行（长行超屏）；原句与时间码未改，只重烧 ASS/成片，$0。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch13/seg08/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "186610db-7b00-40ae-8ae9-df69ff0903d6",
+      "status": "accepted",
+      "createdAt": "2026-12-26T09:25:29.445Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s08-frame-u1",
+      "openTvRelativePath": "assets/images/s08-frame-u1-1-f2d970.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_深蓝礼服.png",
+        "assets/role/沈瑶_全身_黑色西装裙.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，暖金色灯光。近景：参考图2的 28 岁沈瑶（高马尾黑发，精致妆容，红唇，黑色收腰西装领上衣与同色及膝裙摆，气质清冷） 坐在桌旁，黑色西装裙，高马尾，红唇，微微侧着脸，神情淡然，嘴唇微启；近侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 的肩线。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、背景板文字、舞台屏幕文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch13/seg08/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "6b3196a9-c2e7-45f5-b8da-c63d3f86e42a",
+      "status": "accepted",
+      "createdAt": "2026-12-26T09:25:33.429Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s08-frame-u2",
+      "openTvRelativePath": "assets/images/s08-frame-u2-1-7d6d0e.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_深蓝礼服.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，暖金色灯光。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 的眼睛与半张侧脸，目光落在画外的沈瑶身上，眼神微微动容，嘴唇轻闭；背景暖金灯光虚化。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、背景板文字、舞台屏幕文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch13/seg08/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "0fdc8b18-98e7-4aea-b670-3e1df71313c6",
+      "status": "accepted",
+      "createdAt": "2026-12-26T09:25:53.482Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s08-frame-u3",
+      "openTvRelativePath": "assets/images/s08-frame-u3-1-26ba85.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_深蓝礼服.png",
+        "assets/role/沈瑶_全身_黑色西装裙.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，暖金色灯光。近景双人：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 侧过脸认真地看着沈瑶，神情柔和；参考图2的 28 岁沈瑶（高马尾黑发，精致妆容，红唇，黑色收腰西装领上衣与同色及膝裙摆，气质清冷） 看着她，眉眼清淡，嘴角几不可见地弯了一下。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、背景板文字、舞台屏幕文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch13/seg08/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "d7460371-eef7-4e5e-a25a-b28a16563185",
+      "status": "pass",
+      "createdAt": "2026-12-26T09:33:50.097Z",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s08-video-u1",
+      "openTvRelativePath": "assets/videos/s08-video-u1-1-50fa9c.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch13/seg08/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "4a01270b-23d5-4476-94b3-168f4bb55465",
+      "status": "pass",
+      "createdAt": "2026-12-26T09:34:42.151Z",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s08-video-u3",
+      "openTvRelativePath": "assets/videos/s08-video-u3-1-02bdb1.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch13/seg08/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "f1a8d3cf-8d07-407a-9547-4e6feb9c3fd4",
+      "status": "pass",
+      "createdAt": "2026-12-26T09:44:13.687Z",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s08-video-u2",
+      "openTvRelativePath": "assets/videos/s08-video-u2-1-d812c2.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "186610db-7b00-40ae-8ae9-df69ff0903d6",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T09:25:29.445Z",
+      "finishedAt": "2026-12-26T09:27:13.572Z",
+      "durationMs": 104127
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "6b3196a9-c2e7-45f5-b8da-c63d3f86e42a",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T09:25:33.429Z",
+      "finishedAt": "2026-12-26T09:26:37.499Z",
+      "durationMs": 64070
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "0fdc8b18-98e7-4aea-b670-3e1df71313c6",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T09:25:53.482Z",
+      "finishedAt": "2026-12-26T09:26:49.573Z",
+      "durationMs": 56091
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "d7460371-eef7-4e5e-a25a-b28a16563185",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T09:33:50.097Z",
+      "finishedAt": "2026-12-26T09:36:34.277Z",
+      "durationMs": 164180
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "4a01270b-23d5-4476-94b3-168f4bb55465",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T09:34:42.151Z",
+      "finishedAt": "2026-12-26T09:38:44.382Z",
+      "durationMs": 242231
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "status": "failed",
+      "costUsd": 0,
+      "reason": "content_policy_violation",
+      "startedAt": "2026-12-26T09:34:12.082Z",
+      "finishedAt": "2026-12-26T09:34:44.146Z",
+      "durationMs": 32064,
+      "taskId": "vwt_4feb3d35-51a4-451c-91b4-781cf91d9806",
+      "note": "首轮 content_policy_violation（未扣费）；OpenTV job 已不在近期 /api/jobs 列表，taskId 来自当次 run-videos.log 的报错。"
+    },
+    {
+      "id": "att-clip-u2-2",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 2,
+      "model": "opendesign:happywan-lite",
+      "jobId": "dce97313-2c71-44af-bccd-9a8c29c7464f",
+      "status": "failed",
+      "costUsd": 0,
+      "reason": "content_policy_violation",
+      "startedAt": "2026-12-26T09:41:15.674Z",
+      "finishedAt": "2026-12-26T09:41:45.742Z",
+      "durationMs": 30068,
+      "taskId": "vwt_746f9083-6630-4fb1-930e-b80e48824bfa"
+    },
+    {
+      "id": "att-clip-u2-3",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 3,
+      "model": "opendesign:happywan-lite",
+      "jobId": "f1a8d3cf-8d07-407a-9547-4e6feb9c3fd4",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T09:44:13.687Z",
+      "finishedAt": "2026-12-26T09:46:33.870Z",
+      "durationMs": 140183
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch13_seg08-my47orjz",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-26T09:23:07.007Z",
+      "status": "pass",
+      "detail": "五节拍齐全（0-3/3-6/6-9/9-12/12-15）；按 ch_13.json 续拆；对白逐字正文；v3 归属四问：状态 / 动作描述为旁白（第三人称、【…】），人物心里的话为内心独白（第一人称、（））；服装按定妆图。"
+    },
+    {
+      "id": "prompts-ch13_seg08-my47ornm",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-26T09:23:07.138Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 5 行（现场对白逐字 + v3 内心独白（）/ 旁白【】）/ 共 68 字 ≤70 / 音效 / 负向词含背景音乐、配乐、BGM / 内心独白含更轻更内收 + 更重回音混响 / 旁白含旁白声线 + 叙述者 + 不对口型。"
+    },
+    {
+      "id": "units-ch13_seg08-my47orpj",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-26T09:23:07.207Z",
+      "status": "pass",
+      "detail": "3×5s（0-5/5-10/10-15）连续；v3 归属：现场对白 kind:spoken、内心独白 kind:inner（）+ 内心独白声线原句、旁白 kind:narration（speaker 旁白、【】、旁白声线画外念出）；固定声线短语 + 原文 + 音效；negativePrompt 含背景音乐、配乐、BGM，不压旁白 / 回音；subtitleTimings 初排。"
+    },
+    {
+      "id": "firstframe-ch13_seg08-my47yd3d",
+      "gate": "xl-firstframe",
+      "at": "2026-12-26T09:30:34.825Z",
+      "status": "pass",
+      "detail": "首帧 3 张 accepted（u1:1344x756 u2:1344x756 u3:1344x756）：已看图检查脸部 / 服装 / 站位 / 光色 / 无字；frames[] 与 attempts[] 回填，unit frame_ready → xl-video-gate。"
+    },
+    {
+      "id": "gate-u1-ch13_seg08-my47yyol",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T09:31:02.805Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch13/seg08/u1_f.png），参考图 lin_gala+shen_gala；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；现场对白（固定声线短语 + 逐字原文，干声无回音）；negativePrompt 含背景音乐、配乐、BGM、不回压回音 / 旁白。"
+    },
+    {
+      "id": "gate-u2-ch13_seg08-my47yyom",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T09:31:02.806Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch13/seg08/u2_f.png），参考图 lin_gala；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；画外第一人称内心独白（固定声线 + 内心独白声线原句 + 原文，嘴唇闭合、不对口型；字幕带全角圆括号（））；negativePrompt 含背景音乐、配乐、BGM、不回压回音 / 旁白。"
+    },
+    {
+      "id": "gate-u3-ch13_seg08-my47yyom",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T09:31:02.806Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch13/seg08/u3_f.png），参考图 lin_gala+shen_gala；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；画外第一人称内心独白（固定声线 + 内心独白声线原句 + 原文，嘴唇闭合、不对口型；字幕带全角圆括号（）） + 旁白（第三人称、独立旁白声线画外念出、不是角色声线、字幕【…】） + 现场对白（固定声线短语 + 逐字原文，干声无回音）；negativePrompt 含背景音乐、配乐、BGM、不回压回音 / 旁白。"
+    },
+    {
+      "id": "units-ch13_seg08-u2-rework-my48bzrp",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-26T09:41:10.741Z",
+      "status": "pass",
+      "detail": "u2 回炉改词（content_policy 1 次；$0）：简化中性版 prompt——保留固定声线短语 + 原文 + v3 旁白/内心独白标记 + 音效；其他 unit 不动；预算不变。"
+    },
+    {
+      "id": "gate-u2-ch13_seg08-rework-my48bzrp",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T09:41:10.741Z",
+      "status": "pass",
+      "detail": "u2 回炉改词后复闸：同一首帧、同一档 opendesign:happywan-lite 480p 5s $0.0095；attemptCount=1→同档第 2 次尝试；已花 $0.022 + $0.0095 ≤ hardCap $0.06；prompt v2 通过静态校验。"
+    },
+    {
+      "id": "units-ch13_seg08-u2-rework3-my48fwnn",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-26T09:44:13.331Z",
+      "status": "pass",
+      "detail": "u2 第 3 次尝试前回炉（第 2 次 content_policy，未扣费）：极简中性版 prompt，保留固定声线短语 + 逐字原文 + 内心独白声线原句 / 画外 / 嘴唇闭合 / 更轻更内收 / 更重回音混响 + 音效；首帧复用。"
+    },
+    {
+      "id": "gate-u2-ch13_seg08-rework3-my48fwnn",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T09:44:13.331Z",
+      "status": "pass",
+      "detail": "u2 第 3 次尝试闸：同一首帧、同档 HappyWan Lite 480p 5s $0.0095；attemptCount=2→第 3 次；已花 $0.022 + $0.0095 ≤ hardCap $0.06。"
+    },
+    {
+      "id": "stt-timing-ch13_seg08-my48meye",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T09:49:16.982Z",
+      "status": "pass",
+      "detail": "STT 校时（faster-whisper small 本地 CPU，词级时间戳）：15 条 dialogue 全覆盖、顺序一致；subtitleTimings 入点/出点按实际出声词级校正；旁白与内心独白、现场对白都有人声；同音误识不计（星澜→新兰/林晚→凌晚/沈瑶→沈爻/顾深→顾身等）。"
+    },
+    {
+      "id": "clip-review-ch13_seg08-my48mt7m",
+      "gate": "xl-clip-review",
+      "at": "2026-12-26T09:49:35.458Z",
+      "status": "pass",
+      "detail": "3/3 PASS：u1 5.042s 854x480 24/1 h264+aac/2ch/48000；u2 5.042s 854x480 24/1 h264+aac/2ch/48000；u3 5.042s 854x480 24/1 h264+aac/2ch/48000；原带 AAC 保留；画面按 2fps 10 格接触表（每单元 10 帧）+ ffprobe 规格复核；对白 / 内心独白 / 旁白逐字与 prompt / 字幕一致由静态闸与 STT 复听核对；subtitleTimings 已按词级时间戳校正。u1 沈瑶现场对白；u2 林晚内心独白（「但我知道，这句话从沈瑶嘴里说出来，是一种难得的安慰。」）；u3 林晚现场对白「谢谢。」+ 旁白「沈瑶没有再说话，嘴角却微微动了一下。」+ 林晚内心独白「我想，那大概是她所理解的「微笑」。」（三行分别 spoken / narration / inner）。u2 第 1、2 次 content_policy → 第 3 次极简中性版成功。STT 命中全部。"
+    },
+    {
+      "id": "stitch-ch13_seg08-my48nwqo",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T09:50:26.688Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480 / 24/1 / h264 + aac 2ch 48000Hz（保留 HappyWan 原带音轨，不另配乐）；1474364 B；烧 5 条 ASS（v3 内心独白（）/ 旁白【】）。"
+    },
+    {
+      "id": "stitch-audio-ch13_seg08-my48nwqo",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-26T09:50:26.688Z",
+      "status": "warn",
+      "detail": "audio-qc：u1 clip              -21.8        -5.6；u2 clip              -19.4        -8.2；u3 clip              -19.1        -5.1；final 15s            -19.6        -5.2；⚠ 成片 integrated -19.6 LUFS 不在建议 -18 ~ -14（偏小）；结论：通过（警告 1 项）"
+    },
+    {
+      "id": "log-ch13_seg08-my48pykt",
+      "gate": "xl-production-log",
+      "at": "2026-12-26T09:52:02.381Z",
+      "status": "pass",
+      "detail": "入账：frame $0.003 + video $0.0285 = $0.0315（= attempts 合计）；retries(视频 sum(max(0,attemptCount-1))) 2；失败尝试 2 次（$0 或 frame $0.001 已计）；ledger/PROGRESS 已记；下一 xl-verify-evolve。"
+    },
+    {
+      "id": "verify-ch13_seg08-my48qp20",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-26T09:52:36.696Z",
+      "status": "pass",
+      "detail": "validate-workorder + verify-workorder 通过；3×5s→15.000s / 854×480 / 24fps / h264+AAC 48k stereo；cost $0.0315 = attempts 合计 $0.0315（frame $0.003 + video $0.0285）；frames accepted 3 + clip success 3；subtitleTimings 已按 STT 词级校正；v3 旁白【】/内心独白（）/独立旁白声线。"
+    },
+    {
+      "id": "subtitle-wrap-ch13_seg08-my4a3pyk",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T10:30:44.004Z",
+      "status": "pass",
+      "detail": "2026-12-26 用户反馈字幕过长超出屏幕 → 仅改 ASS 显示层：1 行长字幕按标点 `\\N` 换行（2 行），单行实测宽度 ≤760px（Microsoft YaHei 28；屏幕 854，安全宽 794）；dialogues.text / subtitleTimings.text 原文与时间码未改；从既有 concat.mp4 + 旧成片音轨 -c:a copy 重烧，音频 MD5 不变、成片 15.000s / 854×480 / 24fps；preview 重出；$0、不重生成视频。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch13/ch13_seg08_15s.mp4",
+    "subtitlePath": "assets/renders/ch13/ch13_seg08_15s.ass",
+    "previewPath": "assets/renders/ch13/ch13_seg08_15s_preview.png",
+    "openTvProjectId": "proj-04fd4431",
+    "openTvCanvasId": "canvas-1",
+    "openTvNodeId": "s08-final"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 23.6625,
+    "balanceAfterUsd": 23.504,
+    "deltaUsd": 0.1585,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-26T09:52:36.696Z",
+    "note": "共享账号全批余额差：$23.6625 → $23.5040 = $0.1585，与本批 5 段 workorder costUsd 合计 $0.1585 完全一致。单段 attemptsSumUsd 为该段 costUsd；整批 matched=true。"
+  }
+}

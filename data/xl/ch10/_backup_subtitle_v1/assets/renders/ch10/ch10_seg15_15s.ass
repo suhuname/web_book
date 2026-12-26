@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:00.90,Default,,0,0,0,,{\fad(120,120)}而且……
+Dialogue: 0,0:00:01.00,0:00:04.85,Default,,0,0,0,,{\fad(120,120)}我不想让你觉得，你得到这份工作是因为那场演讲。
+Dialogue: 0,0:00:05.30,0:00:07.91,Default,,0,0,0,,{\fad(120,120)}你被录用，是因为你的作品足够好。
+Dialogue: 0,0:00:08.01,0:00:09.65,Default,,0,0,0,,{\fad(120,120)}那句话刺痛了我的心。
+Dialogue: 0,0:00:10.30,0:00:14.75,Default,,0,0,0,,{\fad(120,120)}我猛地抬头，看见顾深站在饮水机旁，逆着下午的光。

@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "id": "ch14_seg28",
+  "chapter": 14,
+  "segment": 28,
+  "title": "看了又看",
+  "createdAt": "2026-12-26T13:12:29.356Z",
+  "updatedAt": "2026-12-26T19:35:42.049Z",
+  "stage": "gate",
+  "next": [
+    "xl-happywan"
+  ],
+  "source": {
+    "chapterFile": "data/chapters/ch_14.json",
+    "composeFile": "data/xl/ch14/seg28/compose.md",
+    "beatsFile": "data/xl/ch14/seg28/beats.md",
+    "promptsFile": "data/xl/ch14/seg28/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true,
+    "subtitleConvention": "v5"
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.003,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "中近景（副驾驶座，林晚低头把旧照片看了又看）",
+      "camera": "镜头从车窗外流过的路灯光缓缓移进车厢，推近她指间的旧照片",
+      "action": "林晚坐在副驾驶，双手捏着那张边角泛黄的旧照片，低头细细端详；她拇指轻轻摩挲照片边角，嘴角不知何时已浮起一点笑意。",
+      "dialogues": [
+        {
+          "speaker": "旁白",
+          "text": "回去的路上，林晚坐在副驾驶，把那张旧照片看了又看。",
+          "kind": "narration"
+        }
+      ],
+      "subtitle": "【回去的路上，林晚坐在副驾驶，把那张旧照片看了又看。】",
+      "subtitleTimings": [
+        {
+          "speaker": "旁白",
+          "text": "【回去的路上，林晚坐在副驾驶，把那张旧照片看了又看。】",
+          "start": 0.3,
+          "end": 4.75
+        }
+      ],
+      "prompt": "夜晚回程的车内，城市路灯与霓虹在车窗外流过，车厢昏暗柔和。副驾驶座上，28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 双手捧着那张边角泛黄的旧照片，低头看了又看，拇指轻轻摩挲着照片边角。照片里25 岁林晚（清瘦鹅蛋脸，高马尾，白色小圆领短袖过膝连衣裙，白色平底鞋）站在讲台上，手里拿着设计稿。驾驶座上是30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤，黑色皮鞋），双手扶着方向盘专注看着前方；窗外路灯一盏盏向后流过。全片一个连续镜头，镜头从车窗外缓慢移进车厢、推近她手里的旧照片，不切镜。画面无任何文字、无字幕、无水印、无logo。车内两人全程嘴唇闭合、双唇静止。 全程无人物说话声，无人声。 音效：夜间行车的轮胎压过路面的低鸣、空调送风的轻微底噪、旧照片纸角被指尖摩挲的细响。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、路牌文字、仪表盘数字、车载屏幕文字、可读文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。夜晚车内。中近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在副驾驶，低头捧着泛黄的旧照片；参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤，黑色皮鞋） 在驾驶座扶着方向盘看向前方；参考图3的 25 岁林晚（清瘦鹅蛋脸，高马尾，白色小圆领短袖过膝连衣裙，白色平底鞋） 只出现在那张实体旧照片里——白裙高马尾的女孩站在讲台上，拿着设计稿。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、车牌文字、路牌文字、仪表盘数字、水印",
+      "refs": [
+        "lin_cf",
+        "gu_office",
+        "lin_white"
+      ],
+      "framePath": "assets/keyframes/ch14/seg28/u1_f.png",
+      "clipPath": "assets/renders/ch14/seg28/raw/u1.mp4",
+      "status": "gate_pass",
+      "attemptCount": 0,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 0-3 → u1：回程副驾驶，林晚把旧照片看了又看。旁白（画外音、闭唇）；顾深专注开车不出声。（subtitleTimings 为初排，出片后按实际出声校正）｜v5 转换：旁白 1 / 消息 0 只上字幕；prompt 去原文与朗读句"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "特写（林晚指间那张泛黄的旧照片 → 她的眼睛）",
+      "camera": "镜头贴近旧照片，再缓缓上移到她低垂的眼睛",
+      "action": "特写里，照片上白裙高马尾的女孩站在讲台上，手里拿着设计稿，眼里有光；林晚的拇指轻拂过照片，嘴角慢慢弯起。",
+      "dialogues": [
+        {
+          "speaker": "旁白",
+          "text": "照片里的林晚还有些青涩，可眼神里对设计的认真劲儿，和现在一模一样。",
+          "kind": "narration"
+        }
+      ],
+      "subtitle": "【照片里的林晚还有些青涩，可眼神里对设计的认真劲儿，和现在一模一样。】",
+      "subtitleTimings": [
+        {
+          "speaker": "旁白",
+          "text": "【照片里的林晚还有些青涩，可眼神里对设计的认真劲儿，和现在一模一样。】",
+          "start": 5.3,
+          "end": 9.75
+        }
+      ],
+      "prompt": "夜晚回程的车内，城市路灯与霓虹在车窗外流过，车厢昏暗柔和。特写：28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 的双手捧着那张边角泛黄的旧照片，照片里25 岁林晚（清瘦鹅蛋脸，高马尾，白色小圆领短袖过膝连衣裙，白色平底鞋）站在讲台上，手里拿着设计稿。她的拇指轻拂过照片里女孩的眼睛。镜头上移到她的脸：她低着头，目光认真而温柔，嘴角慢慢弯起。驾驶座上的30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤，黑色皮鞋）仍在安静开车，虚化在背景里。全片一个连续镜头，镜头从照片上移到她的眼睛，不切镜。画面无任何文字、无字幕、无水印、无logo。车内两人全程嘴唇闭合、双唇静止。 全程无人物说话声，无人声。 音效：车内空调的低微送风声、旧照片纸面被指腹轻擦的细响、窗外远处车流声。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、路牌文字、仪表盘数字、车载屏幕文字、可读文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。夜晚车内。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 低头看着旧照片，拇指轻拂照片表面；照片里，参考图3的 25 岁林晚（清瘦鹅蛋脸，高马尾，白色小圆领短袖过膝连衣裙，白色平底鞋） 站在讲台上，拿着设计稿、眼里有光；背景虚化处，参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤，黑色皮鞋） 在驾驶座安静开车。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、车牌文字、路牌文字、仪表盘数字、水印",
+      "refs": [
+        "lin_cf",
+        "gu_office",
+        "lin_white"
+      ],
+      "framePath": "assets/keyframes/ch14/seg28/u2_f.png",
+      "clipPath": "assets/renders/ch14/seg28/raw/u2.mp4",
+      "status": "gate_pass",
+      "attemptCount": 0,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 3-9 → u2：照片里三年前的自己还有些青涩，眼神里的认真却和现在一模一样。旁白（画外音、闭唇）；旧照片为实体道具，lin_white 只作照片内女孩参考。（subtitleTimings 为初排，出片后按实际出声校正）｜v5 转换：旁白 1 / 消息 0 只上字幕；prompt 去原文与朗读句"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "中近景→近景（林晚从照片上抬起头，侧过脸望向开车的顾深）",
+      "camera": "镜头顺着她的目光缓慢摇向驾驶座的顾深",
+      "action": "林晚把照片轻轻按在膝上，侧过头看向驾驶座的顾深；他察觉她的目光，侧脸被路灯一下一下照亮，唇角极轻地弯了一下。",
+      "dialogues": [
+        {
+          "speaker": "旁白",
+          "text": "林晚侧过头，看着正在开车的顾深。",
+          "kind": "narration"
+        }
+      ],
+      "subtitle": "【林晚侧过头，看着正在开车的顾深。】",
+      "subtitleTimings": [
+        {
+          "speaker": "旁白",
+          "text": "【林晚侧过头，看着正在开车的顾深。】",
+          "start": 10.3,
+          "end": 14.75
+        }
+      ],
+      "prompt": "夜晚回程的车内，城市路灯与霓虹在车窗外流过，车厢昏暗柔和。副驾驶座上，28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 把那张边角泛黄的旧照片轻轻按在膝头，指腹仍搭在照片边缘；她慢慢侧过头，目光落在驾驶座的30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤，黑色皮鞋） 身上：他双手扶着方向盘，目视前方，路灯的光一下一下掠过他轮廓分明的侧脸。他似乎察觉到她的目光，唇角极轻地弯了一下；她安静看着，眼里映着流动的灯火。全片一个连续镜头，镜头顺着她的目光缓缓摇向顾深，不切镜。画面无任何文字、无字幕、无水印、无logo。车内两人全程嘴唇闭合、双唇静止。 全程无人物说话声，无人声。 音效：夜间行车的引擎低鸣、轮胎滚过沥青的沙沙声、转向灯轻响一下、她侧身时安全带与衣料的摩擦。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、路牌文字、仪表盘数字、车载屏幕文字、可读文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。夜晚车内。中近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 侧过头，安静看着驾驶座的参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤，黑色皮鞋），膝上捏着那张泛黄旧照片；照片里是参考图3的 25 岁林晚（清瘦鹅蛋脸，高马尾，白色小圆领短袖过膝连衣裙，白色平底鞋） 站在讲台上的小像。车窗外路灯与霓虹流过。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、车牌文字、路牌文字、仪表盘数字、水印",
+      "refs": [
+        "lin_cf",
+        "gu_office",
+        "lin_white"
+      ],
+      "framePath": "assets/keyframes/ch14/seg28/u3_f.png",
+      "clipPath": "assets/renders/ch14/seg28/raw/u3.mp4",
+      "status": "gate_pass",
+      "attemptCount": 0,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 9-15 → u3：林晚把照片按在膝上，侧头看正在开车的顾深。旁白（画外音、闭唇）；顾深闭唇开车。（subtitleTimings 为初排，出片后按实际出声校正）｜v5 转换：旁白 1 / 消息 0 只上字幕；prompt 去原文与朗读句"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch14/seg28/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "6a2fae0e-9c1c-498c-80ca-8a0bebc0f718",
+      "status": "accepted",
+      "createdAt": "2026-12-26T19:27:53.185Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s28-frame-u1",
+      "openTvRelativePath": "assets/images/s28-frame-u1-1-f63466.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png",
+        "assets/role/林晚_全身_白裙.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。夜晚车内。中近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在副驾驶，低头捧着泛黄的旧照片；参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤，黑色皮鞋） 在驾驶座扶着方向盘看向前方；参考图3的 25 岁林晚（清瘦鹅蛋脸，高马尾，白色小圆领短袖过膝连衣裙，白色平底鞋） 只出现在那张实体旧照片里——白裙高马尾的女孩站在讲台上，拿着设计稿。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、车牌文字、路牌文字、仪表盘数字、水印",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch14/seg28/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "87528e75-9a24-40da-9bc6-03a3959dbe3a",
+      "status": "accepted",
+      "createdAt": "2026-12-26T19:27:55.262Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s28-frame-u2",
+      "openTvRelativePath": "assets/images/s28-frame-u2-1-9117fa.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png",
+        "assets/role/林晚_全身_白裙.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。夜晚车内。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 低头看着旧照片，拇指轻拂照片表面；照片里，参考图3的 25 岁林晚（清瘦鹅蛋脸，高马尾，白色小圆领短袖过膝连衣裙，白色平底鞋） 站在讲台上，拿着设计稿、眼里有光；背景虚化处，参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤，黑色皮鞋） 在驾驶座安静开车。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、车牌文字、路牌文字、仪表盘数字、水印",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch14/seg28/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "d51e27e5-a891-449e-9b36-89136a7459d1",
+      "status": "accepted",
+      "createdAt": "2026-12-26T19:28:09.240Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-3fb6ed29",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s28-frame-u3",
+      "openTvRelativePath": "assets/images/s28-frame-u3-1-edffb3.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png",
+        "assets/role/林晚_全身_白裙.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。夜晚车内。中近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 侧过头，安静看着驾驶座的参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤，黑色皮鞋），膝上捏着那张泛黄旧照片；照片里是参考图3的 25 岁林晚（清瘦鹅蛋脸，高马尾，白色小圆领短袖过膝连衣裙，白色平底鞋） 站在讲台上的小像。车窗外路灯与霓虹流过。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、车牌文字、路牌文字、仪表盘数字、水印",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    }
+  ],
+  "clips": [],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "6a2fae0e-9c1c-498c-80ca-8a0bebc0f718",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T19:27:53.185Z",
+      "finishedAt": "2026-12-26T19:29:11.350Z",
+      "durationMs": 78165
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "87528e75-9a24-40da-9bc6-03a3959dbe3a",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T19:27:55.262Z",
+      "finishedAt": "2026-12-26T19:29:07.369Z",
+      "durationMs": 72107
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "d51e27e5-a891-449e-9b36-89136a7459d1",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T19:28:09.240Z",
+      "finishedAt": "2026-12-26T19:29:17.351Z",
+      "durationMs": 68111
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch14_seg28-my4fvqp7",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-26T13:12:29.419Z",
+      "status": "pass",
+      "detail": "五节拍齐全（0-3/3-6/6-9/9-12/12-15）；按 ch_14.json 续拆；对白逐字正文；v3 按四问归属：只有心里话/念头为林晚内心独白，人物状态/动作/全知叙事为第三人称旁白；服装按定妆图；内心独白字幕（）、旁白字幕【】。"
+    },
+    {
+      "id": "prompts-ch14_seg28-my4fvr01",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-26T13:12:29.809Z",
+      "status": "pass",
+      "detail": "check-prompts 通过（v3）：五时间码 / 台词表 3 行（逐字对白 + 林晚第一人称内心独白 + 第三人称旁白 + 顾深消息）/ 共 66 字 ≤70 / 音效 / 负向词含背景音乐、配乐、BGM / 内心独白含更轻更内收 + 更重回音混响 / 独白（）与旁白【】字幕括号。"
+    },
+    {
+      "id": "units-ch14_seg28-my4fvr5h",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-26T13:12:30.005Z",
+      "status": "pass",
+      "detail": "3×5s（0-5/5-10/10-15）连续；v3 四类发声（spoken/inner/message/narration）入 prompt、subtitle 与 subtitleTimings（独白（）/旁白【】/对白消息无括号）；固定声线短语 + 内心独白或旁白声线原句 + 原文 + 音效；negativePrompt 含背景音乐、配乐、BGM；subtitleTimings 初排。"
+    },
+    {
+      "id": "v5-convert-ch14_seg28-my4szgy4",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-26T19:19:18.411Z",
+      "status": "pass",
+      "detail": "xl-flow-run migrate-v5：{\"narr\":3,\"inner\":0,\"spoken\":0,\"msg\":0,\"removedVoiceBlocks\":3,\"units\":[{\"unit\":\"u1\",\"narr\":1,\"inner\":0,\"spoken\":0,\"msg\":0,\"promptChanged\":true},{\"unit\":\"u2\",\"narr\":1,\"inner\":0,\"spoken\":0,\"msg\":0,\"promptChanged\":true},{\"unit\":\"u3\",\"narr\":1,\"inner\":0,\"spoken\":0,\"msg\":0,\"promptChanged\":true}]}"
+    },
+    {
+      "id": "firstframe-ch14_seg28-my4tk55p",
+      "gate": "xl-firstframe",
+      "at": "2026-12-26T19:35:22.909Z",
+      "status": "pass",
+      "detail": "首帧 3 张 accepted（u1:1344x756 u2:1344x756 u3:1344x756）：已看图检查脸部 / 服装 / 站位 / 光色 / 无字；frames[] 与 attempts[] 回填，unit frame_ready → xl-video-gate。"
+    },
+    {
+      "id": "flow-gate-ch14_seg28-my4tkjvy",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T19:35:41.998Z",
+      "status": "pass",
+      "detail": "xl-flow-run gate：3 unit 机械检查全过（价格/画幅/时长/首帧 accepted/refs/提示词-v5/negative/预算 0.003+3×0.0095=0.0315 ≤ hardCap 0.06）；模型已确认视觉项 → gate_pass。"
+    }
+  ],
+  "route": [
+    "xl-happywan",
+    "xl-clip-review",
+    "xl-stitch",
+    "xl-production-log",
+    "xl-verify-evolve"
+  ]
+}

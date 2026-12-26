@@ -1,0 +1,15 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.60,0:00:04.66,Default,,0,0,0,,{\fad(120,120)}风波平息后的日子，我的一切似乎恢复了正常。
+Dialogue: 0,0:00:06.02,0:00:09.90,Default,,0,0,0,,{\fad(120,120)}但我心里清楚，有什么东西不一样了。
+Dialogue: 0,0:00:10.58,0:00:14.78,Default,,0,0,0,,{\fad(120,120)}可那时的我还不知道，真相远比我想象的更复杂。

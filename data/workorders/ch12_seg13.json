@@ -1,0 +1,529 @@
+{
+  "schemaVersion": 1,
+  "id": "ch12_seg13",
+  "chapter": 12,
+  "segment": 13,
+  "title": "凌晨两点",
+  "createdAt": "2026-12-25T21:27:28.941Z",
+  "updatedAt": "2026-12-25T22:52:23.016Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_12.json",
+    "composeFile": "data/xl/ch12/seg13/compose.md",
+    "beatsFile": "data/xl/ch12/seg13/beats.md",
+    "promptsFile": "data/xl/ch12/seg13/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true,
+    "subtitleConvention": "v2"
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "全景（凌晨两点的办公区）→ 中景（林晚工位两台并排的电脑）",
+      "camera": "缓慢推近",
+      "action": "凌晨两点，星澜文化的办公区灯火通明；镜头缓缓推向林晚的工位，两台电脑并排摆在桌上，顾深和林晚并肩坐在电脑前。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "凌晨两点，我望向灯火通明的办公区。",
+          "kind": "inner"
+        },
+        {
+          "speaker": "林晚",
+          "text": "两台电脑并排摆在我面前。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "（凌晨两点，我望向灯火通明的办公区。）\n（两台电脑并排摆在我面前。）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（凌晨两点，我望向灯火通明的办公区。）",
+          "start": 0.02,
+          "end": 2.82
+        },
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（两台电脑并排摆在我面前。）",
+          "start": 3.12,
+          "end": 4.96
+        }
+      ],
+      "prompt": "星澜文化开放办公区，凌晨两点，办公区灯火通明，顶灯明亮，两台电脑并排摆在林晚工位桌上，落地窗外是深夜的广州，低饱和，35mm 胶片质感，浅景深，都市电影实拍。 全景（凌晨两点的办公区）→ 中景（林晚工位两台并排的电脑）。凌晨两点，星澜文化的办公区灯火通明；镜头缓缓推向林晚的工位，两台电脑并排摆在桌上，顾深和林晚并肩坐在电脑前。 人物外貌、服装、场景与光线保持首帧一致。一个连续镜头，缓慢推近，不切镜。画面无文字。 人物说话声：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚闭着嘴、不对口型，画外内心独白，比现场对白更轻、更内收，回音和空间混响明显更重：“凌晨两点，我望向灯火通明的办公区。” 林晚又默念：“两台电脑并排摆在我面前。” 音效：undefined。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、屏幕可读文字、时钟可读数字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，星澜文化开放办公区，凌晨两点，办公区灯火通明，顶灯明亮，两台电脑并排摆在林晚工位桌上，落地窗外是深夜的广州。全景：凌晨两点的星澜文化开放办公区灯火通明，一排排空工位亮着顶灯；画面深处，参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 与参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤） 并肩坐在摆着两台电脑的工位前。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、屏幕可读文字、时钟可读数字",
+      "refs": [
+        "lin_cf",
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch12/seg13/u1_f.png",
+      "clipPath": "assets/renders/ch12/seg13/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 2,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 0-3 → u1 前半：凌晨两点，办公区灯火通明（内心独白）；节拍 3-6 → u1 后半：两台电脑并排摆开。（subtitleTimings 为初排，出片后按实际出声校正）｜回炉 v2（第 1 次尝试 content_policy_violation，$0）：简化中性版 prompt——短场景句 + action + 合并声线描述（同角色只写一次声线，后接「又默念/说」）+ 原文 + 画外内心独白/闭着嘴不对口型/更轻更内收/更重回音混响 + 音效；首帧复用，台词/字幕/结构/预算不变。｜STT 校时：本地 faster-whisper small 词级时间戳对齐校正 subtitleTimings 起止。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "近景（顾深在键盘上新建文件，林晚坐在他旁边）",
+      "camera": "缓慢横移",
+      "action": "顾深坐在工作机前新建文件，手指在键盘上落下；林晚坐在他旁边，手里拿着速写本。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "顾深用工作机新建了文件，我在一旁看着。",
+          "kind": "inner"
+        },
+        {
+          "speaker": "林晚",
+          "text": "我坐在他旁边，手里拿着速写本。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "（顾深用工作机新建了文件，我在一旁看着。）\n（我坐在他旁边，手里拿着速写本。）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（顾深用工作机新建了文件，我在一旁看着。）",
+          "start": 5.3,
+          "end": 7.72
+        },
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（我坐在他旁边，手里拿着速写本。）",
+          "start": 7.82,
+          "end": 9.65
+        }
+      ],
+      "prompt": "星澜文化开放办公区，凌晨两点，办公区灯火通明，顶灯明亮，两台电脑并排摆在林晚工位桌上，落地窗外是深夜的广州，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤） 坐在工作机前，移动鼠标新建了一个空白文件，手指落在键盘上；28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在他旁边，手里拿着一本摊开的速写本。全片一个连续镜头，镜头缓慢横移，不切镜。电脑屏幕与速写本上的内容一律虚化，无任何可读文字。林晚全程嘴唇闭合、不对口型。 人物说话声：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚嘴唇闭合、不对口型，画外内心独白，比现场对白更轻、更内收，回音和空间混响明显更重：“顾深用工作机新建了文件，我在一旁看着。” 林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚嘴唇闭合、不对口型，画外内心独白，比现场对白更轻、更内收，回音和空间混响明显更重：“我坐在他旁边，手里拿着速写本。” 音效：鼠标点击的轻响、键盘的轻响、速写本纸张翻动的沙沙声、办公区底噪。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、屏幕可读文字、纸张可读文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，星澜文化开放办公区，凌晨两点，办公区灯火通明，顶灯明亮，两台电脑并排摆在林晚工位桌上，落地窗外是深夜的广州。近景：参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤） 坐在电脑前，右手握着鼠标，屏幕的光映在脸上；参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在他旁边，手里拿着一本摊开的速写本。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、屏幕可读文字、纸张可读文字",
+      "refs": [
+        "lin_cf",
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch12/seg13/u2_f.png",
+      "clipPath": "assets/renders/ch12/seg13/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 6-9 → u2 前半：「顾深用他的工作机新建了文件。」；节拍 9-12 → u2 后半：「我坐在他旁边，手里拿着速写本。」（subtitleTimings 为初排，出片后按实际出声校正）｜STT：本地 faster-whisper small 识别失准（漏句/幻觉），保留初排括号时间，未按错识别瞎改。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "特写（速写本上飞快移动的笔尖）→ 近景（林晚专注的侧脸）",
+      "camera": "缓慢上移",
+      "action": "林晚低着头，握着笔在速写本上飞快地画着记忆中的构图，笔尖沙沙作响；镜头缓缓上移，露出她专注的侧脸。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "我飞快地画着记忆中的构图。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "（我飞快地画着记忆中的构图。）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（我飞快地画着记忆中的构图。）",
+          "start": 10.02,
+          "end": 14.88
+        }
+      ],
+      "prompt": "星澜文化开放办公区，凌晨两点，办公区灯火通明，顶灯明亮，两台电脑并排摆在林晚工位桌上，落地窗外是深夜的广州，低饱和，35mm 胶片质感，浅景深，都市电影实拍。特写：28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 低头握着笔，在速写本上飞快地画着记忆中的构图，笔尖在纸面上沙沙移动；镜头缓缓上移，露出她专注的侧脸和微微蹙起的眉。全片一个连续镜头，镜头缓慢上移，不切镜。速写本上的线条虚化，无可读文字。她全程嘴唇闭合、不对口型。 人物说话声：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚嘴唇闭合、不对口型，画外内心独白，比现场对白更轻、更内收，回音和空间混响明显更重：“我飞快地画着记忆中的构图。” 音效：笔尖划过纸面的沙沙声、远处键盘的轻响、办公区安静的底噪。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、纸张可读文字、屏幕可读文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，星澜文化开放办公区，凌晨两点，办公区灯火通明，顶灯明亮，两台电脑并排摆在林晚工位桌上，落地窗外是深夜的广州。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 低头握着笔，在摊开的速写本上飞快地画着草图，笔尖落在纸面上；背景虚化，两台电脑的屏幕亮着。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、纸张可读文字、屏幕可读文字",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch12/seg13/u3_f.png",
+      "clipPath": "assets/renders/ch12/seg13/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 12-15 → u3：「我飞快地画着记忆中的构图。」林晚第一人称内心独白，画外音、嘴唇闭合。（subtitleTimings 为初排，出片后按实际出声校正）｜STT 校时：本地 faster-whisper small 词级时间戳对齐校正 subtitleTimings 起止。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch12/seg13/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "aaf939ff-2369-48ae-8d1c-551ed71d6c8e",
+      "status": "accepted",
+      "createdAt": "2026-12-25T21:31:33.241Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-053ce4e3",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s13-frame-u1",
+      "openTvRelativePath": "assets/images/s13-frame-u1-1-030238.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，星澜文化开放办公区，凌晨两点，办公区灯火通明，顶灯明亮，两台电脑并排摆在林晚工位桌上，落地窗外是深夜的广州。全景：凌晨两点的星澜文化开放办公区灯火通明，一排排空工位亮着顶灯；画面深处，参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 与参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤） 并肩坐在摆着两台电脑的工位前。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、屏幕可读文字、时钟可读数字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch12/seg13/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "cf8d1389-d213-42ce-b2c0-82b3e693c322",
+      "status": "accepted",
+      "createdAt": "2026-12-25T21:31:51.241Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-053ce4e3",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s13-frame-u2",
+      "openTvRelativePath": "assets/images/s13-frame-u2-1-7018b8.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，星澜文化开放办公区，凌晨两点，办公区灯火通明，顶灯明亮，两台电脑并排摆在林晚工位桌上，落地窗外是深夜的广州。近景：参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤） 坐在电脑前，右手握着鼠标，屏幕的光映在脸上；参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在他旁边，手里拿着一本摊开的速写本。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、屏幕可读文字、纸张可读文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch12/seg13/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "47d67dba-b29b-45ad-92c5-1516900e2d8d",
+      "status": "accepted",
+      "createdAt": "2026-12-25T21:31:55.213Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-053ce4e3",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s13-frame-u3",
+      "openTvRelativePath": "assets/images/s13-frame-u3-1-0ffceb.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，星澜文化开放办公区，凌晨两点，办公区灯火通明，顶灯明亮，两台电脑并排摆在林晚工位桌上，落地窗外是深夜的广州。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 低头握着笔，在摊开的速写本上飞快地画着草图，笔尖落在纸面上；背景虚化，两台电脑的屏幕亮着。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、纸张可读文字、屏幕可读文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch12/seg13/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "492bfa60-208b-401b-911b-f1f7656daaa7",
+      "status": "pass",
+      "createdAt": "2026-12-25T21:52:08.999Z",
+      "openTvProjectId": "proj-053ce4e3",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s13-video-u2",
+      "openTvRelativePath": "assets/videos/s13-video-u2-1-ead64b.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch12/seg13/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "2d4ea634-7aa9-48e8-af9e-60238ee2c48a",
+      "status": "pass",
+      "createdAt": "2026-12-25T21:53:45.114Z",
+      "openTvProjectId": "proj-053ce4e3",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s13-video-u3",
+      "openTvRelativePath": "assets/videos/s13-video-u3-1-5bf4c2.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    },
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch12/seg13/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "01bd7c5d-0451-424f-a57c-e5baf2ab3581",
+      "status": "pass",
+      "createdAt": "2026-12-25T22:23:55.236Z",
+      "openTvProjectId": "proj-053ce4e3",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s13-video-u1",
+      "openTvRelativePath": "assets/videos/s13-video-u1-1-9a7284.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "aaf939ff-2369-48ae-8d1c-551ed71d6c8e",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-25T21:31:33.241Z",
+      "finishedAt": "2026-12-25T21:32:17.310Z",
+      "durationMs": 44069
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "cf8d1389-d213-42ce-b2c0-82b3e693c322",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-25T21:31:51.241Z",
+      "finishedAt": "2026-12-25T21:32:29.311Z",
+      "durationMs": 38070
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "47d67dba-b29b-45ad-92c5-1516900e2d8d",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-25T21:31:55.213Z",
+      "finishedAt": "2026-12-25T21:32:35.266Z",
+      "durationMs": 40053
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "492bfa60-208b-401b-911b-f1f7656daaa7",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-25T21:52:08.999Z",
+      "finishedAt": "2026-12-25T21:57:07.337Z",
+      "durationMs": 298338
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "2d4ea634-7aa9-48e8-af9e-60238ee2c48a",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-25T21:53:45.114Z",
+      "finishedAt": "2026-12-25T21:56:59.324Z",
+      "durationMs": 194210
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "status": "failed",
+      "costUsd": 0,
+      "reason": "content_policy_violation",
+      "startedAt": "2026-12-25T21:52:02.983Z",
+      "finishedAt": "2026-12-25T21:54:07.127Z",
+      "durationMs": 124144
+    },
+    {
+      "id": "att-clip-u1-2",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 2,
+      "model": "opendesign:happywan-lite",
+      "jobId": "01bd7c5d-0451-424f-a57c-e5baf2ab3581",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-25T22:23:55.236Z",
+      "finishedAt": "2026-12-25T22:26:57.432Z",
+      "durationMs": 182196
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch12_seg13-my3i4gcp",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-25T21:27:28.969Z",
+      "status": "pass",
+      "detail": "五节拍齐全（0-3/3-6/6-9/9-12/12-15）；按 ch_12.json 续拆；对白逐字正文、非对白叙事改林晚第一人称内心独白（画外音）；服装按定妆图；v2 独白字幕括号。"
+    },
+    {
+      "id": "prompts-ch12_seg13-my3i4ggd",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-25T21:27:29.101Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 5 行（逐字正文对白 + 林晚第一人称内心独白）/ 共 68 字 ≤70 / 音效 / 负向词含背景音乐、配乐、BGM / 内心独白含更轻更内收 + 更重回音混响 / v2 独白字幕括号。"
+    },
+    {
+      "id": "units-ch12_seg13-my3i4gi3",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-25T21:27:29.163Z",
+      "status": "pass",
+      "detail": "3×5s（0-5/5-10/10-15）连续；台词/内心独白逐字入 prompt 与 subtitle（v2 独白字幕带全角括号）；固定声线短语 + 更轻更内收、更重回音混响的措辞 + 原文 + 音效；negativePrompt 含背景音乐、配乐、BGM；subtitleTimings 初排。"
+    },
+    {
+      "id": "firstframe-ch12_seg13-my3iqn3c",
+      "gate": "xl-firstframe",
+      "at": "2026-12-25T21:44:44.136Z",
+      "status": "pass",
+      "detail": "首帧 3 张 accepted（u1:1344x756 u2:1344x756 u3:1344x756）：已看图检查脸部 / 服装 / 站位 / 光色 / 无字；frames[] 与 attempts[] 回填，unit frame_ready → xl-video-gate。"
+    },
+    {
+      "id": "gate-u1-ch12_seg13-my3ir8bl",
+      "gate": "xl-video-gate",
+      "at": "2026-12-25T21:45:11.649Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch12/seg13/u1_f.png），参考图 lin_cf+gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；画外第一人称内心独白（固定声线 + 内心独白声线原句 + 原文，嘴唇闭合、不对口型；字幕带全角括号）；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "gate-u2-ch12_seg13-my3ir8bl",
+      "gate": "xl-video-gate",
+      "at": "2026-12-25T21:45:11.649Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch12/seg13/u2_f.png），参考图 lin_cf+gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；画外第一人称内心独白（固定声线 + 内心独白声线原句 + 原文，嘴唇闭合、不对口型；字幕带全角括号）；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "gate-u3-ch12_seg13-my3ir8bl",
+      "gate": "xl-video-gate",
+      "at": "2026-12-25T21:45:11.649Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch12/seg13/u3_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；画外第一人称内心独白（固定声线 + 内心独白声线原句 + 原文，嘴唇闭合、不对口型；字幕带全角括号）；negativePrompt 含背景音乐、配乐、BGM、不回压回音。"
+    },
+    {
+      "id": "units-ch12_seg13-u1-rework-my3k0rc5",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-25T22:20:35.813Z",
+      "status": "pass",
+      "detail": "u1 回炉改词 v2（第 1 次尝试 content_policy，$0）：简化中性版 prompt（短场景 + action + 合并声线描述），保留固定声线短语、逐字原文、画外内心独白 + 闭着嘴不对口型 + 更轻更内收 + 更重回音混响 + 音效；其他 unit 不动；预算不变。"
+    },
+    {
+      "id": "gate-u1-ch12_seg13-rework-my3k0rc5",
+      "gate": "xl-video-gate",
+      "at": "2026-12-25T22:20:35.813Z",
+      "status": "pass",
+      "detail": "u1 回炉改词 v2 后复闸：同一首帧、同一档 opendesign:happywan-lite 480p 5s $0.0095；attemptCount=1→同档第 2 次尝试；已花 $0.022 + $0.0095 ≤ hardCap $0.06；prompt v2 通过静态校验。"
+    },
+    {
+      "id": "clip-review-ch12_seg13-my3kix26",
+      "gate": "xl-clip-review",
+      "at": "2026-12-25T22:34:43.038Z",
+      "status": "pass",
+      "detail": "3/3 PASS：u1 5.042s 854x480 24/1 h264+aac/2ch；u2 5.042s 854x480 24/1 h264+aac/2ch；u3 5.042s 854x480 24/1 h264+aac/2ch；原带 AAC 保留；画面按抽帧接触表（2fps 10 格/单元）复核，字幕由 xl-stitch 后期烧。"
+    },
+    {
+      "id": "stitch-ch12_seg13-my3kjbri",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T22:35:02.094Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480 / 24/1 / h264 + aac 2ch 48000Hz（保留 HappyWan 原带音轨，不另配乐）；1849941 B；烧 5 条 ASS（v2 独白带全角括号）。"
+    },
+    {
+      "id": "stitch-audio-ch12_seg13-my3kjbri",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-25T22:35:02.094Z",
+      "status": "warn",
+      "detail": "audio-qc：u1 clip              -18.4        -5.8；u2 clip              -29.5       -10.9；u3 clip              -30.6       -11.5；final 15s            -22.9        -5.9；⚠ 成片 integrated -22.9 LUFS 不在建议 -18 ~ -14（偏小）；⚠ u1 → u2 响度差 11.1 LU > 3；结论：通过（警告 2 项）"
+    },
+    {
+      "id": "stitch-ch12_seg13-my3l10pl",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T22:48:47.577Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480 / 24/1 / h264 + aac 2ch 48000Hz（保留 HappyWan 原带音轨，不另配乐）；1845503 B；烧 5 条 ASS（v2 独白带全角括号）。"
+    },
+    {
+      "id": "stitch-audio-ch12_seg13-my3l10pl",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-25T22:48:47.577Z",
+      "status": "warn",
+      "detail": "audio-qc：u1 clip              -18.4        -5.8；u2 clip              -29.5       -10.9；u3 clip              -30.6       -11.5；final 15s            -22.9        -5.9；⚠ 成片 integrated -22.9 LUFS 不在建议 -18 ~ -14（偏小）；⚠ u1 → u2 响度差 11.1 LU > 3；结论：通过（警告 2 项）"
+    },
+    {
+      "id": "log-ch12_seg13-my3l3zke",
+      "gate": "xl-production-log",
+      "at": "2026-12-25T22:51:06.062Z",
+      "status": "pass",
+      "detail": "入账：frame $0.003 + video $0.0285 = $0.0315（= attempts 合计）；retries(视频 sum(max(0,attemptCount-1))) 1；失败尝试 1 次（已记 attempts）；ledger/PROGRESS/memory 已记；下一 xl-verify-evolve。"
+    },
+    {
+      "id": "verify-ch12_seg13-my3l5mwm",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-25T22:52:22.966Z",
+      "status": "pass",
+      "detail": "validate-workorder + verify-workorder 通过；3×5s→15.000s / 854×480 / 24fps / h264+AAC 48k stereo / 原带音轨保留；cost $0.0315 = attempts 合计；subtitleTimings ×5（v2 独白带全角括号）。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch12/ch12_seg13_15s.mp4",
+    "subtitlePath": "assets/renders/ch12/ch12_seg13_15s.ass",
+    "previewPath": "assets/renders/ch12/ch12_seg13_15s_preview.png",
+    "openTvProjectId": "proj-053ce4e3",
+    "openTvCanvasId": "canvas-1",
+    "openTvNodeId": "s13-final"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 24.6055,
+    "balanceAfterUsd": 23.9075,
+    "deltaUsd": 0.698,
+    "attemptsSumUsd": 0.694,
+    "matched": false,
+    "checkedAt": "2026-12-25T22:52:22.966Z",
+    "note": "余额为整批 22 段共用一个账号的读数（开工前 24.6055 → 全批完成后）；批量共享同一余额差，无法逐段归因；单段内 attempts 合计 = costUsd。"
+  }
+}

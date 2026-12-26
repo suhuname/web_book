@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "always": [
+    "只用 HappyWan Lite `opendesign:happywan-lite` 480P × 5 秒（$0.0095/条，15 秒 3 条 $0.0285）；不静默升级；同条最多重试 2 次（总尝试 ≤3）。",
+    "花钱前必过 xl-video-gate；未绿不花钱；不超 hardCapUsd；实际花费写 costUsd。",
+    "声音 = 人物说话声（现场对白 + 内心独白）+ 音效；不写 BGM；negative 含「背景音乐、配乐、BGM」；不压「回音／混响／回声」；不 -an，保留 HappyWan 原带 AAC 音轨。",
+    "workorder 是唯一事实源：改前重读磁盘当前版本、改后刷新 updatedAt；route 非空时 next 只能 [route[0]]，用 route-step.mjs 推进。"
+  ],
+  "convention": {
+    "v5": [
+      "v5 字幕：内心独白（…）念；旁白【…】只上字幕、不念——prompt 不得含旁白原文或「旁白/叙述者」声线句，旁白不进 delivery/voiceCast/验声。",
+      "v5 手机消息 kind:\"message\" 只上字幕、不念：字幕「发送者：原文」（全角冒号）；prompt 不得含消息原文或朗读句；消息不进 delivery/验声。",
+      "对白逐字进 prompt + 固定声线原句；独白第一人称、画外、闭唇不对口型；括号只进 subtitle/subtitleTimings/ASS，不进 dialogues[].text 与 prompt 引号原文。",
+      "旁白 vs 独白四问：是心里话吗？谁的视角？此刻知道吗？已发生还是全知？人物当前状态／神态／生理反应／动作描写也是旁白。"
+    ],
+    "v4": [
+      "v4（旧单）：手机消息只上字幕、不念（字幕「发送者：原文」）；旁白仍按旧规画外念出；旧单不回改。",
+      "对白逐字进 prompt + 固定声线原句；内心独白第一人称、画外、闭唇不对口型，字幕（…）；括号不进 dialogues[].text。"
+    ],
+    "v3": [
+      "v3（旧单）：旁白与内心独白都念，旁白用独立「旁白声线」；旧单不回改，不要套 v5 的旁白只上字幕。",
+      "对白逐字进 prompt + 固定声线原句；内心独白字幕（…）；旧单按自身约定验。"
+    ],
+    "v2": [
+      "v2（旧单）：内心独白字幕（…）念；手机消息按旧规念出；旧单不回改，不要套 v5。"
+    ],
+    "default": [
+      "无 subtitleConvention 的旧单：按 workorder 自身约定 + 相邻技能旧规判，不要套 v5 强检，不回改旧片。"
+    ]
+  },
+  "stage": {
+    "init": [
+      "下一步：xl-skill-compose 排 route；无 route 时按 next 加载 xl-storyboard-beats。"
+    ],
+    "beats": [
+      "下一步 xl-storyboard-prompts：写 data/xl/ch<N>/seg<SS>/prompts.md 并过 check-prompts。"
+    ],
+    "prompts": [
+      "下一步 xl-skill-compose（排 route）→ xl-unit-plan：拆 3×5 秒 unit，把 prompt / 字幕 / dialogues 写进 workorder。"
+    ],
+    "units": [
+      "下一步 xl-firstframe：每 unit 生成首帧 → accepted → frame_ready；然后 xl-video-gate。"
+    ],
+    "voice": [
+      "下一步 xl-firstframe：每 unit 生成首帧 → accepted → frame_ready；然后 xl-video-gate。"
+    ],
+    "ambience": [
+      "下一步 xl-firstframe：每 unit 生成首帧 → accepted → frame_ready；然后 xl-video-gate。"
+    ],
+    "bridges": [
+      "下一步 xl-firstframe：每 unit 生成首帧 → accepted → frame_ready；然后 xl-video-gate。"
+    ],
+    "frames": [
+      "gate：逐条核价格档 / 3×5 秒 / accepted 首帧 / 素材锁 / 提示词声音 / 预算 / unit frame_ready；全部 PASS 才 gate_pass，否则写 checks 回 owner。"
+    ],
+    "gate": [
+      "happywan：只跑 gate_pass 的 unit（HappyWan Lite 480p 5s）；成功后 clips[] + unit generated，stage=clips → xl-clip-review；失败 attemptCount+1、回 frames 复闸、不换档。"
+    ],
+    "clips": [
+      "clip-review：逐条验人物 / 动作 / 时长 / 可用性；pass 才 stitch；reject 写归因回 firstframe / unit-plan。"
+    ],
+    "review": [
+      "stitch：3×5s → 15.000s / 854×480 / 24fps / h264 + AAC 48k 立体声；按 subtitleTimings 烧 ASS；长字幕只在 ASS 显示层 \\N 换行。"
+    ],
+    "stitched": [
+      "下一步 xl-production-log → xl-verify-evolve：记账、对账、validate + verify 都过才 stage=verified。"
+    ],
+    "logged": [
+      "下一步 xl-verify-evolve：validate-workorder → verify-workorder 都过，肉眼复核关键产物。"
+    ],
+    "verified": [
+      "已完成：route=[]、next=[]；只读回报，不要重做已完成阶段。"
+    ],
+    "blocked": [
+      "blocked：next=[]；读 blockedReason，先解决阻塞或停手报预算，不要自行花钱。"
+    ]
+  }
+}

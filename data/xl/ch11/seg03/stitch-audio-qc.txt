@@ -1,0 +1,12 @@
+== audio-qc: ch11_seg03 ==
+  文件                 I(LUFS)   真峰值(dBFS)
+  u1 clip              -18.5        -6.3
+  u2 clip              -22.1        -3.6
+  u3 clip              -18.4        -7.4
+  final 15s            -18.7        -3.6
+  ⚠ 成片 integrated -18.7 LUFS 不在建议 -18 ~ -14（偏小）
+  ⚠ u1 → u2 响度差 3.6 LU > 3
+  ⚠ u2 → u3 响度差 3.7 LU > 3
+
+结论：通过（警告 3 项）
+  把结果写进 workorder.checks[]（gate="xl-stitch-audio"）：pass → 无 fail 且无 warn；warn → status="warn"；fail → 不写 stitched。

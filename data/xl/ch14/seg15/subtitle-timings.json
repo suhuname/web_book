@@ -1,0 +1,44 @@
+[
+  {
+    "speaker": "旁白",
+    "text": "【顾深今天没穿西装，只穿深色衬衫，领口微微敞着。】",
+    "start": 0.3,
+    "end": 4.75
+  },
+  {
+    "speaker": "旁白",
+    "text": "【顾深看起来比白天在办公室松弛了许多。】",
+    "start": 5.3,
+    "end": 8.64
+  },
+  {
+    "speaker": "林晚",
+    "text": "今天不加班？",
+    "start": 6,
+    "end": 7.88,
+    "placement": "raised",
+    "style": "Elevated"
+  },
+  {
+    "speaker": "顾深",
+    "text": "今天不加。",
+    "start": 10.66,
+    "end": 11.42,
+    "placement": "raised",
+    "style": "Elevated"
+  },
+  {
+    "speaker": "顾深",
+    "text": "今晚的广州，我想带你去看看。",
+    "start": 12.02,
+    "end": 14.34,
+    "placement": "raised",
+    "style": "Elevated"
+  },
+  {
+    "speaker": "旁白",
+    "text": "【顾深低头看着林晚，眼里有光。】",
+    "start": 12.91,
+    "end": 14.72
+  }
+]

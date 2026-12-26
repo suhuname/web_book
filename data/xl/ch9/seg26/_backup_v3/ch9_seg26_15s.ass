@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.20,0:00:04.81,Default,,0,0,0,,{\fad(120,120)}沈瑶打断我，语气还是硬邦邦的。
+Dialogue: 0,0:00:05.35,0:00:08.31,Default,,0,0,0,,{\fad(120,120)}但我听得出，那声音里多了一点温度，
+Dialogue: 0,0:00:10.35,0:00:13.09,Default,,0,0,0,,{\fad(120,120)}你的设计确实不错。我不说假话。
+Dialogue: 0,0:00:13.27,0:00:14.75,Default,,0,0,0,,{\fad(120,120)}我看着她转身走了。

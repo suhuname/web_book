@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.64,Default,,0,0,0,,{\fad(120,120)}散会后，我的桌上多了一杯还热着的拿铁。
+Dialogue: 0,0:00:02.74,0:00:04.65,Default,,0,0,0,,{\fad(120,120)}我看到便利贴上写了两个字：加油。
+Dialogue: 0,0:00:05.30,0:00:07.69,Default,,0,0,0,,{\fad(120,120)}我认出那是顾深的字迹，干净利落。
+Dialogue: 0,0:00:07.79,0:00:09.65,Default,,0,0,0,,{\fad(120,120)}我看着那两个字，站了很久。
+Dialogue: 0,0:00:10.30,0:00:14.75,Default,,0,0,0,,{\fad(120,120)}我喝了一口，和每天早上那杯一样。

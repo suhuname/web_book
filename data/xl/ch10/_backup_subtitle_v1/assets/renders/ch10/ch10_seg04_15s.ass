@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:04.75,Default,,0,0,0,,{\fad(120,120)}那个女孩，是我自己。我盯着那张照片，看了很久。
+Dialogue: 0,0:00:05.30,0:00:09.75,Default,,0,0,0,,{\fad(120,120)}久到顾深意识到了什么，猛地弯下腰，从我手里夺走了手机。
+Dialogue: 0,0:00:10.30,0:00:10.90,Default,,0,0,0,,{\fad(120,120)}——别看。
+Dialogue: 0,0:00:11.00,0:00:14.85,Default,,0,0,0,,{\fad(120,120)}他的声音里有一丝慌乱，是我从未在他身上见过的情绪。

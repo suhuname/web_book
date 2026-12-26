@@ -1,0 +1,707 @@
+{
+  "schemaVersion": 1,
+  "id": "ch8_seg01",
+  "chapter": 8,
+  "segment": 1,
+  "title": "余温",
+  "createdAt": "2026-12-24T19:07:39.738Z",
+  "updatedAt": "2026-12-25T19:01:46.533Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_8.json",
+    "composeFile": "data/xl/ch8/seg01/compose.md",
+    "beatsFile": "data/xl/ch8/seg01/beats.md",
+    "promptsFile": "data/xl/ch8/seg01/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.06,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "中景（林晚，客厅冰箱前）",
+      "camera": "固定",
+      "action": "林晚蹲在打开的冰箱前，把过期食物一件件放进垃圾袋；动作心不在焉，忽然停住，眼神发怔。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "团建回来的那个周末，我过得有些心不在焉。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "（团建回来的那个周末，我过得有些心不在焉。）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（团建回来的那个周末，我过得有些心不在焉。）",
+          "start": 0.54,
+          "end": 4.16
+        }
+      ],
+      "prompt": "林晚出租屋的客厅，周末白天，柔和的日光从窗帘缝里透进来，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景：林晚（28 岁，清瘦鹅蛋脸，中长黑发自然披散，白色纯棉圆领短袖 T 恤，浅米色宽松棉质家居长裤）蹲在打开的冰箱前，把过期的食物一件一件拿出来，放进脚边的垃圾袋；她的动作慢了下来，忽然停住，眼神发怔，像在想什么心事。她的双唇从始至终紧紧合拢，牙齿不外露，不张嘴，不做任何说话口型，嘴唇保持静止。全片一个连续镜头，镜头固定，不切镜。画外音（林晚的内心独白，不是开口说话，她全程闭嘴）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚画外内心独白，嘴唇始终闭合不动、完全不对口型：“团建回来的那个周末，我过得有些心不在焉。” 音效：冰箱压缩机的低鸣、塑料袋的窸窣声、食物包装轻碰的细响。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“团建回来的那个周末，我过得有些心不在焉。” 音效：安静的办公区底噪、键盘轻敲、轻微的呼吸声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。林晚出租屋的客厅，周末白天，柔和日光从窗帘缝里透进来。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发自然披散，白色纯棉圆领短袖 T 恤，浅米色宽松棉质家居长裤）蹲在打开的冰箱前，手里拿着一盒过期的食物，正往脚边的垃圾袋里放，神情有些心不在焉；身后是简单的客厅与沙发。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_home"
+      ],
+      "framePath": "assets/keyframes/ch8/seg01/u1_f.png",
+      "clipPath": "assets/renders/ch8/seg01/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 2,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 开场 0-4 秒（周末、做家务心不在焉）+ 冰箱过期食物。 v2 返工（2026-12-25 晚）：旁白改林晚第一人称内心独白并画外念出；首帧复用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户：第八章第一个片段旁白改人物独白，字幕同步替换（旧段按新规试做 v2）。",
+        "fix": "4 条第三人称旁白改林晚第一人称内心独白 kind=inner（画外音、林晚固定声线、嘴唇闭合不对口型）；「别想了。」保留林晚现场对白逐字；补音效；negative 压背景音乐、配乐、BGM；u1/u2 加闭唇口型负向（u3 有现场对白，不加口型负向，改在正面写「说完别想了后闭唇」）。"
+      },
+      "frameReuse": {
+        "from": "v1",
+        "reason": "画面/首帧不变，复用 v1 首帧（u_f.png / frames[] accepted），未重做首帧、未花首帧费。"
+      }
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "中景（回忆，白水寨观景台）",
+      "camera": "固定，极缓慢推近",
+      "action": "回忆：白水寨的山风中，顾深的手臂环在林晚腰间，她轻轻靠在他怀里；逆光、水汽、柔焦。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "那个拥抱的画面总会不自觉地浮现在我脑海里",
+          "kind": "inner"
+        },
+        {
+          "speaker": "林晚",
+          "text": "白水寨的山风中，顾深的手臂环在我腰间",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "（那个拥抱的画面总会不自觉地浮现在我脑海里）\n（白水寨的山风中，顾深的手臂环在我腰间）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（那个拥抱的画面总会不自觉地浮现在我脑海里）",
+          "start": 4.9,
+          "end": 7.46
+        },
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（白水寨的山风中，顾深的手臂环在我腰间）",
+          "start": 7.46,
+          "end": 10.04
+        }
+      ],
+      "prompt": "增城白水寨观景台，白天，逆光，水汽，低饱和偏青，带柔焦和轻微过曝的回忆质感，35mm 胶片质感，浅景深，都市电影实拍。中景：山风吹动林晚的高马尾，顾深站在她身后，一只手臂稳稳环在她的腰间，把她护在怀里；林晚轻轻靠在他的胸口，闭了闭眼。顾深（30 岁，轮廓分明，深灰色棒球帽，深灰色长袖运动上衣）低头看着她，帽檐下神情柔和；林晚（28 岁，清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤）。她的双唇从始至终紧紧合拢，牙齿不外露，不张嘴，不做任何说话口型，嘴唇保持静止。逆光给两人的轮廓镀上一层金边，水汽在光里浮动，画面带着回忆的柔焦与轻微过曝。全片一个连续镜头，镜头极缓慢推近，不切镜。画外音（林晚的内心独白，不是开口说话，她全程闭嘴）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚画外内心独白，嘴唇始终闭合不动、完全不对口型：“那个拥抱的画面总会不自觉地浮现在我脑海里” 半拍之后，林晚画外内心独白，嘴唇始终闭合不动、完全不对口型：“白水寨的山风中，顾深的手臂环在我腰间” 音效：白水寨的山风掠过树叶的沙沙声、水汽间隐约的流水声、衣料轻蹭的细响。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“那个拥抱的画面总会不自觉地浮现在我脑海里” 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“白水寨的山风中，顾深的手臂环在我腰间” 音效：安静的办公区底噪、键盘轻敲、轻微的呼吸声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和偏青，带柔焦和轻微过曝的回忆质感。增城白水寨观景台，白天，逆光，水汽。中景：参考图1的 30 岁顾深（深灰色棒球帽，深灰色长袖运动上衣）站在身后，一只手臂稳稳环在参考图2的 28 岁林晚（高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤）的腰间；林晚轻轻靠在他怀里，闭着眼。逆光给轮廓镀上金边。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "gu_sport",
+        "lin_sport"
+      ],
+      "framePath": "assets/keyframes/ch8/seg01/u2_f.png",
+      "clipPath": "assets/renders/ch8/seg01/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 2,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 2 单元：回忆 ch7 观景台拥抱（顾深运动装、林晚运动装），柔焦过曝的回忆质感。 v2 返工（2026-12-25 晚）：旁白改林晚第一人称内心独白并画外念出；首帧复用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户：第八章第一个片段旁白改人物独白，字幕同步替换（旧段按新规试做 v2）。",
+        "fix": "4 条第三人称旁白改林晚第一人称内心独白 kind=inner（画外音、林晚固定声线、嘴唇闭合不对口型）；「别想了。」保留林晚现场对白逐字；补音效；negative 压背景音乐、配乐、BGM；u1/u2 加闭唇口型负向（u3 有现场对白，不加口型负向，改在正面写「说完别想了后闭唇」）。"
+      },
+      "frameReuse": {
+        "from": "v1",
+        "reason": "画面/首帧不变，复用 v1 首帧（u_f.png / frames[] accepted），未重做首帧、未花首帧费。"
+      }
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（林晚，沙发）",
+      "camera": "固定",
+      "action": "林晚坐在沙发上，猛地甩了甩头，把脸埋进沙发靠垫里，闷闷地说“别想了”；片刻后微微抬起脸，心跳不听话。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "别想了。",
+          "kind": "spoken"
+        },
+        {
+          "speaker": "林晚",
+          "text": "但我的心跳不听话。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "别想了。\n（但我的心跳不听话。）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚",
+          "text": "别想了。",
+          "start": 11.8,
+          "end": 12.88
+        },
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（但我的心跳不听话。）",
+          "start": 13.42,
+          "end": 14.9
+        }
+      ],
+      "prompt": "林晚出租屋的客厅，周末白天，柔和的日光从窗帘缝里透进来，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：林晚（28 岁，清瘦鹅蛋脸，中长黑发自然披散，白色纯棉圆领短袖 T 恤，浅米色宽松棉质家居长裤）坐在沙发上，猛地甩了甩头，像要把脑子里的画面甩掉，随后整个人往旁边一倒，把脸深深埋进柔软的沙发靠垫里，一只手轻轻按在胸口。林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。她的脸埋在靠垫里，声音闷闷地开口说：“别想了。” 说完她把脸更深地埋进靠垫，双唇闭合、不再开口，嘴唇保持静止。片刻安静后，林晚画外内心独白（画外音，不是开口说话，嘴唇始终闭合不动、完全不对口型）：“但我的心跳不听话。” 全片一个连续镜头，镜头固定，不切镜。音效：沙发靠垫被压下的闷响、布料摩擦的细响、窗外隐约的城市底噪、安静的呼吸声。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“但我的心跳不听话。” 音效：安静的办公区底噪、键盘轻敲、轻微的呼吸声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。林晚出租屋的客厅，周末白天，柔和日光。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发自然披散，白色纯棉圆领短袖 T 恤，浅米色宽松棉质家居长裤）坐在沙发上，双手抱着一个柔软的靠垫，正要把脸埋进去，脸上带着一点懊恼和害羞；沙发、窗帘和午后的日光虚化在背景。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_home"
+      ],
+      "framePath": "assets/keyframes/ch8/seg01/u3_f.png",
+      "clipPath": "assets/renders/ch8/seg01/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 2,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 3 单元：甩头、把脸埋进靠垫、“别想了。”、但心跳不听话。 v2 返工（2026-12-25 晚）：旁白改林晚第一人称内心独白并画外念出；首帧复用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户：第八章第一个片段旁白改人物独白，字幕同步替换（旧段按新规试做 v2）。",
+        "fix": "4 条第三人称旁白改林晚第一人称内心独白 kind=inner（画外音、林晚固定声线、嘴唇闭合不对口型）；「别想了。」保留林晚现场对白逐字；补音效；negative 压背景音乐、配乐、BGM；u1/u2 加闭唇口型负向（u3 有现场对白，不加口型负向，改在正面写「说完别想了后闭唇」）。"
+      },
+      "frameReuse": {
+        "from": "v1",
+        "reason": "画面/首帧不变，复用 v1 首帧（u_f.png / frames[] accepted），未重做首帧、未花首帧费。"
+      }
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch8/seg01/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "40699003-6bba-438b-8824-276c99e94bb4",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:21:16.570Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-406a62.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_居家.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。林晚出租屋的客厅，周末白天，柔和日光从窗帘缝里透进来。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发自然披散，白色纯棉圆领短袖 T 恤，浅米色宽松棉质家居长裤）蹲在打开的冰箱前，手里拿着一盒过期的食物，正往脚边的垃圾袋里放，神情有些心不在焉；身后是简单的客厅与沙发。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch8/seg01/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "72cd61d2-ef8e-46e1-b855-272272de4b19",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:21:26.600Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-5984a7.jpg",
+      "referenceImages": [
+        "assets/role/顾深_全身_运动.png",
+        "assets/role/林晚_全身_运动.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和偏青，带柔焦和轻微过曝的回忆质感。增城白水寨观景台，白天，逆光，水汽。中景：参考图1的 30 岁顾深（深灰色棒球帽，深灰色长袖运动上衣）站在身后，一只手臂稳稳环在参考图2的 28 岁林晚（高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤）的腰间；林晚轻轻靠在他怀里，闭着眼。逆光给轮廓镀上金边。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch8/seg01/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "8e025816-ab36-4a0c-bb9e-470617b1499d",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:21:30.582Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-3785c5.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_居家.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。林晚出租屋的客厅，周末白天，柔和日光。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发自然披散，白色纯棉圆领短袖 T 恤，浅米色宽松棉质家居长裤）坐在沙发上，双手抱着一个柔软的靠垫，正要把脸埋进去，脸上带着一点懊恼和害羞；沙发、窗帘和午后的日光虚化在背景。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch8/seg01/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "4c2ab3a4-102d-4e26-afd7-aa276512a75f",
+      "status": "superseded",
+      "createdAt": "2026-12-24T19:54:18.422Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-e9dee7.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1",
+      "note": "v1 第三人称旁白字幕版（无内心独白声音），已由 v2 内心独白版替代；文件留档 raw/u{1,2,3}.v1.mp4。"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch8/seg01/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "ce5f3000-4a49-4d63-895e-31decf34bae5",
+      "status": "superseded",
+      "createdAt": "2026-12-24T19:54:22.427Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-99ac15.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1",
+      "note": "v1 第三人称旁白字幕版（无内心独白声音），已由 v2 内心独白版替代；文件留档 raw/u{1,2,3}.v1.mp4。"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch8/seg01/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "db9ebb85-4dcf-42eb-8c18-c71f0764de81",
+      "status": "superseded",
+      "createdAt": "2026-12-24T19:54:54.449Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-5a31b4.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1",
+      "note": "v1 第三人称旁白字幕版（无内心独白声音），已由 v2 内心独白版替代；文件留档 raw/u{1,2,3}.v1.mp4。"
+    },
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch8/seg01/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "7f902c5e-329f-4fa6-8d5a-a898bc964531",
+      "status": "pass",
+      "createdAt": "2026-12-25T12:40:45.968Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-0a4995.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1",
+      "note": "v2 内心独白重制版（take #2，activeTakeIndex 1）；v1 留档 raw/u1.v1.mp4。"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch8/seg01/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "e2efd49a-8064-438e-b747-f407ca4483f6",
+      "status": "pass",
+      "createdAt": "2026-12-25T12:48:47.041Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-753181.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1",
+      "note": "v2 内心独白重制版（take #2，activeTakeIndex 1）；v1 留档 raw/u2.v1.mp4。"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch8/seg01/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "2ce02adc-45d2-4fe1-a2c9-9445f9bdf891",
+      "status": "pass",
+      "createdAt": "2026-12-25T12:49:05.514Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-c4476b.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1",
+      "note": "v2 内心独白重制版（take #2，activeTakeIndex 1）；v1 留档 raw/u3.v1.mp4。"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "40699003-6bba-438b-8824-276c99e94bb4",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:21:16.570Z",
+      "finishedAt": "2026-12-24T19:21:50.611Z",
+      "durationMs": 34041
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "72cd61d2-ef8e-46e1-b855-272272de4b19",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:21:26.600Z",
+      "finishedAt": "2026-12-24T19:22:52.705Z",
+      "durationMs": 86105
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "8e025816-ab36-4a0c-bb9e-470617b1499d",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:21:30.582Z",
+      "finishedAt": "2026-12-24T19:21:54.615Z",
+      "durationMs": 24033
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "4c2ab3a4-102d-4e26-afd7-aa276512a75f",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:54:18.422Z",
+      "finishedAt": "2026-12-24T19:58:34.710Z",
+      "durationMs": 256288,
+      "reason": "林晚蹲在打开的冰箱前把过期食物装进垃圾袋，心不在焉；居家披发造型与光色稳定。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "ce5f3000-4a49-4d63-895e-31decf34bae5",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:54:22.427Z",
+      "finishedAt": "2026-12-24T19:59:28.769Z",
+      "durationMs": 306342,
+      "reason": "回忆画面：白水寨逆光水汽中顾深从身后环住林晚的腰，她靠在他怀里，柔焦过曝质感成立。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "db9ebb85-4dcf-42eb-8c18-c71f0764de81",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:54:54.449Z",
+      "finishedAt": "2026-12-24T19:59:12.754Z",
+      "durationMs": 258305,
+      "reason": "她抱靠垫把脸埋进去，随后滑倒在沙发上；情绪从懊恼转为羞赧，动作到位。"
+    },
+    {
+      "id": "att-clip-u1-v2-infra-fail-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "abd04a7a-2902-488a-8d58-6d87d3deb039",
+      "status": "failed",
+      "costUsd": 0,
+      "startedAt": "2026-12-25T12:29:07.119Z",
+      "finishedAt": "2026-12-25T12:29:20.309Z",
+      "durationMs": 13190,
+      "reason": "v2 试跑被 OpenDesign 拒绝：429 tier_limit_exceeded「This workspace plan does not include this model. No charge.」；未扣费、未产生 take，不计内容重试上限。"
+    },
+    {
+      "id": "att-clip-u2-v2-infra-fail-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "41486f37-744d-434d-bab7-c94835a8f7d8",
+      "status": "failed",
+      "costUsd": 0,
+      "startedAt": "2026-12-25T12:29:06.891Z",
+      "finishedAt": "2026-12-25T12:29:22.366Z",
+      "durationMs": 15475,
+      "reason": "v2 试跑被 OpenDesign 拒绝：429 tier_limit_exceeded「This workspace plan does not include this model. No charge.」；未扣费、未产生 take，不计内容重试上限。"
+    },
+    {
+      "id": "att-clip-u3-v2-infra-fail-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "3be6596e-c37c-4bec-8dae-b09aad14b79d",
+      "status": "failed",
+      "costUsd": 0,
+      "startedAt": "2026-12-25T12:29:08.488Z",
+      "finishedAt": "2026-12-25T12:29:20.280Z",
+      "durationMs": 11792,
+      "reason": "v2 试跑被 OpenDesign 拒绝：429 tier_limit_exceeded「This workspace plan does not include this model. No charge.」；未扣费、未产生 take，不计内容重试上限。"
+    },
+    {
+      "id": "att-clip-u1-2",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 2,
+      "model": "opendesign:happywan-lite",
+      "jobId": "7f902c5e-329f-4fa6-8d5a-a898bc964531",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-25T12:40:45.968Z",
+      "finishedAt": "2026-12-25T12:43:32.211Z",
+      "durationMs": 166242,
+      "reason": "v2 PASS：林晚第一人称内心独白画外音（STT 命中）；自然唇动无随语音同步（warn），动作/脸/服装沿用 v1；时长 5.042s。"
+    },
+    {
+      "id": "att-clip-u2-2",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 2,
+      "model": "opendesign:happywan-lite",
+      "jobId": "e2efd49a-8064-438e-b747-f407ca4483f6",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-25T12:48:47.041Z",
+      "finishedAt": "2026-12-25T12:49:05.504Z",
+      "durationMs": 18462,
+      "reason": "v2 PASS：林晚第一人称内心独白画外音（STT 命中）；自然唇动无随语音同步（warn），动作/脸/服装沿用 v1；时长 5.042s。"
+    },
+    {
+      "id": "att-clip-u3-2",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 2,
+      "model": "opendesign:happywan-lite",
+      "jobId": "2ce02adc-45d2-4fe1-a2c9-9445f9bdf891",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-25T12:49:05.514Z",
+      "finishedAt": "2026-12-25T12:52:11.883Z",
+      "durationMs": 186369,
+      "reason": "v2 PASS：林晚第一人称内心独白画外音（STT 命中）；自然唇动无随语音同步（warn），动作/脸/服装沿用 v1；时长 5.042s。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch8_seg01-my1xosj4",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T19:07:39.760Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_8.json；服装按定妆图；按 ch_8.json 新拆。"
+    },
+    {
+      "id": "prompts-ch8_seg01-my1xosj4",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T19:07:39.760Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 5 行逐字命中 ch_8.json / 台词 64 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch8_seg01-my1yno12",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:46.886Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg01/u1_f.png），参考图 lin_home；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u2-ch8_seg01-my1yno12",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:46.886Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg01/u2_f.png），参考图 gu_sport+lin_sport；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u3-ch8_seg01-my1yno12",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:46.886Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg01/u3_f.png），参考图 lin_home；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "clip-review-ch8_seg01-my1zswie",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T20:06:50.773Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch8_seg01-my1zsze7",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T20:06:54.511Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac；1968849 B；烧 5 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch8_seg01-my1zt71m",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T20:07:04.426Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch8_seg01 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-005-batch-ch7-06-18-ch8.md。"
+    },
+    {
+      "id": "verify-ch8_seg01-my1zt7bi",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T20:07:04.781Z",
+      "status": "pass",
+      "detail": "validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264+aac / cost $0.0315 / attempts 6）；余额滚动差一致；无技能改动。"
+    },
+    {
+      "id": "prompts-rework-ch8_seg01-my2yv159",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-25T12:28:16.653Z",
+      "status": "pass",
+      "detail": "v2 旁白改内心独白：4 条第三人称旁白 → 林晚第一人称内心独白（kind=inner，画外音）；「别想了。」保持现场对白逐字正文；字幕同步改 5 条；补音效、negative 压「背景音乐、配乐、BGM」；check-prompts.mjs 通过。"
+    },
+    {
+      "id": "unitplan-rework-ch8_seg01-my2yvddd",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-25T12:28:32.497Z",
+      "status": "pass",
+      "detail": "v2 单元结构不变（3×5s：0-5 / 5-10 / 10-15）；u1 1 条林晚内心独白；u2 2 条林晚内心独白；u3 林晚现场对白「别想了。」逐字 + 1 条林晚内心独白「但我的心跳不听话。」；4 条独白均为 kind=inner、进 prompt/subtitle；prompt 加音效、negative 压配乐；u1/u2 加闭唇口型负向、u3 在正面约束说完后闭唇；首帧 / 单元结构 / 预算不变。"
+    },
+    {
+      "id": "gate-rework-ch8_seg01-my2yvmag",
+      "gate": "xl-video-gate",
+      "at": "2026-12-25T12:28:44.056Z",
+      "status": "pass",
+      "detail": "v2 复闸（第 2 次尝试 / 3 条全量重跑，attemptCount 1→2）：首帧沿用 v1 accepted 3 张 1344×756 16:9（未重做、未花首帧费）；prompt 逐条含林晚第一人称内心独白原文 + 固定声线短语 + 画外音 + 嘴唇闭合不对口型 + 音效；negative 含「背景音乐、配乐、BGM」且不含「旁白」，u1/u2 加口型负向；opendesign:happywan-lite 480p 16:9 5s $0.0095×3 = $0.0285；已花 $0.0315 + $0.0285 = $0.06 ≤ hardCapUsd $0.06（正好用满）；subtitle-only 不设 generateAudio；u3 现场对白「别想了。」逐字正文保留。"
+    },
+    {
+      "id": "clip-review-rework-ch8_seg01-my30d344",
+      "gate": "xl-clip-review",
+      "at": "2026-12-25T13:10:18.627Z",
+      "status": "pass",
+      "detail": "v2 3/3 PASS（2 warn：u1 1.21–1.88s、u3 3.54–4.84s 唇部有自然张合；但开口时点不与语音起止/能量峰同步、v1 无独白时也有同量级张合 → 判为表情不是对口型）。三 clip 854×480 5.042s h264+aac；STT small 逐字命中：u1「团建回来的那个周末／我过得有些心不在焉」0.48–4.06；u2「那个拥抱的画面总会不自觉地浮现在我脑海里」0.00–2.36（听成 的/地 同音）＋「白水寨的山风中，顾深的手臂环在我腰间」2.64–4.98（初听 顾身/还在，用含原句 initial_prompt 复听为 顾深/环在，同音近音）；u3「别想了」1.44–2.58＋「但我的心跳不听话。」3.54–4.84（同句连读）。subtitleTimings 按 STT+RMS 重定：0.60–4.20 / 5.00–7.42 / 7.60–9.96 / 11.40–12.64 / 13.48–14.88。音色：三 clip 均为清透偏轻的年轻女声（林晚固定声线软约束），无 BGM。首帧/画面沿用 v1 首帧（未重做）。"
+    },
+    {
+      "id": "stitch-rework-ch8_seg01-my30dxqv",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T13:10:58.327Z",
+      "status": "pass",
+      "detail": "v2 重拼：3 条 v2 pass clip 各裁到 5.000s → concat 15.000s；854×480 / 24/1 / h264 + aac 2ch 48000Hz（保留 HappyWan 原带音轨，不另配乐）；1941500 B；烧 5 条 ASS（4 条林晚内心独白 + 1 条林晚现场对白「别想了。」）：0.60–4.20 / 5.00–7.42 / 7.60–9.96 / 11.40–12.64 / 13.48–14.88；preview_s1..s5 已抽；s01-final 挂新成片。"
+    },
+    {
+      "id": "stitch-audio-ch8_seg01-my30dxqv",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-25T13:10:58.327Z",
+      "status": "warn",
+      "detail": "audio-qc（xl-stitch v9，保留原带 AAC；数值 = integrated LUFS / 真峰值 dBFS）：u1 clip              -18.6        -7.5；u2 clip              -16.6        -4.7；u3 clip                -21        -5.3；final 15s            -17.9        -4.8；⚠ u2 → u3 响度差 4.4 LU > 3；结论：通过（警告 1 项）"
+    },
+    {
+      "id": "stitch-resttime-ch8_seg01-my30gez8",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T13:12:53.971Z",
+      "status": "pass",
+      "detail": "v2 字幕按成片 STT 二次校准（$0 重烧，音频/画面同源）：0.54–4.16 / 4.90–7.46 / 7.46–10.04 / 11.80–12.88 / 13.42–14.90；ass 5 条；成片仍 15.000s 854×480 24fps h264+aac 48k 2ch 1946219 B。成片 STT：u1 0.54–4.10 / u2 4.92–7.46 + 7.46–10.04 / u3 11.86–12.86 + 13.44–14.90；逐句命中。"
+    },
+    {
+      "id": "stitch-audio2-ch8_seg01-my30gez8",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-25T13:12:53.971Z",
+      "status": "warn",
+      "detail": "audio-qc（重烧后同源音频）：u1 clip              -18.6        -7.5；u2 clip              -16.6        -4.7；u3 clip                -21        -5.3；final 15s            -17.9        -4.8；⚠ u2 → u3 响度差 4.4 LU > 3；结论：通过（警告 1 项）"
+    },
+    {
+      "id": "log-rework-ch8_seg01-my30hcty",
+      "gate": "xl-production-log",
+      "at": "2026-12-25T13:13:37.845Z",
+      "status": "pass",
+      "detail": "v2 更新 ledger ch8_seg01 行（frame $0.003 + video $0.057（v1 .0285 + v2 .0285）= $0.06；retries 3；3/3 pass；warn 见 verify）与 PROGRESS 行、追加 v2 备注；经验记忆 2026-12-25-010-ch8-seg01-inner-monologue-backport.md + INDEX；s01-final 已换 v2 asset。"
+    },
+    {
+      "id": "verify-rework-ch8_seg01-my30hr1h",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-25T13:13:56.260Z",
+      "status": "pass",
+      "detail": "v2 验证：validate-workorder + verify-workorder 通过；成片 15.000s / 854×480 / 24fps / h264 + AAC 48k 2ch；3×5.000=15；costUsd $0.06 = attempts 合计（首帧 3×$0.001 沿用 + 视频 v1 3×$0.0095 + v2 3×$0.0095 + infra 失败 $0）；attemptCount 2 ≤3；4 条林晚第一人称内心独白 kind=inner 进 prompt/subtitle；u3 现场对白逐字；字幕 5 条 0.54–4.16 / 4.90–7.46 / 7.46–10.04 / 11.80–12.88 / 13.42–14.90；stage verified next [] route []；v1 留档 _backup_v1 + raw/u{1,2,3}.v1.mp4。"
+    },
+    {
+      "id": "resubtitle-inner-parens-v1",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T19:01:46.533Z",
+      "status": "pass",
+      "detail": "仅字幕重烧（$0，不重新生成）：本段 4 条 kind=inner 内心独白字幕（speaker=林晚·内心独白）加全角圆括号；同段对白/手机消息原样不加，dialogues 原文、prompt、clips、首帧、音频、costUsd、attempts 未动。从 data/xl/ch8/seg01/concat.mp4 取无字幕视频 + 旧成片 AAC 直拷（-c:a copy，音轨流 SHA-256 同旧成片）重烧；15.000s / 854x480 / 24fps / h264 + aac；ASS 5 条；workorder.subtitle/subtitleTimings[].text、ASS、成片、预览已更新。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch8/ch8_seg01_15s.mp4",
+    "subtitlePath": "assets/renders/ch8/ch8_seg01_15s.ass",
+    "previewPath": "assets/renders/ch8/ch8_seg01_15s_preview.png",
+    "openTvProjectId": "proj-456ac12a",
+    "openTvCanvasId": "canvas-1",
+    "openTvNodeId": "s01-final",
+    "openTvFinalAssetId": "asset-b14d3d82",
+    "openTvFinalRelativePath": "assets/videos/ch8_seg01_15s-5d5020.mp4"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 26.3635,
+    "balanceAfterUsd": 26.272,
+    "deltaUsd": 0.0915,
+    "attemptsSumUsd": 0.06,
+    "matched": false,
+    "checkedAt": "2026-12-25T13:15:25.741Z",
+    "note": "v2 重制前 opentv_doctor 余额 26.3635（2026-12-25 20:19），完成后 26.272（约 21:15），差 .0915。本单 attempts 合计 .06（v1 .0315 已在上一版花掉 + v2 新增 3×.0095=.0285；3 条 infra 失败未扣费）。同期另有第十章并发任务：project totalCostUsd 0.0765→0.1345（+.058）；.0285+.058=.0865 与余额差 .0915 差 .005（并行/时刻取整/同 workspace 其他消费），不归到本单；本单以 attempts 合计 .06 为准，不把并行费用算进来。"
+  },
+  "rework": {
+    "by": "user",
+    "at": "2026-12-25T12:28:16.652Z",
+    "request": "你试下给第八章的第一个片段里面旁白换成人物独白，字幕也同步替换",
+    "scope": "只做 ch8_seg01；首帧复用 v1；重生成 3 条 5 秒视频 + 重拼 15 秒 + 重烧 5 条字幕（4 条内心独白 + 1 条现场对白）。",
+    "v1Archive": "data/xl/ch8/seg01/_backup_v1/；assets/renders/ch8/seg01/raw/u{1,2,3}.v1.mp4",
+    "rules": "2026-12-25 晚新规（旁白改主视角第一人称内心独白、固定声线画外音、嘴唇闭合不对口型、声音只写人物说话声+音效、无 BGM）。"
+  }
+}

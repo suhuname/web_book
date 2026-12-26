@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "id": "ch8_seg05",
+  "chapter": 8,
+  "segment": 5,
+  "title": "茶水间门外（一）",
+  "createdAt": "2026-12-24T19:07:41.064Z",
+  "updatedAt": "2026-12-25T11:55:32.786Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_8.json",
+    "composeFile": "data/xl/ch8/seg05/compose.md",
+    "beatsFile": "data/xl/ch8/seg05/beats.md",
+    "promptsFile": "data/xl/ch8/seg05/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "中景（周明、顾深，茶水间）",
+      "camera": "固定",
+      "action": "周明站在茶水间台面边，压低声音说“程昱那边又有动作了。”，侧头看向顾深，继续说“他最近以评委的名义在接触几个参赛团队，打探各家的方案方向。”",
+      "dialogues": [
+        {
+          "speaker": "周明",
+          "text": "程昱那边又有动作了。"
+        },
+        {
+          "speaker": "周明",
+          "text": "他最近以评委的名义在接触几个参赛团队，打探各家的方案方向。"
+        }
+      ],
+      "subtitle": "程昱那边又有动作了。\n他最近以评委的名义在接触几个参赛团队，打探各家的方案方向。",
+      "subtitleTimings": [
+        {
+          "speaker": "周明",
+          "text": "程昱那边又有动作了。",
+          "start": 0.4,
+          "end": 1.8
+        },
+        {
+          "speaker": "周明",
+          "text": "他最近以评委的名义在接触几个参赛团队，打探各家的方案方向。",
+          "start": 2,
+          "end": 4.95
+        }
+      ],
+      "prompt": "星澜文化茶水间，午饭时间，冷白顶光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景：32 岁的周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带）站在茶水间的台面边，手里端着一杯水，身体侧向顾深，压低声音说话；30 岁的顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起）站在他旁边，侧脸听着。周明，沉稳温和的成熟男声，音高中等，标准普通话，语速中等，音量中等。周明压低了声音说：“程昱那边又有动作了。”他顿了顿，凑近一点继续说：“他最近以评委的名义在接触几个参赛团队，打探各家的方案方向。”全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化茶水间，午饭时间，冷白顶光。中景：画面左侧是参考图1的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带），他站在茶水间台面边，侧身压低声音说话；画面右侧是参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫，袖口挽起），他垂着眼听，神情沉静。背景有咖啡机与台面。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "zhou",
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch8/seg05/u1_f.png",
+      "clipPath": "assets/renders/ch8/seg05/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 5 段 u1：周明在茶水间报信，两句连说。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "近景（顾深）",
+      "camera": "固定，极缓慢推近",
+      "action": "顾深沉默了几秒，声音很淡地开口：“他还在为那件事耿耿于怀。”",
+      "dialogues": [
+        {
+          "speaker": "顾深",
+          "text": "他还在为那件事耿耿于怀。"
+        }
+      ],
+      "subtitle": "他还在为那件事耿耿于怀。",
+      "subtitleTimings": [
+        {
+          "speaker": "顾深",
+          "text": "他还在为那件事耿耿于怀。",
+          "start": 6.4,
+          "end": 8.8
+        }
+      ],
+      "prompt": "星澜文化茶水间，午饭时间，冷白顶光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：顾深（30 岁，轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起）站在茶水间里，手里握着一杯水，视线落在前方的台面上，沉默了几秒，才淡淡地开口；他的语气很平，眼底却藏着一点说不清的复杂。顾深，低沉克制的成熟男声，音高中低，标准普通话，语速偏慢，音量中等。顾深淡淡地说：“他还在为那件事耿耿于怀。”全片一个连续镜头，镜头极缓慢推近，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化茶水间，午饭时间，冷白顶光。近景：参考图1的 30 岁顾深（短黑发，深蓝色长袖衬衫，袖口挽起）站在茶水间里，手里握着一杯水，视线望着前方，眉头微不可察地压着，神情沉静而复杂。背景是虚化的茶水间台面。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch8/seg05/u2_f.png",
+      "clipPath": "assets/renders/ch8/seg05/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 5 段 u2：顾深接话，语气很淡。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（林晚，门外）",
+      "camera": "固定",
+      "action": "林晚端着水杯贴在茶水间门外，屏住呼吸；听到这里，她的眼神变了。",
+      "dialogues": [],
+      "subtitle": "",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "不是疑问句，是陈述句。像是他已经习惯了这件事。",
+          "start": 11,
+          "end": 14.5
+        }
+      ],
+      "prompt": "星澜文化茶水间门外，午饭时间，冷白顶光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）端着透明水杯，轻手轻脚地贴在茶水间门外，侧着耳朵听，屏住了呼吸；听到里面的内容，她的眼睛慢慢睁大，眼神变了。茶水间的玻璃门隔在她与里面的声音之间，逆着光。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化茶水间门外，午饭时间，冷白顶光。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）端着透明水杯，贴在茶水间门外侧耳倾听，屏着呼吸，眼睛睁大、神情微变。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch8/seg05/u3_f.png",
+      "clipPath": "assets/renders/ch8/seg05/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 5 段 u3：门外偷听的林晚屏息。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch8/seg05/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "6f6b7532-b1e1-4a31-9a0d-15993904008b",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:22:40.632Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s05-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-4de366.jpg",
+      "referenceImages": [
+        "assets/role/周明_全身.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化茶水间，午饭时间，冷白顶光。中景：画面左侧是参考图1的 32 岁周明（棕色短发，圆框黑边眼镜，深灰西装，白衬衫黑领带），他站在茶水间台面边，侧身压低声音说话；画面右侧是参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫，袖口挽起），他垂着眼听，神情沉静。背景有咖啡机与台面。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch8/seg05/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "f32e975a-9eed-47f0-ab5d-79e7f2a9b766",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:22:52.706Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s05-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-b5c13b.jpg",
+      "referenceImages": [
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化茶水间，午饭时间，冷白顶光。近景：参考图1的 30 岁顾深（短黑发，深蓝色长袖衬衫，袖口挽起）站在茶水间里，手里握着一杯水，视线望着前方，眉头微不可察地压着，神情沉静而复杂。背景是虚化的茶水间台面。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch8/seg05/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "5a48d43f-4752-4115-8498-5a2074688bbc",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:23:00.687Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s05-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-a9fb5d.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化茶水间门外，午饭时间，冷白顶光。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）端着透明水杯，贴在茶水间门外侧耳倾听，屏着呼吸，眼睛睁大、神情微变。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch8/seg05/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "42912c48-c9de-4ec9-91bc-c4f20300d69b",
+      "status": "pass",
+      "createdAt": "2026-12-24T20:00:36.844Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s05-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-49d96a.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch8/seg05/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "ac5a0ca4-14cd-48f7-8d31-60631bb146a7",
+      "status": "pass",
+      "createdAt": "2026-12-24T20:01:42.934Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s05-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-7405ee.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch8/seg05/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "7f28e337-6de7-46a6-b6ef-cb1faaf7becc",
+      "status": "pass",
+      "createdAt": "2026-12-24T20:01:53.071Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s05-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-9b9514.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "6f6b7532-b1e1-4a31-9a0d-15993904008b",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:22:40.632Z",
+      "finishedAt": "2026-12-24T19:23:30.686Z",
+      "durationMs": 50054
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "f32e975a-9eed-47f0-ab5d-79e7f2a9b766",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:22:52.706Z",
+      "finishedAt": "2026-12-24T19:23:32.754Z",
+      "durationMs": 40048
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "5a48d43f-4752-4115-8498-5a2074688bbc",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:23:00.687Z",
+      "finishedAt": "2026-12-24T19:23:28.718Z",
+      "durationMs": 28031
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "42912c48-c9de-4ec9-91bc-c4f20300d69b",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T20:00:36.844Z",
+      "finishedAt": "2026-12-24T20:05:21.133Z",
+      "durationMs": 284289,
+      "reason": "周明在茶水间压低声向顾深说“程昱那边又有动作了……”，顾深侧耳听；两人造型与定妆一致。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "ac5a0ca4-14cd-48f7-8d31-60631bb146a7",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T20:01:42.934Z",
+      "finishedAt": "2026-12-24T20:06:05.198Z",
+      "durationMs": 262264,
+      "reason": "顾深握着水杯，垂眼沉默几秒后淡淡开口“他还在为那件事耿耿于怀。”；语气克制、表情沉。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "7f28e337-6de7-46a6-b6ef-cb1faaf7becc",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T20:01:53.071Z",
+      "finishedAt": "2026-12-24T20:06:45.348Z",
+      "durationMs": 292277,
+      "reason": "林晚端着水杯贴在茶水间玻璃门外侧耳偷听，听到内容后眼神一变；屏息姿态到位。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch8_seg05-my1xotjw",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T19:07:41.083Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_8.json；服装按定妆图；按 ch_8.json 新拆。"
+    },
+    {
+      "id": "prompts-ch8_seg05-my1xotjw",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T19:07:41.083Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 4 行逐字命中 ch_8.json / 台词 67 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch8_seg05-my1ynor1",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:47.821Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg05/u1_f.png），参考图 zhou+gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u2-ch8_seg05-my1ynor1",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:47.821Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg05/u2_f.png），参考图 gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u3-ch8_seg05-my1ynor1",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:47.821Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg05/u3_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "clip-review-ch8_seg05-my1zu7w1",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T20:07:52.176Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch8_seg05-my1zuag6",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T20:07:55.494Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac；1289412 B；烧 4 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch8_seg05-my1zuam3",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T20:07:55.707Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch8_seg05 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-005-batch-ch7-06-18-ch8.md。"
+    },
+    {
+      "id": "verify-ch8_seg05-my1zuaq7",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T20:07:55.854Z",
+      "status": "pass",
+      "detail": "validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264+aac / cost $0.0315 / attempts 6）；余额滚动差一致；无技能改动。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch8/ch8_seg05_15s.mp4",
+    "subtitlePath": "assets/renders/ch8/ch8_seg05_15s.ass",
+    "previewPath": "assets/renders/ch8/ch8_seg05_15s_preview.png"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 28.2155,
+    "balanceAfterUsd": 28.184,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T20:07:55.854Z",
+    "note": "批次滚动余额：期初 $28.753（opentv doctor 2026-12-25 02:52 实测）→ 定妆补充 $0.002 → 28.751；本段按 attempts 合计滚动扣减，批次结束 opentv doctor 余额实测复核一致。"
+  }
+}

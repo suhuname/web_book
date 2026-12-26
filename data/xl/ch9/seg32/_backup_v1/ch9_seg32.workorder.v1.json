@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "ch9_seg32",
+  "chapter": 9,
+  "segment": 32,
+  "title": "谢谢",
+  "createdAt": "2026-12-24T21:21:32.893Z",
+  "updatedAt": "2026-12-25T11:55:32.831Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_9.json",
+    "composeFile": "data/xl/ch9/seg32/compose.md",
+    "beatsFile": "data/xl/ch9/seg32/beats.md",
+    "promptsFile": "data/xl/ch9/seg32/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "特写（林晚擦眼角、回消息）",
+      "camera": "固定",
+      "action": "林晚抬手用指腹擦了擦眼角，低头在手机上敲下两个字，嘴角带着一点浅浅的笑，按了发送。",
+      "dialogues": [],
+      "subtitle": "她擦了擦眼角，把那两个字发了出去。",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "她擦了擦眼角，把那两个字发了出去。",
+          "start": 0.35,
+          "end": 4.75
+        }
+      ],
+      "prompt": "星澜文化开放办公区，夜晚，台灯暖黄与手机屏幕的冷光交织，低饱和，35mm 胶片质感，浅景深，都市电影实拍。特写：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）抬起手，用指腹轻轻擦了擦眼角，然后低头在手机上敲下两个字，嘴角带着一点很浅的笑，拇指按下发送；屏幕的冷光照亮她湿润的睫毛。手机屏幕内容虚化，不显示任何可读文字。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，夜晚，台灯暖黄。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）抬手擦眼角，低头在手机上打字，嘴角带浅笑；屏幕内容虚化，无任何可读文字。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg32/u1_f.png",
+      "clipPath": "assets/renders/ch9/seg32/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 32 段 u1：她擦了擦眼角，把那两个字发了出去（谢谢）。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "近景（林晚放下手机，发现怀里的东西）",
+      "camera": "固定",
+      "action": "林晚放下手机，这才发现自己刚才一直把手机和一只文件夹抱在怀里；她低头看着怀里的东西，微微愣了一下。",
+      "dialogues": [],
+      "subtitle": "放下手机的时候，她才发现自己刚才一直把两样东西抱在怀里——",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "放下手机的时候，她才发现自己刚才一直把两样东西抱在怀里——",
+          "start": 5.35,
+          "end": 9.75
+        }
+      ],
+      "prompt": "星澜文化开放办公区，夜晚，台灯暖黄与手机屏幕的冷光交织，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）把手机从面前放下，动作忽然停在半空；她低下头，才发现自己刚才一直把手机和一只文件夹抱在怀里。她的眼神里闪过一丝愣神，随即有些不好意思地笑了笑。背景是虚化的办公区夜色。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，夜晚，台灯暖黄。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）低头看着怀里的手机和一只文件夹，微微愣神，带着一点不好意思的笑。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg32/u2_f.png",
+      "clipPath": "assets/renders/ch9/seg32/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 32 段 u2：放下手机时，才发现自己一直把两样东西抱在怀里。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "特写（她怀里的手机和文件夹）",
+      "camera": "固定",
+      "action": "特写她怀里的两样东西：手机贴在胸前，另一只手抱着一只文件夹；她低头看着文件夹，指尖轻轻碰了碰封皮。",
+      "dialogues": [],
+      "subtitle": "手机，和一只文件夹。",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "手机，和一只文件夹。",
+          "start": 10.35,
+          "end": 14.75
+        }
+      ],
+      "prompt": "星澜文化开放办公区，夜晚，台灯暖黄与手机屏幕的冷光交织，低饱和，35mm 胶片质感，浅景深，都市电影实拍。特写：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）怀里的两样东西——一部手机贴在胸前，另一只手抱着一只浅色文件夹；她低头看着文件夹，指尖轻轻碰了碰封皮。台灯的暖光落在上面，文件夹表面没有可读文字。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，夜晚，台灯暖黄。特写：参考图1的 28 岁林晚（白色圆领 T 恤外搭米色亚麻衬衫）怀里的手机和一只浅色文件夹，她的指尖轻触文件夹封皮；文件夹表面无可读文字。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg32/u3_f.png",
+      "clipPath": "assets/renders/ch9/seg32/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 32 段 u3：手机，和一只文件夹。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch9/seg32/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "180d3141-ace2-4f53-96bc-962fd6267584",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:38:54.015Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s32-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-00f2d5.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，夜晚，台灯暖黄。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）抬手擦眼角，低头在手机上打字，嘴角带浅笑；屏幕内容虚化，无任何可读文字。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch9/seg32/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "44203bb2-a657-41c5-aa27-d974db81f84f",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:39:04.021Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s32-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-988411.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，夜晚，台灯暖黄。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）低头看着怀里的手机和一只文件夹，微微愣神，带着一点不好意思的笑。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch9/seg32/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "9c2caf05-ff04-4097-8f4b-c0fdd647ddaa",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:39:16.029Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s32-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-5d79e6.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，夜晚，台灯暖黄。特写：参考图1的 28 岁林晚（白色圆领 T 恤外搭米色亚麻衬衫）怀里的手机和一只浅色文件夹，她的指尖轻触文件夹封皮；文件夹表面无可读文字。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch9/seg32/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "04bb46f1-e19d-4c97-bf1c-6240018458c0",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:33:06.111Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s32-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-97938c.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch9/seg32/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "110abd6a-e70c-46f7-b8e3-8fd50a63aa8b",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:33:32.139Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s32-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-8b8f9a.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch9/seg32/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "0b5cebf2-f972-4bf0-ac98-ad9216ee50c0",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:34:10.172Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s32-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-295bad.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "180d3141-ace2-4f53-96bc-962fd6267584",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:38:54.015Z",
+      "finishedAt": "2026-12-24T21:39:28.053Z",
+      "durationMs": 34038
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "44203bb2-a657-41c5-aa27-d974db81f84f",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:39:04.021Z",
+      "finishedAt": "2026-12-24T21:39:38.058Z",
+      "durationMs": 34037
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "9c2caf05-ff04-4097-8f4b-c0fdd647ddaa",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:39:16.029Z",
+      "finishedAt": "2026-12-24T21:39:58.066Z",
+      "durationMs": 42037
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "04bb46f1-e19d-4c97-bf1c-6240018458c0",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:33:06.111Z",
+      "finishedAt": "2026-12-24T22:37:22.347Z",
+      "durationMs": 256236,
+      "reason": "林晚抬手擦眼角、手机上打字带浅笑，动作自然。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "110abd6a-e70c-46f7-b8e3-8fd50a63aa8b",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:33:32.139Z",
+      "finishedAt": "2026-12-24T22:38:10.398Z",
+      "durationMs": 278259,
+      "reason": "她低头发现怀里还抱着文件夹与手机，愣神转而好笑，可读。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "0b5cebf2-f972-4bf0-ac98-ad9216ee50c0",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:34:10.172Z",
+      "finishedAt": "2026-12-24T22:38:58.445Z",
+      "durationMs": 288273,
+      "reason": "怀里手机和文件夹的特写到位，暖台灯下无文字。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch9_seg32-my22gyy8",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T21:21:32.912Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_9.json；服装按定妆图；按 ch_9.json 新拆 35 段。"
+    },
+    {
+      "id": "prompts-ch9_seg32-my22gyy8",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T21:21:32.912Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 3 行逐字命中 ch_9.json / 台词 49 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch9_seg32-my2386ur",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:42.867Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg32/u1_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u2-ch9_seg32-my2386ur",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:42.867Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg32/u2_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u3-ch9_seg32-my2386ur",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:42.867Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg32/u3_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "clip-review-ch9_seg32-my25qhw5",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T22:52:56.213Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch9_seg32-my25sl2m",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T22:54:33.646Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac 48k stereo（2026-12-25 音频修复：保留 HappyWan 原带音轨，不另配乐）；1290891 B；烧 3 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch9_seg32-my25uy12",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T22:56:23.750Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch9_seg32 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-006-batch-ch9.md。"
+    },
+    {
+      "id": "verify-ch9_seg32-my25vhdl",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T22:56:48.825Z",
+      "status": "pass",
+      "detail": "2026-12-25 音频修复后复验：validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264 + AAC 48k stereo 保留原带音轨 / cost $0.0315 / attempts 6）；余额滚动差一致；xl-stitch v7 与 xl-verify-evolve v4 已按用户纠偏更新。"
+    },
+    {
+      "id": "stitch-audio-ch9_seg32-my2s8yg5",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-25T09:23:09.028Z",
+      "status": "warn",
+      "detail": "audio-qc（xl-stitch v7，保留原带音轨）：u1 -26/-13.4；u2 -26/-13.2；u3 -26.7/-11.5；final 15s -26.3/-11.6（LUFS/真峰值dBFS）；⚠ 成片 integrated -26.3 LUFS 不在建议 -18 ~ -14（偏小）"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch9/ch9_seg32_15s.mp4",
+    "subtitlePath": "assets/renders/ch9/ch9_seg32_15s.ass",
+    "previewPath": "assets/renders/ch9/ch9_seg32_15s_preview.png"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 26.564,
+    "balanceAfterUsd": 26.5325,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T22:56:48.825Z",
+    "note": "ch9 批次滚动余额：期初 $27.554（opentv doctor 2026-12-25 05:13 实测）→ 程昱商务定妆 $0.001 → 27.553；本段按 attempts 合计滚动扣减。批次末 opentv doctor 实测 $26.437，较滚动值 $26.438 差 $0.001（余额仅 3 位小数显示取整；见 data/xl/ch9/BATCH_REPORT.md）。"
+  }
+}

@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "ch8_seg21",
+  "chapter": 8,
+  "segment": 21,
+  "title": "车停楼下",
+  "createdAt": "2026-12-24T19:07:46.380Z",
+  "updatedAt": "2026-12-25T11:55:32.800Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_8.json",
+    "composeFile": "data/xl/ch8/seg21/compose.md",
+    "beatsFile": "data/xl/ch8/seg21/beats.md",
+    "promptsFile": "data/xl/ch8/seg21/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "中景（车内，林晚副驾）",
+      "camera": "固定，窗外光斑流动",
+      "action": "车里放着很轻的音乐；林晚靠在副驾驶座上，看着窗外流动的街景，神情安静下来。",
+      "dialogues": [],
+      "subtitle": "",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "那晚，顾深的车里放着很轻的音乐。",
+          "start": 0.5,
+          "end": 2.8
+        },
+        {
+          "speaker": "字幕",
+          "text": "林晚靠在副驾驶座上，看着窗外流动的街景",
+          "start": 3,
+          "end": 5
+        }
+      ],
+      "prompt": "顾深的车里，夜，路灯的暖黄光透过挡风玻璃，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）靠在副驾驶座上，头轻轻抵着车窗，看着窗外流动的街景和路灯的光；顾深（30 岁，轮廓分明，短黑发，深蓝色长袖衬衫，袖口挽起）坐在驾驶座上，双手扶着方向盘，安静地开着车。车里光线很暗，只有仪表盘和窗外路灯的光，车里放着很轻的音乐。全片一个连续镜头，镜头固定，窗外光斑流动，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。顾深的车里，夜，路灯的暖黄光透过挡风玻璃。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）靠在副驾驶座上，侧头看着车窗外流动的街景；参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫）坐在驾驶座上开车，仪表盘的微光照亮他半张侧脸。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf",
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch8/seg21/u1_f.png",
+      "clipPath": "assets/renders/ch8/seg21/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 21 段 u1：车内轻音乐、副驾看街景。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "近景（车停楼下，林晚）",
+      "camera": "固定",
+      "action": "车停在她楼下，她没有立刻下车。“顾深。”“嗯？”“程昱……”",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "顾深。"
+        },
+        {
+          "speaker": "顾深",
+          "text": "嗯？"
+        },
+        {
+          "speaker": "林晚",
+          "text": "程昱……"
+        }
+      ],
+      "subtitle": "顾深。\n嗯？\n程昱……",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚",
+          "text": "顾深。",
+          "start": 6.6,
+          "end": 7.5
+        },
+        {
+          "speaker": "顾深",
+          "text": "嗯？",
+          "start": 7.7,
+          "end": 8.2
+        },
+        {
+          "speaker": "林晚",
+          "text": "程昱……",
+          "start": 8.5,
+          "end": 9.6
+        }
+      ],
+      "prompt": "顾深的车里，夜，路灯的暖黄光透过挡风玻璃，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：车停在林晚家楼下，车窗外是一栋老居民楼的门厅；林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在副驾驶座上，手放在安全带旁边，没有立刻解开，也没有下车；她侧过头，轻声叫了驾驶座上的顾深（30 岁，轮廓分明，短黑发，深蓝色长袖衬衫，袖口挽起）一声。林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚轻声说：“顾深。”顾深，低沉克制的成熟男声，音高中低，标准普通话，语速偏慢，音量中等。顾深应了一声：“嗯？”林晚犹豫了一下，低声开口：“程昱……”全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。顾深的车里，夜，路灯暖黄。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在副驾驶座上，侧头看着驾驶座的方向，神情有些犹豫；驾驶座上是参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫）的侧脸，车窗外是居民楼的门厅灯光。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf",
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch8/seg21/u2_f.png",
+      "clipPath": "assets/renders/ch8/seg21/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 21 段 u2：车停楼下、没下车、“顾深。”“嗯？”“程昱……”"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（顾深，驾驶座）",
+      "camera": "固定，极缓慢推近",
+      "action": "听到那个名字，顾深的表情微微变了，但他没有打断她。",
+      "dialogues": [],
+      "subtitle": "",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "顾深的表情微微变了，但他没有打断她。",
+          "start": 10.5,
+          "end": 14.3
+        }
+      ],
+      "prompt": "顾深的车里，夜，路灯的暖黄光透过挡风玻璃，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：顾深（30 岁，轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起）坐在驾驶座上，双手还搭在方向盘上，听到那个名字，他的表情微微变了——嘴唇抿了一下，眼神暗了下来；但他没有打断她，只是安静地等着她说下去。窗外路灯的光透过挡风玻璃，在他侧脸上勾勒出一道柔和的轮廓。全片一个连续镜头，镜头极缓慢推近，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。顾深的车里，夜，路灯暖黄。近景：参考图1的 30 岁顾深（短黑发，深蓝色长袖衬衫，袖口挽起）坐在驾驶座上，双手搭在方向盘上，表情微微变了，眼神暗下来，嘴唇薄抿；窗外路灯光勾出他的侧脸轮廓。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch8/seg21/u3_f.png",
+      "clipPath": "assets/renders/ch8/seg21/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 21 段 u3：顾深表情微变，没有打断。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch8/seg21/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "9424f591-284d-407f-991a-08216a126e2c",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:28:15.092Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s21-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-d6e1e8.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。顾深的车里，夜，路灯的暖黄光透过挡风玻璃。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）靠在副驾驶座上，侧头看着车窗外流动的街景；参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫）坐在驾驶座上开车，仪表盘的微光照亮他半张侧脸。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch8/seg21/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "bc0d49c9-1931-401a-9d3d-c7928efd0264",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:28:16.998Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s21-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-dd5900.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。顾深的车里，夜，路灯暖黄。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在副驾驶座上，侧头看着驾驶座的方向，神情有些犹豫；驾驶座上是参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫）的侧脸，车窗外是居民楼的门厅灯光。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch8/seg21/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "20f8a849-adef-4e99-846d-8c0ed7d99147",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:28:18.943Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s21-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-f641ac.jpg",
+      "referenceImages": [
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。顾深的车里，夜，路灯暖黄。近景：参考图1的 30 岁顾深（短黑发，深蓝色长袖衬衫，袖口挽起）坐在驾驶座上，双手搭在方向盘上，表情微微变了，眼神暗下来，嘴唇薄抿；窗外路灯光勾出他的侧脸轮廓。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch8/seg21/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "941f4df1-c14b-4778-9d7c-1fea829923aa",
+      "status": "pass",
+      "createdAt": "2026-12-24T20:27:35.043Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s21-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-a7fb17.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch8/seg21/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "f489f4fd-c8ad-44fb-8e98-43c6a044999b",
+      "status": "pass",
+      "createdAt": "2026-12-24T20:27:54.515Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s21-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-9ae148.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch8/seg21/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "d4d3f71b-2c5b-4192-a1fa-e22ea2714a83",
+      "status": "pass",
+      "createdAt": "2026-12-24T20:28:45.101Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s21-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-6d0bbe.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "9424f591-284d-407f-991a-08216a126e2c",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:28:15.092Z",
+      "finishedAt": "2026-12-24T19:29:59.192Z",
+      "durationMs": 104100
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "bc0d49c9-1931-401a-9d3d-c7928efd0264",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:28:16.998Z",
+      "finishedAt": "2026-12-24T19:29:27.062Z",
+      "durationMs": 70064
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "20f8a849-adef-4e99-846d-8c0ed7d99147",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:28:18.943Z",
+      "finishedAt": "2026-12-24T19:28:56.984Z",
+      "durationMs": 38041
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "941f4df1-c14b-4778-9d7c-1fea829923aa",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T20:27:35.043Z",
+      "finishedAt": "2026-12-24T20:32:13.284Z",
+      "durationMs": 278241,
+      "reason": "林晚靠在副驾看窗外街景，顾深开车；车内光色与前后镜头一致，夜景光斑流动。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "f489f4fd-c8ad-44fb-8e98-43c6a044999b",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T20:27:54.515Z",
+      "finishedAt": "2026-12-24T20:32:30.785Z",
+      "durationMs": 276270,
+      "reason": "车停楼下，她没立刻下车，侧头叫“顾深”“程昱……”；口型、停顿与神情到位。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "d4d3f71b-2c5b-4192-a1fa-e22ea2714a83",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T20:28:45.101Z",
+      "finishedAt": "2026-12-24T20:33:05.327Z",
+      "durationMs": 260226,
+      "reason": "顾深握方向盘，听到名字后表情微变、眼神暗下来，却没有打断；情绪递进准确。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch8_seg21-my1xoxnj",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T19:07:46.399Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_8.json；服装按定妆图；按 ch_8.json 新拆。"
+    },
+    {
+      "id": "prompts-ch8_seg21-my1xoxnj",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T19:07:46.399Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 6 行逐字命中 ch_8.json / 台词 53 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch8_seg21-my1ynro0",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:51.600Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg21/u1_f.png），参考图 lin_cf+gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u2-ch8_seg21-my1ynro0",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:51.600Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg21/u2_f.png），参考图 lin_cf+gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u3-ch8_seg21-my1ynro0",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:51.600Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg21/u3_f.png），参考图 gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "clip-review-ch8_seg21-my2104eu",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T20:40:27.221Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch8_seg21-my2107e9",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T20:40:31.089Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac；1781301 B；烧 6 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch8_seg21-my210cok",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T20:40:37.940Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch8_seg21 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-005-batch-ch7-06-18-ch8.md。"
+    },
+    {
+      "id": "verify-ch8_seg21-my210cwk",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T20:40:38.227Z",
+      "status": "pass",
+      "detail": "validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264+aac / cost $0.0315 / attempts 6）；余额滚动差一致；无技能改动。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch8/ch8_seg21_15s.mp4",
+    "subtitlePath": "assets/renders/ch8/ch8_seg21_15s.ass",
+    "previewPath": "assets/renders/ch8/ch8_seg21_15s_preview.png"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 27.7115,
+    "balanceAfterUsd": 27.68,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T20:40:38.227Z",
+    "note": "批次滚动余额：期初 $28.753（opentv doctor 2026-12-25 02:52 实测）→ 定妆补充 $0.002 → 28.751；本段按 attempts 合计滚动扣减，批次结束 opentv doctor 余额实测复核一致。"
+  }
+}

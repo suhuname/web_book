@@ -1,0 +1,615 @@
+{
+  "schemaVersion": 1,
+  "id": "ch8_seg03",
+  "chapter": 8,
+  "segment": 3,
+  "title": "四目相对",
+  "createdAt": "2026-12-24T19:07:40.413Z",
+  "updatedAt": "2026-12-25T15:08:54.000Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_8.json",
+    "composeFile": "data/xl/ch8/seg03/compose.md",
+    "beatsFile": "data/xl/ch8/seg03/beats.md",
+    "promptsFile": "data/xl/ch8/seg03/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "近景（双人，四目相对）",
+      "camera": "固定",
+      "action": "两人四目相对，时间像被拉长；他眼底闪过一丝停顿，随后低下头继续看文件。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "很短的一瞬，不到一秒，可我觉得那一秒被拉得很长。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "很短的一瞬，不到一秒，可我觉得那一秒被拉得很长。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "很短的一瞬，不到一秒，可我觉得那一秒被拉得很长。",
+          "start": 0.4,
+          "end": 4.7
+        }
+      ],
+      "prompt": "星澜文化开放办公区走廊，周一清晨，冷白顶光加晨光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景双人：画面右侧的林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在走廊拐角，正与办公室里的顾深（30 岁，轮廓分明，剑眉，短黑发，深蓝色长袖衬衫）四目相对；他抬起头的手还停在文件上，眼底有一闪而过的停顿，像是也没准备好这么快就见到她。两秒后，他垂下眼帘，重新低下头继续看手里的文件。林晚仍站在原地。全片一个连续镜头，镜头固定，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“很短的一瞬，不到一秒，可我觉得那一秒被拉得很长。” 音效：安静的办公区底噪、键盘轻敲、轻微的呼吸声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区走廊，周一清晨，冷白顶光加晨光。近景双人：画面右侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫），她在走廊拐角停住脚步；画面左侧的办公室门内是参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫），他坐在办公桌后抬起头，两人目光相接。桌上摊着文件，室内灯光亮着。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf",
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch8/seg03/u1_f.png",
+      "clipPath": "assets/renders/ch8/seg03/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 3 段 u1：四目相对、他眼底的停顿、然后低头看文件。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户：IndexTTS-2 太慢，愿意降低效果用回之前更快的 Qwen3-TTS 0.6B；把 ch8_seg03 的旁白也改成人物独白、字幕同步。",
+        "fix": "3 条第三人称旁白改林晚第一人称内心独白（kind=inner，画外音）；用 Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录林晚独白 3 条；字幕同步改为 3 条第一人称文字并按实际出声时段摆放；画面沿用 v1，不重生成视频。"
+      }
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "中景（林晚，工位）",
+      "camera": "缓慢跟拍→固定",
+      "action": "林晚快步走过走廊，在自己的工位前坐下，打开电脑，盯着屏幕发呆。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "刚才那一眼让我有些不知所措。不是冷淡，而是太正常了。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "刚才那一眼让我有些不知所措。不是冷淡，而是太正常了。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "刚才那一眼让我有些不知所措。不是冷淡，而是太正常了。",
+          "start": 5.05,
+          "end": 9.95
+        }
+      ],
+      "prompt": "星澜文化开放办公区，周一清晨，冷白顶光加晨光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）快步走过走廊，走到靠窗的工位前拉开椅子坐下，把通勤包放到一边，打开桌上的电脑；屏幕亮起来，她的手停在鼠标上，眼神却发着呆，怔怔地看着屏幕。全片一个连续镜头，镜头缓慢跟拍后固定，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“刚才那一眼让我有些不知所措。不是冷淡，而是太正常了。” 音效：安静的办公区底噪、键盘轻敲、轻微的呼吸声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，周一清晨，冷白顶光加晨光。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在靠窗的工位前，面前的电脑已经打开，她的手放在鼠标上，正怔怔地盯着屏幕；工位上有几份文件和一杯还没喝的清水。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch8/seg03/u2_f.png",
+      "clipPath": "assets/renders/ch8/seg03/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 3 段 u2：快步走过、坐下、打开电脑、发呆（字幕精简原文）。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户：IndexTTS-2 太慢，愿意降低效果用回之前更快的 Qwen3-TTS 0.6B；把 ch8_seg03 的旁白也改成人物独白、字幕同步。",
+        "fix": "3 条第三人称旁白改林晚第一人称内心独白（kind=inner，画外音）；用 Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录林晚独白 3 条；字幕同步改为 3 条第一人称文字并按实际出声时段摆放；画面沿用 v1，不重生成视频。"
+      }
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（林晚，工位）",
+      "camera": "固定",
+      "action": "她咬唇打开设计软件；走廊传来熟悉脚步声，她耳朵竖起；脚步在附近停了一下，又继续向前去了茶水间；她没有抬头。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "我咬了咬嘴唇，打开设计软件。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "我咬了咬嘴唇，打开设计软件。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "我咬了咬嘴唇，打开设计软件。",
+          "start": 10.4,
+          "end": 12.55
+        }
+      ],
+      "prompt": "星澜文化开放办公区，周一清晨，冷白顶光加晨光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在工位前，轻轻咬了咬嘴唇，移动鼠标点开设计软件，眼睛盯着屏幕；这时走廊里传来一阵熟悉的脚步声，她的耳朵不自觉地微微竖起，手上的动作停住，却没有抬头。脚步声在离她不远的地方停了一下，随后又继续向前，走向茶水间的方向。她的睫毛轻轻颤了颤，仍旧没有抬头。全片一个连续镜头，镜头固定，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“我咬了咬嘴唇，打开设计软件。” 音效：茶水间里很轻的底噪、玻璃门后的低语。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，周一清晨，冷白顶光加晨光。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在电脑前，嘴唇轻咬，右手握着鼠标，眼睛盯着屏幕；她身后是虚化的走廊，像有脚步声刚从附近经过。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch8/seg03/u3_f.png",
+      "clipPath": "assets/renders/ch8/seg03/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 3 段 u3：咬唇开设计软件、熟悉脚步声、耳朵竖起、没有抬头。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户：IndexTTS-2 太慢，愿意降低效果用回之前更快的 Qwen3-TTS 0.6B；把 ch8_seg03 的旁白也改成人物独白、字幕同步。",
+        "fix": "3 条第三人称旁白改林晚第一人称内心独白（kind=inner，画外音）；用 Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录林晚独白 3 条；字幕同步改为 3 条第一人称文字并按实际出声时段摆放；画面沿用 v1，不重生成视频。"
+      }
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch8/seg03/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "7c64a63f-661c-4787-85ee-cc837891f466",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:21:54.616Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s03-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-cbed5a.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区走廊，周一清晨，冷白顶光加晨光。近景双人：画面右侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫），她在走廊拐角停住脚步；画面左侧的办公室门内是参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫），他坐在办公桌后抬起头，两人目光相接。桌上摊着文件，室内灯光亮着。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch8/seg03/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "0ce59339-4912-4663-823a-0cdc8e2c7006",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:22:00.595Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s03-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-ceea49.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，周一清晨，冷白顶光加晨光。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在靠窗的工位前，面前的电脑已经打开，她的手放在鼠标上，正怔怔地盯着屏幕；工位上有几份文件和一杯还没喝的清水。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch8/seg03/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "fc531a4a-894d-4447-867e-a0e8f2e15bde",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:31:54.177Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s03-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-e33d4e.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化开放办公区，周一清晨，冷白顶光加晨光。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在电脑前，嘴唇轻咬，右手握着鼠标，眼睛盯着屏幕；她身后是虚化的走廊，像有脚步声刚从附近经过。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch8/seg03/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "27a6455a-2220-4bbf-bb70-ce0278ac3bcc",
+      "status": "pass",
+      "createdAt": "2026-12-24T19:57:18.648Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s03-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-0d8261.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch8/seg03/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "909a60a1-ad9b-42aa-9715-76fc87362937",
+      "status": "pass",
+      "createdAt": "2026-12-24T19:57:56.816Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s03-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-5be50f.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch8/seg03/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "3c312a7f-e5f8-4f8a-8aab-72cb1ddc33bf",
+      "status": "pass",
+      "createdAt": "2026-12-24T19:58:34.711Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s03-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-b08c2d.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "7c64a63f-661c-4787-85ee-cc837891f466",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:21:54.616Z",
+      "finishedAt": "2026-12-24T19:23:12.696Z",
+      "durationMs": 78080
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "0ce59339-4912-4663-823a-0cdc8e2c7006",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:22:00.595Z",
+      "finishedAt": "2026-12-24T19:22:38.629Z",
+      "durationMs": 38034
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "fc531a4a-894d-4447-867e-a0e8f2e15bde",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:31:54.177Z",
+      "finishedAt": "2026-12-24T19:32:36.225Z",
+      "durationMs": 42048
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "27a6455a-2220-4bbf-bb70-ce0278ac3bcc",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:57:18.648Z",
+      "finishedAt": "2026-12-24T20:01:42.932Z",
+      "durationMs": 264284,
+      "reason": "两人隔着走廊对视，顾深眼底一顿后低头看文件；四目相对的瞬间成立。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "909a60a1-ad9b-42aa-9715-76fc87362937",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:57:56.816Z",
+      "finishedAt": "2026-12-24T20:03:11.155Z",
+      "durationMs": 314339,
+      "reason": "林晚快步走到工位坐下，打开电脑，盯着屏幕发呆；神情失落到位。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "3c312a7f-e5f8-4f8a-8aab-72cb1ddc33bf",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:58:34.711Z",
+      "finishedAt": "2026-12-24T20:02:48.973Z",
+      "durationMs": 254262,
+      "reason": "她咬唇点开设计软件；听到远处脚步后侧耳、停手，随后垂眼不抬头，节奏细腻。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch8_seg03-my1xot1s",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T19:07:40.432Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_8.json；服装按定妆图；按 ch_8.json 新拆。"
+    },
+    {
+      "id": "prompts-ch8_seg03-my1xot1s",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T19:07:40.432Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 3 行逐字命中 ch_8.json / 台词 61 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch8_seg03-my1ynoee",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:47.366Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg03/u1_f.png），参考图 lin_cf+gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u2-ch8_seg03-my1ynoee",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:47.366Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg03/u2_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u3-ch8_seg03-my1ynoee",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:47.366Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg03/u3_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "clip-review-ch8_seg03-my1zswm5",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T20:06:50.908Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch8_seg03-my1zt4gr",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T20:07:01.083Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac；1456790 B；烧 3 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch8_seg03-my1zt75h",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T20:07:04.565Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch8_seg03 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-005-batch-ch7-06-18-ch8.md。"
+    },
+    {
+      "id": "verify-ch8_seg03-my1zt8c5",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T20:07:06.101Z",
+      "status": "pass",
+      "detail": "validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264+aac / cost $0.0315 / attempts 6）；余额滚动差一致；无技能改动。"
+    },
+    {
+      "id": "voice-post-ch8_seg03-20261225-01",
+      "gate": "xl-dialogue-voice-post",
+      "at": "2026-12-25T13:20:01.000Z",
+      "status": "pass",
+      "detail": "用户要求 ch8_seg03 旁白改人物独白 + 字幕同步；IndexTTS-2 太慢，改用 Qwen3-TTS-12Hz-0.6B-Base + assets/renders/ch8/by_segment/12月25日 (1).mp3 克隆林晚音色后期补录 u1/u2/u3 三条画外独白。新 ASS 3 条按实际出声时段改时；成片 ASR 3 句内容命中（同音字：那一言->那一眼）；15.000s/854x480/24fps/360帧/h264+aac；-17.9 LUFS / -1.3 dBTP；费用 $0。详见 data/xl/ch8/seg03/voice.md。"
+    },
+    {
+      "id": "stitch-rework-ch8_seg03-20261225-01",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T13:20:01.000Z",
+      "status": "pass",
+      "detail": "v2 内心独白版：用 data/xl/ch8/seg03/concat.mp4（无字幕基片）+ 新 ASS 重烧 3 条字幕，混入 3 条 Qwen3-TTS 独白干声；15.000s/854x480/24fps/h264+aac；360 帧；原环境音轨保留（-4dB），voice 逐条响度对齐（+4.5/+8.7/+3.4dB），amix normalize=0，alimiter 0.84，post -0.5dB。"
+    },
+    {
+      "id": "voice-post-ch8_seg03-20261225-02",
+      "gate": "xl-dialogue-voice-post",
+      "at": "2026-12-25T15:08:54.000Z",
+      "status": "pass",
+      "detail": "用户要求把 ch8 其他片段去掉背景音。无对白 unit（u1,u2,u3）HPSS 只留 percussive + seg02 提取纯底噪床；TTS 独白干声与字幕不变；成片 15.000s/854x480/24fps/360帧/h264+aac；-17.8 LUFS / -1.5 dBTP；ASR 命中；$0。详见 data/xl/ch8/seg03/voice.md。"
+    },
+    {
+      "id": "stitch-rework-ch8_seg03-20261225-02",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T15:08:54.000Z",
+      "status": "pass",
+      "detail": "v3 去背景音乐版：data/xl/ch8/seg03/concat.mp4 + 原 ASS + 新混音（bed: 无对白 P-only+amb / 有对白 demucs vocals+amb；TTS 各 −21.5 LUFS；amix normalize=0；post 1.1 dB；alimiter limit=0.84:level=0）；15.000s/854x480/24fps/360 帧/h264+aac 192k；备份 data/xl/ch8/seg03/_backup_v2/。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch8/ch8_seg03_15s.mp4",
+    "subtitlePath": "assets/renders/ch8/ch8_seg03_15s.ass",
+    "previewPath": "assets/renders/ch8/ch8_seg03_15s_preview.png",
+    "voiceNotes": "data/xl/ch8/seg03/voice.md",
+    "originalBackup": "data/xl/ch8/seg03/_backup_v1/ch8_seg03_15s.v1.mp4"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 28.2785,
+    "balanceAfterUsd": 28.247,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T20:07:06.101Z",
+    "note": "批次滚动余额：期初 $28.753（opentv doctor 2026-12-25 02:52 实测）→ 定妆补充 $0.002 → 28.751；本段按 attempts 合计滚动扣减，批次结束 opentv doctor 余额实测复核一致。"
+  },
+  "rework": {
+    "by": "user",
+    "at": "2026-12-25T13:20:01.000Z",
+    "request": "当前太慢了，我愿意降低效果用回之前的，你再试下把第 八章 的第三个片段也改了",
+    "scope": "只做 ch8_seg03；3 条第三人称旁白 -> 林晚第一人称内心独白（kind=inner）；画面/首帧/raw clips 沿用 v1，不重生成视频；用回 Qwen3-TTS 0.6B（IndexTTS-2 太慢，已中止）+ 同一个参考 mp3 克隆音色后期补录 3 条画外独白；重烧 ASS 3 条并重出 15s 成片。",
+    "v1Archive": "data/xl/ch8/seg03/_backup_v1/（beats/prompts/workorder/ASS/成片）",
+    "rules": "2026-12-25 晚新规：旁白改主视角第一人称内心独白；固定声线画外音、嘴唇闭合不对口型；声音只写人物说话声+音效、无 BGM。与 ch8_seg02 v2 同一套做法。"
+  },
+  "voicePatch": {
+    "kind": "post-production-tts",
+    "requestedBy": "user",
+    "at": "2026-12-25T13:20:01.000Z",
+    "engine": "Qwen3-TTS-12Hz-0.6B-Base (local, CUDA bfloat16, sdpa; qwen_webui :7862 /_tts)",
+    "costUsd": 0,
+    "notes": "data/xl/ch8/seg03/voice.md",
+    "voiceDir": "assets/renders/ch8/seg03/voice",
+    "reference": {
+      "audio": "assets/renders/ch8/by_segment/12月25日 (1).mp3",
+      "audioSec": 2.952,
+      "text": "没有，就是……不太擅长这种集体活动。"
+    },
+    "originalBackup": "data/xl/ch8/seg03/_backup_v1/ch8_seg03_15s.v1.mp4",
+    "changed": [
+      "text/subtitles: 3 third-person narration lines -> 林晚 first-person inner monologue (kind=inner)",
+      "audio: added 3 Qwen3-TTS cloned inner monologue lines over original ambient track (bg -4 dB; per-line loudness matched; limiter 0.84, post -0.5 dB)",
+      "video: re-rendered from data/xl/ch8/seg03/concat.mp4 with new ASS; picture content unchanged but stream re-encoded",
+      "audio v3: background music removed (speech-free units HPSS P-only+ambience; dialogue units demucs vocals+ambience); TTS/subtitles/picture unchanged"
+    ],
+    "voiceTimingsSec": {
+      "u1": [
+        0.4,
+        4.579
+      ],
+      "u2": [
+        5.05,
+        9.844
+      ],
+      "u3": [
+        10.4,
+        12.387
+      ]
+    },
+    "subtitleTimingsSec": {
+      "u1": [
+        0.4,
+        4.7
+      ],
+      "u2": [
+        5.05,
+        9.95
+      ],
+      "u3": [
+        10.4,
+        12.55
+      ]
+    },
+    "voiceGainsDb": {
+      "u1": 4.5,
+      "u2": 8.7,
+      "u3": 3.4,
+      "bed": 0,
+      "post": 1.1,
+      "limiter": 0.84
+    },
+    "loudness": {
+      "integratedLufs": -17.8,
+      "truePeakDbtp": -1.5
+    },
+    "video": {
+      "durationSec": 15.0,
+      "width": 854,
+      "height": 480,
+      "fps": 24,
+      "frames": 360,
+      "audio": "aac 48000 Hz stereo 192 kbps",
+      "sizeBytes": 1542977
+    },
+    "finalSha256": "a8034f5567900225f3a89ab320644a24c6bc000b8414f97888579f4b14fd0f0e",
+    "files": {
+      "u1": "assets/renders/ch8/seg03/voice/u1_linwan_inner.wav",
+      "u2": "assets/renders/ch8/seg03/voice/u2_linwan_inner.wav",
+      "u3": "assets/renders/ch8/seg03/voice/u3_linwan_inner.wav"
+    },
+    "asr": {
+      "engine": "faster-whisper small (zh, CPU)",
+      "text": "很短的一瞬不到一秒可我觉得那一秒被拉得很长刚才那一言让我有些不知所措不是冷淡而是太正常了我咬了咬嘴唇打开设计软件",
+      "expected": "很短的一瞬，不到一秒，可我觉得那一秒被拉得很长。刚才那一眼让我有些不知所措。不是冷淡，而是太正常了。我咬了咬嘴唇，打开设计软件。",
+      "verbatim_after_homophone_normalization": true,
+      "note": "3 句内容全部命中；ASR 同音字：那一言->那一眼；标点由 ASR 去掉。"
+    },
+    "musicRemoval": {
+      "at": "2026-12-25T15:08:54.000Z",
+      "requestedBy": "user",
+      "request": "把第八章的其他片段都去掉背景音（seg01/seg02 用户说不用改）",
+      "method": "逐 unit 5s 48k stereo：无对白 unit 用 librosa HPSS (n_fft=2048/hop=512/margin=3.0) 只留 percussive（丢 H 与 residual），增益 min(0.0075/rms, 0.22/peak)，叠纯底噪床（seg02 u1 提取的 HPSS P+0.30residual 无谐波，rms 0.0035）；有对白 unit 用 htdemucs vocals stem（对白在 vocals、音乐进 other）+ 同底噪床；TTS 独白干声各自 −21.5 LUFS；amix normalize=0；post 到 −17.8 LUFS；alimiter limit=0.84:level=0；从 concat.mp4 + 原 ASS 重编码。",
+      "evidence": "v1 原轨频谱（每 unit）有稳定水平谐波线；处理后无对白 unit 只余瞬态+噪声；有对白 unit vocals stem ASR 逐字得到原对白；成片 ASR 文案命中。",
+      "sha256Before": "5834efb16e29510c22951cfea5073b8fc831cd233d80795ac0b4baed2874d3f6",
+      "sha256After": "a8034f5567900225f3a89ab320644a24c6bc000b8414f97888579f4b14fd0f0e",
+      "savedAs": "v3(monologue+clean)",
+      "backup": "data/xl/ch8/seg03/_backup_v2/",
+      "metrics": {
+        "integratedLufs": -17.8,
+        "truePeakDbtp": -1.5,
+        "durationSec": 15.0,
+        "sizeBytes": 1542977
+      },
+      "voiceGainsDb": {
+        "u1": 4.5,
+        "u2": 8.7,
+        "u3": 3.4,
+        "bed": 0,
+        "post": 1.1,
+        "limiter": 0.84
+      },
+      "units": [
+        {
+          "unit": "u1",
+          "mode": "HPSS-P-only+amb",
+          "hasSpeech": false,
+          "gain": 2.68,
+          "rms": 0.0075
+        },
+        {
+          "unit": "u2",
+          "mode": "HPSS-P-only+amb",
+          "hasSpeech": false,
+          "gain": 2.6,
+          "rms": 0.0075
+        },
+        {
+          "unit": "u3",
+          "mode": "HPSS-P-only+amb",
+          "hasSpeech": false,
+          "gain": 0.75,
+          "rms": 0.00343
+        }
+      ],
+      "asr": "很短的一瞬不到一秒可我觉得那一秒被拉得很长刚才那一言让我有些不知所措不是冷淡而是太正常了我咬了咬嘴唇打开设计软件"
+    }
+  }
+}

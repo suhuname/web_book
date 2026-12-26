@@ -1,0 +1,502 @@
+{
+  "schemaVersion": 1,
+  "id": "ch13_seg06",
+  "chapter": 13,
+  "segment": 6,
+  "title": "靠前的桌位",
+  "createdAt": "2026-12-26T09:22:07.897Z",
+  "updatedAt": "2026-12-26T10:48:26.207Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_13.json",
+    "composeFile": "data/xl/ch13/seg06/compose.md",
+    "beatsFile": "data/xl/ch13/seg06/beats.md",
+    "promptsFile": "data/xl/ch13/seg06/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true,
+    "subtitleConvention": "v3"
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "中景（宴会厅靠前的圆桌，林晚落座，沈瑶在侧、周明在沈瑶另一侧）",
+      "camera": "镜头从宴会厅暖金灯饰缓缓降下，落到靠前的桌位",
+      "action": "宴会厅座无虚席。林晚在靠前的圆桌旁落座，侧头看见沈瑶坐在她旁边，周明坐在沈瑶的另一侧。",
+      "dialogues": [
+        {
+          "speaker": "旁白",
+          "text": "星澜文化的团队被安排在靠前的桌位。林晚坐下后，发现沈瑶坐在她旁边，周明在沈瑶旁边。",
+          "kind": "narration"
+        }
+      ],
+      "subtitle": "【星澜文化的团队被安排在靠前的桌位。林晚坐下后，发现沈瑶坐在她旁边，周明在沈瑶旁边。】",
+      "subtitleTimings": [
+        {
+          "speaker": "旁白",
+          "text": "【星澜文化的团队被安排在靠前的桌位。林晚坐下后，发现沈瑶坐在她旁边，周明在沈瑶旁边。】",
+          "start": 0,
+          "end": 4.96
+        }
+      ],
+      "prompt": "广州珠江新城五星级酒店宴会厅内，暖金色灯光，天花板上垂下满天星般的灯饰，圆桌铺着白桌布，座无虚席的盛装宾客，靠前的桌位。中景：28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 走到靠前的圆桌旁，提起裙摆轻轻坐下；她侧过头，看到 28 岁沈瑶（高马尾黑发，精致妆容，红唇，黑色收腰西装领上衣与同色及膝裙摆，气质清冷） 坐在她旁边，32 岁周明（棕色短发，圆框黑边眼镜，深灰色西装，白色衬衫，深色领带，气质温和） 坐在沈瑶的另一侧。林晚的目光在两人之间一扫，安静地坐好。镜头从宴会厅暖金灯饰缓缓降下，落到靠前的桌位。全片一个连续镜头，不切镜。画面无任何文字、无字幕、无水印。林晚全程嘴唇闭合、不对口型。 声音：旁白，沉稳清晰的叙述声，音高中等，标准普通话，语速平稳，音量中等。画外旁白，叙述者声音，不是任何角色；画面中人物嘴唇闭合、不对口型：“星澜文化的团队被安排在靠前的桌位。林晚坐下后，发现沈瑶坐在她旁边，周明在沈瑶旁边。” 音效：宴会厅内宾客的低语与笑声、杯盏轻碰的脆响、椅脚轻挪、裙摆的细碎摩擦声。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、背景板文字、舞台屏幕文字、桌牌文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，暖金色灯光，满天星般的灯饰。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 在靠前的圆桌旁落座，深蓝色缎面连衣裙的裙摆铺开；她身旁坐着参考图2的 28 岁沈瑶（高马尾黑发，精致妆容，红唇，黑色收腰西装领上衣与同色及膝裙摆，气质清冷）（黑色西装裙、高马尾、红唇），沈瑶的另一侧坐着参考图3的 32 岁周明（棕色短发，圆框黑边眼镜，深灰色西装，白色衬衫，深色领带，气质温和）（深灰西装、圆框黑边眼镜）；圆桌铺着白桌布，周围盛装宾客虚化。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、背景板文字、舞台屏幕文字、桌牌上的可读文字",
+      "refs": [
+        "lin_gala",
+        "shen_gala",
+        "zhou_gala"
+      ],
+      "framePath": "assets/keyframes/ch13/seg06/u1_f.png",
+      "clipPath": "assets/renders/ch13/seg06/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 0-6 → u1：星澜文化团队被安排在靠前的桌位，林晚落座，身旁是沈瑶、周明。旁白（第三人称、独立旁白声线画外念出、不对口型）。（subtitleTimings 已按 STT 词级时间戳校正）｜STT 校时：本地 faster-whisper small 词级时间戳校正 subtitleTimings 起止。｜字幕显示层 2026-12-26 按标点 \\N 换行（长行超屏）；原句与时间码未改，只重烧 ASS/成片，$0。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "近景（沈瑶坐在林晚身旁，黑色西装裙，妆容精致，气场清冷）",
+      "camera": "镜头缓缓推向沈瑶的侧脸",
+      "action": "林晚看向身旁的沈瑶：黑色西装裙，妆容精致，红唇，高马尾，气场一如既往地冷。",
+      "dialogues": [
+        {
+          "speaker": "旁白",
+          "text": "沈瑶今天穿了一身黑色的西装裙，妆容精致，气场一如既往地冷。",
+          "kind": "narration"
+        }
+      ],
+      "subtitle": "【沈瑶今天穿了一身黑色的西装裙，妆容精致，气场一如既往地冷。】",
+      "subtitleTimings": [
+        {
+          "speaker": "旁白",
+          "text": "【沈瑶今天穿了一身黑色的西装裙，妆容精致，气场一如既往地冷。】",
+          "start": 5,
+          "end": 9.88
+        }
+      ],
+      "prompt": "广州珠江新城五星级酒店宴会厅内，暖金色灯光，天花板上垂下满天星般的灯饰，圆桌铺着白桌布，座无虚席的盛装宾客，靠前的桌位。近景：28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 悄悄侧头，看着坐在身旁的 28 岁沈瑶（高马尾黑发，精致妆容，红唇，黑色收腰西装领上衣与同色及膝裙摆，气质清冷）。沈瑶穿一身黑色西装裙，妆容精致，红唇鲜明，高马尾垂在脑后，神情淡然，气场一如既往地冷。暖金色灯光落在她肩头，林晚的目光里带着一点小心翼翼的打量。镜头缓缓推向沈瑶的侧脸。全片一个连续镜头，不切镜。画面无任何文字、无字幕、无水印。林晚全程嘴唇闭合、不对口型。 声音：旁白，沉稳清晰的叙述声，音高中等，标准普通话，语速平稳，音量中等。画外旁白，叙述者声音，不是任何角色；画面中人物嘴唇闭合、不对口型：“沈瑶今天穿了一身黑色的西装裙，妆容精致，气场一如既往地冷。” 音效：宴会厅的人声底噪、近处对方的呼吸声、杯盏轻碰的细响。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、背景板文字、舞台屏幕文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，暖金色灯光，满天星般的灯饰。近景：参考图2的 28 岁沈瑶（高马尾黑发，精致妆容，红唇，黑色收腰西装领上衣与同色及膝裙摆，气质清冷） 坐在靠前的圆桌旁，黑色西装裙，高马尾黑发，精致妆容与红唇，气场清冷；画面近侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 的侧脸与深蓝色肩线，目光落在沈瑶身上。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、背景板文字、舞台屏幕文字",
+      "refs": [
+        "lin_gala",
+        "shen_gala"
+      ],
+      "framePath": "assets/keyframes/ch13/seg06/u2_f.png",
+      "clipPath": "assets/renders/ch13/seg06/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 6-9 → u2：林晚打量身旁的沈瑶，黑色西装裙、妆容精致、气场清冷。旁白（第三人称、旁白声线画外念出）；林晚全程闭唇不对口型。（subtitleTimings 已按 STT 词级时间戳校正）｜STT 校时：本地 faster-whisper small 词级时间戳校正 subtitleTimings 起止。｜字幕显示层 2026-12-26 按标点 \\N 换行（长行超屏）；原句与时间码未改，只重烧 ASS/成片，$0。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景双人（沈瑶侧过头看向林晚，低声发问；林晚抿唇作答）",
+      "camera": "镜头在两人之间轻轻横移",
+      "action": "沈瑶侧过头，淡淡地问林晚「紧张？」，林晚攥着裙摆手收紧，小声回答「……有一点。」",
+      "dialogues": [
+        {
+          "speaker": "沈瑶",
+          "text": "紧张？",
+          "kind": "spoken"
+        },
+        {
+          "speaker": "林晚",
+          "text": "……有一点。",
+          "kind": "spoken"
+        }
+      ],
+      "subtitle": "紧张？\n……有一点。",
+      "subtitleTimings": [
+        {
+          "speaker": "沈瑶",
+          "text": "紧张？",
+          "start": 10.7,
+          "end": 11.78
+        },
+        {
+          "speaker": "林晚",
+          "text": "……有一点。",
+          "start": 13.48,
+          "end": 14.5
+        }
+      ],
+      "prompt": "广州珠江新城五星级酒店宴会厅内，暖金色灯光，天花板上垂下满天星般的灯饰，圆桌铺着白桌布，座无虚席的盛装宾客，靠前的桌位。近景双人：28 岁沈瑶（高马尾黑发，精致妆容，红唇，黑色收腰西装领上衣与同色及膝裙摆，气质清冷） 侧过头，目光落在身旁的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 脸上，淡淡地开口问了一句；林晚的手指攥了攥深蓝色的裙摆，抬起眼，小声地回答。暖金色灯光照亮两人相对的侧脸。镜头在两人之间轻轻横移。全片一个连续镜头，不切镜。画面无任何文字、无字幕、无水印。 声音：沈瑶，清冷偏低的年轻女声，标准普通话，语速偏慢，音量偏小。沈瑶开口说（现场对白，日常原声、干声、无回音）：“紧张？” 林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚开口说（现场对白，日常原声、干声、无回音）：“……有一点。” 音效：宴会厅人声底噪、沈瑶清冷的一声问话、林晚轻而短的呼吸。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、背景板文字、舞台屏幕文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，暖金色灯光。近景双人：参考图2的 28 岁沈瑶（高马尾黑发，精致妆容，红唇，黑色收腰西装领上衣与同色及膝裙摆，气质清冷） 侧过头看向身旁的林晚，红唇微启，神情清淡；参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 低着头，双手放在膝上攥着深蓝色裙摆，抬眼看她。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、背景板文字、舞台屏幕文字",
+      "refs": [
+        "lin_gala",
+        "shen_gala"
+      ],
+      "framePath": "assets/keyframes/ch13/seg06/u3_f.png",
+      "clipPath": "assets/renders/ch13/seg06/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 9-15 → u3：沈瑶侧过头问「紧张？」，林晚答「……有一点。」两人均为现场对白（固定声线、干声无回音）。（subtitleTimings 已按 STT 词级时间戳校正）｜STT 校时：本地 faster-whisper small 词级时间戳校正 subtitleTimings 起止。｜字幕显示层 2026-12-26 按标点 \\N 换行（长行超屏）；原句与时间码未改，只重烧 ASS/成片，$0。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch13/seg06/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "51d0d09d-fe56-4fe5-839c-a4a826c83002",
+      "status": "accepted",
+      "createdAt": "2026-12-26T09:24:03.239Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s06-frame-u1",
+      "openTvRelativePath": "assets/images/s06-frame-u1-1-12647b.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_深蓝礼服.png",
+        "assets/role/沈瑶_全身_黑色西装裙.png",
+        "assets/role/周明_全身_典礼西装.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，暖金色灯光，满天星般的灯饰。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 在靠前的圆桌旁落座，深蓝色缎面连衣裙的裙摆铺开；她身旁坐着参考图2的 28 岁沈瑶（高马尾黑发，精致妆容，红唇，黑色收腰西装领上衣与同色及膝裙摆，气质清冷）（黑色西装裙、高马尾、红唇），沈瑶的另一侧坐着参考图3的 32 岁周明（棕色短发，圆框黑边眼镜，深灰色西装，白色衬衫，深色领带，气质温和）（深灰西装、圆框黑边眼镜）；圆桌铺着白桌布，周围盛装宾客虚化。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、背景板文字、舞台屏幕文字、桌牌上的可读文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch13/seg06/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "c81053c9-4130-4fa3-bec4-d6b3d65844ec",
+      "status": "accepted",
+      "createdAt": "2026-12-26T09:24:03.269Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s06-frame-u2",
+      "openTvRelativePath": "assets/images/s06-frame-u2-1-766ce7.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_深蓝礼服.png",
+        "assets/role/沈瑶_全身_黑色西装裙.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，暖金色灯光，满天星般的灯饰。近景：参考图2的 28 岁沈瑶（高马尾黑发，精致妆容，红唇，黑色收腰西装领上衣与同色及膝裙摆，气质清冷） 坐在靠前的圆桌旁，黑色西装裙，高马尾黑发，精致妆容与红唇，气场清冷；画面近侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 的侧脸与深蓝色肩线，目光落在沈瑶身上。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、背景板文字、舞台屏幕文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch13/seg06/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "e93edd0c-7da5-41cb-9cb5-bdadbebd7ede",
+      "status": "accepted",
+      "createdAt": "2026-12-26T09:24:03.269Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s06-frame-u3",
+      "openTvRelativePath": "assets/images/s06-frame-u3-1-a04699.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_深蓝礼服.png",
+        "assets/role/沈瑶_全身_黑色西装裙.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，暖金色灯光。近景双人：参考图2的 28 岁沈瑶（高马尾黑发，精致妆容，红唇，黑色收腰西装领上衣与同色及膝裙摆，气质清冷） 侧过头看向身旁的林晚，红唇微启，神情清淡；参考图1的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 低着头，双手放在膝上攥着深蓝色裙摆，抬眼看她。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、背景板文字、舞台屏幕文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch13/seg06/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "c04ae521-2f1b-4283-8ebd-b6a9375e2c83",
+      "status": "pass",
+      "createdAt": "2026-12-26T09:31:07.831Z",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s06-video-u1",
+      "openTvRelativePath": "assets/videos/s06-video-u1-1-8844be.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch13/seg06/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "5cb73944-bd44-4379-89b5-5e73b4d53849",
+      "status": "pass",
+      "createdAt": "2026-12-26T09:31:07.860Z",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s06-video-u2",
+      "openTvRelativePath": "assets/videos/s06-video-u2-1-7fac48.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch13/seg06/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "bc998c3c-87d5-493c-8740-ddc69e984571",
+      "status": "pass",
+      "createdAt": "2026-12-26T09:31:07.860Z",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s06-video-u3",
+      "openTvRelativePath": "assets/videos/s06-video-u3-1-55c372.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "51d0d09d-fe56-4fe5-839c-a4a826c83002",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T09:24:03.239Z",
+      "finishedAt": "2026-12-26T09:25:29.423Z",
+      "durationMs": 86183
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "c81053c9-4130-4fa3-bec4-d6b3d65844ec",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T09:24:03.269Z",
+      "finishedAt": "2026-12-26T09:25:11.407Z",
+      "durationMs": 68138
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "e93edd0c-7da5-41cb-9cb5-bdadbebd7ede",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T09:24:03.269Z",
+      "finishedAt": "2026-12-26T09:25:33.427Z",
+      "durationMs": 90158
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "c04ae521-2f1b-4283-8ebd-b6a9375e2c83",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T09:31:07.831Z",
+      "finishedAt": "2026-12-26T09:35:20.183Z",
+      "durationMs": 252352
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "5cb73944-bd44-4379-89b5-5e73b4d53849",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T09:31:07.860Z",
+      "finishedAt": "2026-12-26T09:34:12.081Z",
+      "durationMs": 184221
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "bc998c3c-87d5-493c-8740-ddc69e984571",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T09:31:07.860Z",
+      "finishedAt": "2026-12-26T09:33:50.095Z",
+      "durationMs": 162235
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch13_seg06-my47or09",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-26T09:23:06.297Z",
+      "status": "pass",
+      "detail": "五节拍齐全（0-3/3-6/6-9/9-12/12-15）；按 ch_13.json 续拆；对白逐字正文；v3 归属四问：状态 / 动作描述为旁白（第三人称、【…】），人物心里的话为内心独白（第一人称、（））；服装按定妆图。"
+    },
+    {
+      "id": "prompts-ch13_seg06-my47or4d",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-26T09:23:06.445Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 4 行（现场对白逐字 + v3 内心独白（）/ 旁白【】）/ 共 68 字 ≤70 / 音效 / 负向词含背景音乐、配乐、BGM / 内心独白含更轻更内收 + 更重回音混响 / 旁白含旁白声线 + 叙述者 + 不对口型。"
+    },
+    {
+      "id": "units-ch13_seg06-my47or65",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-26T09:23:06.509Z",
+      "status": "pass",
+      "detail": "3×5s（0-5/5-10/10-15）连续；v3 归属：现场对白 kind:spoken、内心独白 kind:inner（）+ 内心独白声线原句、旁白 kind:narration（speaker 旁白、【】、旁白声线画外念出）；固定声线短语 + 原文 + 音效；negativePrompt 含背景音乐、配乐、BGM，不压旁白 / 回音；subtitleTimings 初排。"
+    },
+    {
+      "id": "firstframe-ch13_seg06-my47ycyf",
+      "gate": "xl-firstframe",
+      "at": "2026-12-26T09:30:34.647Z",
+      "status": "pass",
+      "detail": "首帧 3 张 accepted（u1:1344x756 u2:1344x756 u3:1344x756）：已看图检查脸部 / 服装 / 站位 / 光色 / 无字；frames[] 与 attempts[] 回填，unit frame_ready → xl-video-gate。"
+    },
+    {
+      "id": "gate-u1-ch13_seg06-my47yh1w",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T09:30:39.956Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch13/seg06/u1_f.png），参考图 lin_gala+shen_gala+zhou_gala；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；旁白（第三人称、独立旁白声线画外念出、不是角色声线、字幕【…】）；negativePrompt 含背景音乐、配乐、BGM、不回压回音 / 旁白。"
+    },
+    {
+      "id": "gate-u2-ch13_seg06-my47yh1x",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T09:30:39.957Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch13/seg06/u2_f.png），参考图 lin_gala+shen_gala；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；旁白（第三人称、独立旁白声线画外念出、不是角色声线、字幕【…】）；negativePrompt 含背景音乐、配乐、BGM、不回压回音 / 旁白。"
+    },
+    {
+      "id": "gate-u3-ch13_seg06-my47yh1x",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T09:30:39.957Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch13/seg06/u3_f.png），参考图 lin_gala+shen_gala；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；现场对白（固定声线短语 + 逐字原文，干声无回音）；negativePrompt 含背景音乐、配乐、BGM、不回压回音 / 旁白。"
+    },
+    {
+      "id": "stt-timing-ch13_seg06-my48mey8",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T09:49:16.976Z",
+      "status": "pass",
+      "detail": "STT 校时（faster-whisper small 本地 CPU，词级时间戳）：15 条 dialogue 全覆盖、顺序一致；subtitleTimings 入点/出点按实际出声词级校正；旁白与内心独白、现场对白都有人声；同音误识不计（星澜→新兰/林晚→凌晚/沈瑶→沈爻/顾深→顾身等）。"
+    },
+    {
+      "id": "clip-review-ch13_seg06-my48mt3g",
+      "gate": "xl-clip-review",
+      "at": "2026-12-26T09:49:35.308Z",
+      "status": "pass",
+      "detail": "3/3 PASS：u1 5.042s 854x480 24/1 h264+aac/2ch/48000；u2 5.042s 854x480 24/1 h264+aac/2ch/48000；u3 5.042s 854x480 24/1 h264+aac/2ch/48000；原带 AAC 保留；画面按 2fps 10 格接触表（每单元 10 帧）+ ffprobe 规格复核；对白 / 内心独白 / 旁白逐字与 prompt / 字幕一致由静态闸与 STT 复听核对；subtitleTimings 已按词级时间戳校正。v3 首段：u1/u2 两条旁白（原 v2 规划为林晚第一人称内心独白的「画面状态 / 动作描述」→ v3 改第三人称旁白，独立旁白声线画外念出，字幕【…】）；u3 现场对白（沈瑶、林晚）逐字照正文。STT 15/15 文字命中无缺声；3/3 首轮成功。"
+    },
+    {
+      "id": "stitch-ch13_seg06-my48nlsn",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T09:50:12.502Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480 / 24/1 / h264 + aac 2ch 48000Hz（保留 HappyWan 原带音轨，不另配乐）；2203898 B；烧 4 条 ASS（v3 内心独白（）/ 旁白【】）。"
+    },
+    {
+      "id": "stitch-audio-ch13_seg06-my48nlsn",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-26T09:50:12.502Z",
+      "status": "warn",
+      "detail": "audio-qc：u1 clip                -17        -3.9；u2 clip              -16.4        -3.8；u3 clip              -20.2        -7.6；final 15s            -17.2          -4；⚠ u2 → u3 响度差 3.8 LU > 3；结论：通过（警告 1 项）"
+    },
+    {
+      "id": "log-ch13_seg06-my48pygx",
+      "gate": "xl-production-log",
+      "at": "2026-12-26T09:52:02.241Z",
+      "status": "pass",
+      "detail": "入账：frame $0.003 + video $0.0285 = $0.0315（= attempts 合计）；retries(视频 sum(max(0,attemptCount-1))) 0；失败尝试 0 次（$0 或 frame $0.001 已计）；ledger/PROGRESS 已记；下一 xl-verify-evolve。"
+    },
+    {
+      "id": "verify-ch13_seg06-my48qo2m",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-26T09:52:35.422Z",
+      "status": "pass",
+      "detail": "validate-workorder + verify-workorder 通过；3×5s→15.000s / 854×480 / 24fps / h264+AAC 48k stereo；cost $0.0315 = attempts 合计 $0.0315（frame $0.003 + video $0.0285）；frames accepted 3 + clip success 3；subtitleTimings 已按 STT 词级校正；v3 旁白【】/内心独白（）/独立旁白声线。"
+    },
+    {
+      "id": "subtitle-wrap-ch13_seg06-my4a3pye",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T10:30:44.004Z",
+      "status": "pass",
+      "detail": "2026-12-26 用户反馈字幕过长超出屏幕 → 仅改 ASS 显示层：2 行长字幕按标点 `\\N` 换行（2 / 2 行），单行实测宽度 ≤760px（Microsoft YaHei 28；屏幕 854，安全宽 794）；dialogues.text / subtitleTimings.text 原文与时间码未改；从既有 concat.mp4 + 旧成片音轨 -c:a copy 重烧，音频 MD5 不变、成片 15.000s / 854×480 / 24fps；preview 重出；$0、不重生成视频。（当时原成片被 PotPlayer 占用，新版曾暂存 ch13_seg06_15s_wrap.mp4；用户关闭播放器后已换回规范路径 ch13_seg06_15s.mp4，deliverables.finalPath 已更新。hash 已核同并删除 wrap。）"
+    },
+    {
+      "id": "subtitle-wrap-restore-my4aqhjz",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T10:48:26.206Z",
+      "status": "pass",
+      "detail": "用户关闭 PotPlayer 后，已把 ch13_seg06_15s_wrap.mp4 复制回规范路径 ch13_seg06_15s.mp4（hash 相同），删除 wrap；deliverables.finalPath 恢复 assets/renders/ch13/ch13_seg06_15s.mp4。$0。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch13/ch13_seg06_15s.mp4",
+    "subtitlePath": "assets/renders/ch13/ch13_seg06_15s.ass",
+    "previewPath": "assets/renders/ch13/ch13_seg06_15s_preview.png",
+    "openTvProjectId": "proj-04fd4431",
+    "openTvCanvasId": "canvas-1",
+    "openTvNodeId": "s06-final"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 23.6625,
+    "balanceAfterUsd": 23.504,
+    "deltaUsd": 0.1585,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-26T09:52:35.421Z",
+    "note": "共享账号全批余额差：$23.6625 → $23.5040 = $0.1585，与本批 5 段 workorder costUsd 合计 $0.1585 完全一致。单段 attemptsSumUsd 为该段 costUsd；整批 matched=true。"
+  }
+}

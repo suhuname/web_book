@@ -1,0 +1,6 @@
+ch10_seg01 抽听（faster-whisper small，CPU int8，language=zh）
+u1 [0.44-4.62] 风波平息后的日子,我的一切似乎恢复了正常。 (avg_logprob -0.163, no_speech_prob 0.009)
+u2 [1.02-4.66] 但我心里清楚有什么东西不一样了。 (avg_logprob -0.264, no_speech_prob 0.021)
+u3 [0.58-4.70] 可那时的我还不知道,真相远比我想象的更复杂。 (avg_logprob -0.259, no_speech_prob 0.058)
+响度(ebur128): u1 I -18.3 LUFS TPK -7.7 dBFS / u2 I -18.2 TPK -7.1 / u3 I -18.9 TPK -8.7
+RMS: 说话段约 -15~-25 dBFS；句首/句尾底噪约 -37~-40 dBFS；无持续音乐层。

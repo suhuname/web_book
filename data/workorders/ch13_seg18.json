@@ -1,0 +1,486 @@
+{
+  "schemaVersion": 1,
+  "id": "ch13_seg18",
+  "chapter": 13,
+  "segment": 18,
+  "title": "星星为什么降落",
+  "createdAt": "2026-12-26T11:21:58.268Z",
+  "updatedAt": "2026-12-26T14:19:46.516Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_13.json",
+    "composeFile": "data/xl/ch13/seg18/compose.md",
+    "beatsFile": "data/xl/ch13/seg18/beats.md",
+    "promptsFile": "data/xl/ch13/seg18/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true,
+    "subtitleConvention": "v3"
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "近景（顾深站在话筒前，目光认真）",
+      "camera": "缓慢推近",
+      "action": "顾深站在话筒前，目光认真，低沉地说出星星为什么选择降落——然后停顿。",
+      "dialogues": [
+        {
+          "speaker": "顾深",
+          "text": "她说，星星选择降落，不是因为不够亮，而是因为想与大地相遇。所以——",
+          "kind": "spoken"
+        }
+      ],
+      "subtitle": "她说，星星选择降落，不是因为不够亮，而是因为想与大地相遇。所以——",
+      "subtitleTimings": [
+        {
+          "speaker": "顾深",
+          "text": "她说，星星选择降落，不是因为不够亮，而是因为想与大地相遇。所以——",
+          "start": 0,
+          "end": 4.82
+        }
+      ],
+      "prompt": "广州珠江新城五星级酒店宴会厅，暖金色灯光，正中是舞台与话筒，台下一排排圆桌与盛装宾客，灯光如星。近景：30 岁顾深（轮廓分明，剑眉，短黑发，深灰色修身西装，白色衬衫，暗蓝色领带，深灰色西裤，黑色皮鞋） 站在话筒前，目光认真地看着台下，低沉而清晰地开口，说出星星为什么选择降落。说到最后，他的声音慢下来，停了一停。舞台的暖金追光落在他肩上。镜头缓慢推近。全片一个连续镜头，不切镜。画面无任何文字、无字幕、无水印。 声音：顾深，低沉克制的成熟男声，音高中低，标准普通话，语速偏慢，音量中等。顾深开口说（现场对白，日常原声、干声、无回音）：“她说，星星选择降落，不是因为不够亮，而是因为想与大地相遇。所以——” 音效：话筒里低沉清晰的男声、宴会厅极静的底噪。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、舞台背景板文字、大屏幕文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，舞台暖金追光。近景：参考图1的 30 岁顾深（轮廓分明，剑眉，短黑发，深灰色修身西装，白色衬衫，暗蓝色领带，深灰色西裤，黑色皮鞋） 站在话筒前，目光认真而专注地望向台下，手握话筒，深灰西装、白衬衫、暗蓝领带。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、舞台背景板文字、大屏幕文字",
+      "refs": [
+        "gu_suit"
+      ],
+      "framePath": "assets/keyframes/ch13/seg18/u1_f.png",
+      "clipPath": "assets/renders/ch13/seg18/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 0-3 → u1 → u1：顾深「她说，星星选择降落，不是因为不够亮，而是因为想与大地相遇。所以——」。顾深现场对白（固定声线、干声无回音）。（subtitleTimings 已按 STT 词级时间戳校正）｜STT 校时：本地 faster-whisper small 词级时间戳校正 subtitleTimings 起止。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "特写（顾深的目光落在林晚身上，认真得像要把她刻进眼睛里）",
+      "camera": "固定机位",
+      "action": "顾深看着台下的林晚，目光认真得像要把她刻进眼睛里。",
+      "dialogues": [
+        {
+          "speaker": "旁白",
+          "text": "他看着林晚，目光认真得像要把她刻进眼睛里。",
+          "kind": "narration"
+        }
+      ],
+      "subtitle": "【他看着林晚，目光认真得像要把她刻进眼睛里。】",
+      "subtitleTimings": [
+        {
+          "speaker": "旁白",
+          "text": "【他看着林晚，目光认真得像要把她刻进眼睛里。】",
+          "start": 5,
+          "end": 9.74
+        }
+      ],
+      "prompt": "广州珠江新城五星级酒店宴会厅，暖金色灯光，正中是舞台与话筒，台下一排排圆桌与盛装宾客，灯光如星。特写：30 岁顾深（轮廓分明，剑眉，短黑发，深灰色修身西装，白色衬衫，暗蓝色领带，深灰色西裤，黑色皮鞋） 的目光直直落在台下靠前的桌位上，认真、专注，像是要把那个人刻进眼睛里。舞台的光在他深灰西装的轮廓上镀了一层暖边。全片一个连续镜头，镜头固定不动，不切镜。画面无任何文字、无字幕、无水印。 声音：旁白，沉稳清晰的叙述声，音高中等，标准普通话，语速平稳，音量中等。画外旁白，叙述者声音，不是任何角色；画面中人物嘴唇闭合、不对口型：“他看着林晚，目光认真得像要把她刻进眼睛里。” 音效：宴会厅极静的底噪、他轻轻的呼吸。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、舞台背景板文字、大屏幕文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，舞台暖金追光。特写：参考图1的 30 岁顾深（轮廓分明，剑眉，短黑发，深灰色修身西装，白色衬衫，暗蓝色领带，深灰色西裤，黑色皮鞋） 的脸与目光，他望向台下，神情认真而专注，眼里映着灯光；深灰西装的领口与暗蓝领带在画面下缘。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、舞台背景板文字、大屏幕文字",
+      "refs": [
+        "gu_suit"
+      ],
+      "framePath": "assets/keyframes/ch13/seg18/u2_f.png",
+      "clipPath": "assets/renders/ch13/seg18/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 2,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 3-6 → u2 → u2：旁白「他看着林晚，目光认真得像要把她刻进眼睛里。」。旁白（第三人称、独立旁白声线画外念出、不对口型、字幕【…】）。（subtitleTimings 已按 STT 词级时间戳校正）｜STT 校时：本地 faster-whisper small 词级时间戳校正 subtitleTimings 起止。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "中景（顾深走下舞台，在全场目光中一步一步走向靠前桌位）",
+      "camera": "镜头跟随顾深横移，往后拉出满堂宾客的注视",
+      "action": "顾深走下舞台，在全场宾客的注视下，一步一步走到林晚面前站定。",
+      "dialogues": [
+        {
+          "speaker": "旁白",
+          "text": "他走下舞台，在全场目光的注视下，一步一步走到林晚面前。",
+          "kind": "narration"
+        }
+      ],
+      "subtitle": "【他走下舞台，在全场目光的注视下，一步一步走到林晚面前。】",
+      "subtitleTimings": [
+        {
+          "speaker": "旁白",
+          "text": "【他走下舞台，在全场目光的注视下，一步一步走到林晚面前。】",
+          "start": 10,
+          "end": 14.8
+        }
+      ],
+      "prompt": "广州珠江新城五星级酒店宴会厅内，暖金色灯光，天花板上垂下满天星般的灯饰，圆桌铺着白桌布，座无虚席的盛装宾客，靠前的桌位。中景：30 岁顾深（轮廓分明，剑眉，短黑发，深灰色修身西装，白色衬衫，暗蓝色领带，深灰色西裤，黑色皮鞋） 从舞台侧面走下来，穿过一排排圆桌，在全场目光的注视下，一步一步走向靠前的桌位。宾客们纷纷侧头看他。画面尽头，28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 站在餐桌旁，看着他走近。镜头跟随顾深横移。全片一个连续镜头，不切镜。画面无任何文字、无字幕、无水印。林晚全程嘴唇闭合、嘴唇静止、不对口型。 声音：旁白，沉稳清晰的叙述声，音高中等，标准普通话，语速平稳，音量中等。画外旁白，叙述者声音，不是任何角色；画面中人物嘴唇闭合、不对口型：“他走下舞台，在全场目光的注视下，一步一步走到林晚面前。” 音效：皮鞋踏在地毯上的脚步声、宾客低声的议论、衣料摩擦声。无背景音乐。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、舞台背景板文字、大屏幕文字、桌牌文字",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，暖金灯光。中景：参考图1的 30 岁顾深（轮廓分明，剑眉，短黑发，深灰色修身西装，白色衬衫，暗蓝色领带，深灰色西裤，黑色皮鞋） 正穿过圆桌之间的过道，朝靠前的桌位走来，深灰西装在灯光下挺拔；宾客们坐在两侧侧头看他；画面尽头是参考图2的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 站在餐桌旁望向他的身影。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、舞台背景板文字、大屏幕文字、桌牌文字",
+      "refs": [
+        "gu_suit",
+        "lin_gala"
+      ],
+      "framePath": "assets/keyframes/ch13/seg18/u3_f.png",
+      "clipPath": "assets/renders/ch13/seg18/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 6-15 → u3 → u3：旁白「他走下舞台，在全场目光的注视下，一步一步走到林晚面前。」。旁白（第三人称、独立旁白声线画外念出、不对口型、字幕【…】）。（subtitleTimings 已按 STT 词级时间戳校正）｜STT 校时：本地 faster-whisper small 词级时间戳校正 subtitleTimings 起止。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch13/seg18/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "ea72943f-7af4-41aa-9611-539202bc5154",
+      "status": "accepted",
+      "createdAt": "2026-12-26T11:26:55.955Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s18-frame-u1",
+      "openTvRelativePath": "assets/images/s18-frame-u1-1-0247d2.jpg",
+      "referenceImages": [
+        "assets/role/顾深_全身_深灰西装.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，舞台暖金追光。近景：参考图1的 30 岁顾深（轮廓分明，剑眉，短黑发，深灰色修身西装，白色衬衫，暗蓝色领带，深灰色西裤，黑色皮鞋） 站在话筒前，目光认真而专注地望向台下，手握话筒，深灰西装、白衬衫、暗蓝领带。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、舞台背景板文字、大屏幕文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch13/seg18/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "2f1fda69-e242-44b0-844e-8b7de38d6e22",
+      "status": "accepted",
+      "createdAt": "2026-12-26T11:27:05.976Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s18-frame-u2",
+      "openTvRelativePath": "assets/images/s18-frame-u2-1-b14fc3.jpg",
+      "referenceImages": [
+        "assets/role/顾深_全身_深灰西装.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，舞台暖金追光。特写：参考图1的 30 岁顾深（轮廓分明，剑眉，短黑发，深灰色修身西装，白色衬衫，暗蓝色领带，深灰色西裤，黑色皮鞋） 的脸与目光，他望向台下，神情认真而专注，眼里映着灯光；深灰西装的领口与暗蓝领带在画面下缘。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、舞台背景板文字、大屏幕文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch13/seg18/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "0faaa9f2-dc22-4660-a85a-229eeb739e28",
+      "status": "accepted",
+      "createdAt": "2026-12-26T11:27:07.899Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s18-frame-u3",
+      "openTvRelativePath": "assets/images/s18-frame-u3-1-b615ca.jpg",
+      "referenceImages": [
+        "assets/role/顾深_全身_深灰西装.png",
+        "assets/role/林晚_全身_深蓝礼服.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，都市电影实拍。广州珠江新城五星级酒店宴会厅，暖金灯光。中景：参考图1的 30 岁顾深（轮廓分明，剑眉，短黑发，深灰色修身西装，白色衬衫，暗蓝色领带，深灰色西裤，黑色皮鞋） 正穿过圆桌之间的过道，朝靠前的桌位走来，深灰西装在灯光下挺拔；宾客们坐在两侧侧头看他；画面尽头是参考图2的 28 岁林晚（清瘦鹅蛋脸，白皙肤色，中长黑发低马尾，深蓝色缎面及膝连衣裙，简洁利落的小方领、短袖、收腰 A 字裙摆，淡雅妆容，裸色低跟鞋） 站在餐桌旁望向他的身影。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、舞台背景板文字、大屏幕文字、桌牌文字",
+      "note": "v1 accepted（首帧 QC 通过：脸/服装/站位/光色/无字）"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch13/seg18/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "4f0c1752-9869-4cbb-a9e5-32da8f6d0c01",
+      "status": "pass",
+      "createdAt": "2026-12-26T12:06:42.468Z",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s18-video-u1",
+      "openTvRelativePath": "assets/videos/s18-video-u1-1-708257.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch13/seg18/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "4325515d-c6ac-4c85-b144-3e89b45d924f",
+      "status": "pass",
+      "createdAt": "2026-12-26T12:07:14.462Z",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s18-video-u3",
+      "openTvRelativePath": "assets/videos/s18-video-u3-1-e292a4.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch13/seg18/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "b6f864f8-de7b-4aef-a272-40860acf804f",
+      "status": "pass",
+      "createdAt": "2026-12-26T12:19:42.821Z",
+      "openTvProjectId": "proj-04fd4431",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s18-video-u2",
+      "openTvRelativePath": "assets/videos/s18-video-u2-1-8d80e5.mp4",
+      "mimeType": "video/mp4",
+      "videoCodec": "h264",
+      "fps": "24/1",
+      "audioTracks": "aac/2ch/48000"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "ea72943f-7af4-41aa-9611-539202bc5154",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T11:26:55.955Z",
+      "finishedAt": "2026-12-26T11:27:54.054Z",
+      "durationMs": 58099
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "2f1fda69-e242-44b0-844e-8b7de38d6e22",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T11:27:05.976Z",
+      "finishedAt": "2026-12-26T11:28:00.060Z",
+      "durationMs": 54084
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "0faaa9f2-dc22-4660-a85a-229eeb739e28",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-26T11:27:07.899Z",
+      "finishedAt": "2026-12-26T11:28:22.002Z",
+      "durationMs": 74103
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "status": "failed",
+      "costUsd": 0,
+      "reason": "Cannot verify the original workspace. Check access and run again.",
+      "startedAt": "2026-12-26T12:06:52.458Z",
+      "finishedAt": "2026-12-26T12:08:06.561Z",
+      "durationMs": 74103,
+      "jobId": "3ea09161-425a-44e8-9b55-04387cfd2719"
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "4f0c1752-9869-4cbb-a9e5-32da8f6d0c01",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T12:06:42.468Z",
+      "finishedAt": "2026-12-26T12:10:30.718Z",
+      "durationMs": 228250
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "4325515d-c6ac-4c85-b144-3e89b45d924f",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T12:07:14.462Z",
+      "finishedAt": "2026-12-26T12:11:22.733Z",
+      "durationMs": 248271
+    },
+    {
+      "id": "att-clip-u2-2",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 2,
+      "model": "opendesign:happywan-lite",
+      "jobId": "b6f864f8-de7b-4aef-a272-40860acf804f",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-26T12:19:42.821Z",
+      "finishedAt": "2026-12-26T12:19:42.821Z",
+      "durationMs": 0
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch13_seg18-my4bxm3h",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-26T11:21:58.301Z",
+      "status": "pass",
+      "detail": "五节拍齐全（0-3/3-6/6-9/9-12/12-15）；按 ch_13.json 续拆；对白逐字正文；v3 归属四问：状态 / 动作描述为旁白（第三人称、【…】），人物心里的话为内心独白（第一人称、（））；服装按定妆图。"
+    },
+    {
+      "id": "prompts-ch13_seg18-my4bxm78",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-26T11:21:58.436Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 3 行（现场对白逐字 + v3 内心独白（）/ 旁白【】）/ 共 70 字 ≤70 / 音效 / 负向词含背景音乐、配乐、BGM / 内心独白含更轻更内收 + 更重回音混响 / 旁白含旁白声线 + 叙述者 + 不对口型。"
+    },
+    {
+      "id": "units-ch13_seg18-my4bxm91",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-26T11:21:58.501Z",
+      "status": "pass",
+      "detail": "3×5s（0-5/5-10/10-15）连续；v3 归属：现场对白 kind:spoken、内心独白 kind:inner（）+ 内心独白声线原句、旁白 kind:narration（speaker 旁白、【】、旁白声线画外念出）；固定声线短语 + 原文 + 音效；negativePrompt 含背景音乐、配乐、BGM，不压旁白 / 回音；subtitleTimings 初排。"
+    },
+    {
+      "id": "firstframe-ch13_seg18-my4cyitm",
+      "gate": "xl-firstframe",
+      "at": "2026-12-26T11:50:40.330Z",
+      "status": "pass",
+      "detail": "首帧 3 张 accepted（u1:1344x756 u2:1344x756 u3:1344x756）：已看图检查脸部 / 服装 / 站位 / 光色 / 无字；frames[] 与 attempts[] 回填，unit frame_ready → xl-video-gate。"
+    },
+    {
+      "id": "gate-u1-ch13_seg18-my4cyyba",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T11:51:00.406Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch13/seg18/u1_f.png），参考图 gu_suit；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；现场对白（固定声线短语 + 逐字原文，干声无回音）；negativePrompt 含背景音乐、配乐、BGM、不回压回音 / 旁白。"
+    },
+    {
+      "id": "gate-u2-ch13_seg18-my4cyyba",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T11:51:00.406Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch13/seg18/u2_f.png），参考图 gu_suit；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；旁白（第三人称、独立旁白声线画外念出、不是角色声线、字幕【…】）；negativePrompt 含背景音乐、配乐、BGM、不回压回音 / 旁白。"
+    },
+    {
+      "id": "gate-u3-ch13_seg18-my4cyyba",
+      "gate": "xl-video-gate",
+      "at": "2026-12-26T11:51:00.406Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch13/seg18/u3_f.png），参考图 gu_suit+lin_gala；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；旁白（第三人称、独立旁白声线画外念出、不是角色声线、字幕【…】）；negativePrompt 含背景音乐、配乐、BGM、不回压回音 / 旁白。"
+    },
+    {
+      "id": "stt-timing-ch13_seg18-my4i0w0y",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T14:12:28.834Z",
+      "status": "pass",
+      "detail": "STT 校时（faster-whisper small 本地 CPU，词级时间戳）：3 条 dialogue 全覆盖、顺序一致；subtitleTimings 入点/出点按实际出声词级校正；旁白与内心独白、现场对白都有人声；同音误识不计。"
+    },
+    {
+      "id": "clip-review-ch13_seg18-my4i1s38",
+      "gate": "xl-clip-review",
+      "at": "2026-12-26T14:13:10.388Z",
+      "status": "pass",
+      "detail": "3/3 PASS：u1 5.042s 854x480 24/1 h264+aac/2ch/48000；u2 5.042s 854x480 24/1 h264+aac/2ch/48000；u3 5.042s 854x480 24/1 h264+aac/2ch/48000；原带 AAC 保留；画面按 2fps 10 格接触表（每单元 10 帧）+ ffprobe 规格复核；对白 / 内心独白 / 旁白逐字与 prompt / 字幕一致由静态闸与 STT 复听核对；subtitleTimings 已按词级时间戳校正。v3 归属：u1：现场对白（顾深）；u2：旁白；u3：旁白。"
+    },
+    {
+      "id": "stitch-ch13_seg18-my4i3c6i",
+      "gate": "xl-stitch",
+      "at": "2026-12-26T14:14:23.082Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480 / 24/1 / h264 + aac 2ch 48000Hz（保留 HappyWan 原带音轨，不另配乐）；1989070 B；烧 3 条 ASS（v2 独白带全角括号）。"
+    },
+    {
+      "id": "stitch-audio-ch13_seg18-my4i3c6i",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-26T14:14:23.082Z",
+      "status": "warn",
+      "detail": "audio-qc：u1 clip              -19.3        -6.5；u2 clip                -17        -3.8；u3 clip              -19.1        -5.1；final 15s            -18.5          -4；⚠ 成片 integrated -18.5 LUFS 不在建议 -18 ~ -14（偏小）；结论：通过（警告 1 项）"
+    },
+    {
+      "id": "log-ch13_seg18-my4i6wri",
+      "gate": "xl-production-log",
+      "at": "2026-12-26T14:17:09.726Z",
+      "status": "pass",
+      "detail": "入账：frame $0.003 + video $0.0285 = $0.0315（= attempts 合计）；retries(视频 sum(max(0,attemptCount-1))) 1；失败尝试 1 次（frame 失败含 $0.001 已计；video 失败 $0）；ledger/PROGRESS 已记；下一 xl-verify-evolve。"
+    },
+    {
+      "id": "verify-ch13_seg18-my4i8lxz",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-26T14:18:29.015Z",
+      "status": "pass",
+      "detail": "validate-workorder + verify-workorder 通过；3×5s→15.000s / 854×480 / 24fps / h264+AAC 48k stereo；cost $0.0315 = attempts 合计 $0.0315（frame $0.003 + video $0.0285）；frames success 3、clip success 3；STT 校时 3 条；v3 旁白【】/内心独白（）/现场对白无括号；原带 AAC。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch13/ch13_seg18_15s.mp4",
+    "subtitlePath": "assets/renders/ch13/ch13_seg18_15s.ass",
+    "previewPath": "assets/renders/ch13/ch13_seg18_15s_preview.png",
+    "openTvProjectId": "proj-04fd4431",
+    "openTvCanvasId": "canvas-1",
+    "openTvNodeId": "s18-final"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 23.504,
+    "balanceAfterUsd": 21.83,
+    "deltaUsd": 1.674,
+    "attemptsSumUsd": 0.0315,
+    "matched": false,
+    "checkedAt": "2026-12-26T14:18:23.552Z",
+    "note": "余额为共享账号读数：开工前快照 $23.5040（2026-12-26T11:22:19Z）→ 收尾 $21.8300，差 $1.6740。本批 seg11–38 workorder attempts 合计 $1.3415；余额差比 workorder 多 $0.3325，为同账号并行其他项目（ch14 等）消耗，未能逐项归因；单段 matched 仅按本段 costUsd 对整批余额差比较，因此 false，仅作参考；单段 attempts 合计 = costUsd。本轮重生成可核对：重试窗口起点 $21.9440 → 收尾 $21.8300，差 $0.1140 = 12 次成功新生成 × $0.0095，逐条一致。",
+    "sharedAccount": true
+  }
+}

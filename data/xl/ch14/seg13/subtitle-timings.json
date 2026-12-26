@@ -1,0 +1,44 @@
+[
+  {
+    "speaker": "周明",
+    "text": "林姐，脸红了啊？",
+    "start": 1.4,
+    "end": 3.34,
+    "placement": "raised",
+    "style": "Elevated"
+  },
+  {
+    "speaker": "旁白",
+    "text": "【周明凑过来，压着嗓子打趣林晚。】",
+    "start": 1.71,
+    "end": 4.65
+  },
+  {
+    "speaker": "林晚",
+    "text": "没有！",
+    "start": 5,
+    "end": 5.82,
+    "placement": "raised",
+    "style": "Elevated"
+  },
+  {
+    "speaker": "林晚",
+    "text": "空调开太足，热的。",
+    "start": 6.44,
+    "end": 9.12,
+    "placement": "raised",
+    "style": "Elevated"
+  },
+  {
+    "speaker": "旁白",
+    "text": "【林晚瞪了他一眼。】",
+    "start": 7.95,
+    "end": 9.8
+  },
+  {
+    "speaker": "旁白",
+    "text": "【周明憋着笑缩回座位，林晚看见顾深也不动声色地翘着嘴角。】",
+    "start": 10.3,
+    "end": 14.75
+  }
+]

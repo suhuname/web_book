@@ -1,0 +1,118 @@
+{
+  "project": "星落之城 第五章 片段02 老西关",
+  "style": "cinematic",
+  "model": "MiniMax-H3-Lite",
+  "resolution": "480P",
+  "ratio": "16:9",
+  "duration": 4,
+  "shots": [
+    {
+      "id": "s02-u1",
+      "title": "出站",
+      "description": "中景，自动扶梯从地铁站里缓缓升到地面，女人背着帆布包站在扶梯上，抬头看向街面，晨光从出口涌进来，她微微眯眼",
+      "soundscape": "扶梯机械的嗡鸣、站外的街道车流、鞋底踩在扶梯金属踏板上的轻响",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景固定",
+          "action": "扶梯上升，她抬头"
+        },
+        {
+          "at": 2.0,
+          "camera": "轻微跟摇",
+          "action": "她随扶梯到顶，眯了下眼"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s02_u1_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261117_232857_s02-u1_出站.mp4",
+      "task_id": "464389968544355",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s02-u2",
+      "title": "窄巷",
+      "description": "中景跟拍，镜头跟着她走进老西关的窄巷，两侧是斑驳的瓷砖墙和半卷的卷闸门，头顶电线交错，她侧头打量，脚步放慢",
+      "soundscape": "窄巷里的回声、卷闸门被风轻轻碰响、远处传来麻将牌碰撞声、拖鞋踩过石板",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "中景跟拍",
+          "action": "她走进巷子，侧头看两边"
+        },
+        {
+          "at": 2.2,
+          "camera": "轻微推近",
+          "action": "脚步放慢，光斑扫过她的肩"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s02_u2_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261117_232957_s02-u2_窄巷.mp4",
+      "task_id": "464390446658121",
+      "cost": 0.64,
+      "error": ""
+    },
+    {
+      "id": "s02-u3",
+      "title": "择菜与麻将",
+      "description": "固定中景，阿婆坐在自家门口的小凳上择菜，脚边的橘猫眯着眼打盹，镜头缓慢横摇到巷子深处，骑楼下的一桌老人正在打麻将，光斑从檐口漏下来",
+      "soundscape": "择菜的沙沙声、猫的低低呼噜、麻将牌碰撞声、老人的吆喝声",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "固定中景",
+          "action": "阿婆低头择菜，猫在脚边不动"
+        },
+        {
+          "at": 3.0,
+          "camera": "缓慢横摇",
+          "action": "摇到巷子深处打麻将的一桌人"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s02_u3_f.png",
+      "last_frame": "",
+      "duration": 6,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261117_233028_s02-u3_择菜与麻将.mp4",
+      "task_id": "464390307254887",
+      "cost": 0.96,
+      "error": ""
+    },
+    {
+      "id": "s02-u4",
+      "title": "拍猫",
+      "description": "低机位近景，她蹲下来举起相机对准地上打盹的橘猫，按下快门，檐口的光斑落在猫背和她的手背上",
+      "soundscape": "快门咔嚓一声、猫的呼噜声、巷子深处电视机的隐约声响",
+      "music": "none",
+      "beats": [
+        {
+          "at": 0,
+          "camera": "低机位近景",
+          "action": "她举相机对准猫"
+        },
+        {
+          "at": 2.0,
+          "camera": "固定",
+          "action": "按下快门，猫耳朵动了一下"
+        }
+      ],
+      "first_frame": "E:\\Project\\web_book_new\\assets\\keyframes\\ch5\\s02_u4_f.png",
+      "last_frame": "",
+      "duration": 4,
+      "status": "succeeded",
+      "file": "E:\\Project\\video_gen\\output\\20261117_233105_s02-u4_拍猫.mp4",
+      "task_id": "464390696247886",
+      "cost": 0.64,
+      "error": ""
+    }
+  ]
+}

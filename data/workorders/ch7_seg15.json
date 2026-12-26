@@ -1,0 +1,430 @@
+{
+  "schemaVersion": 1,
+  "id": "ch7_seg15",
+  "chapter": 7,
+  "segment": 15,
+  "title": "小心",
+  "createdAt": "2026-12-24T19:07:38.356Z",
+  "updatedAt": "2026-12-25T11:55:32.778Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_7.json",
+    "composeFile": "data/xl/ch7/seg15/compose.md",
+    "storyboardRef": "data/storyboard_ch7.md",
+    "beatsFile": "data/xl/ch7/seg15/beats.md",
+    "promptsFile": "data/xl/ch7/seg15/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "特写→中景（手、拥抱）",
+      "camera": "固定，轻微手持",
+      "action": "一只从上方伸来的手稳稳抓住她的手腕；强劲的力道把她拉回去，她撞进一个坚实的怀抱，鼻尖撞到胸口。",
+      "dialogues": [],
+      "subtitle": "",
+      "subtitleTimings": [],
+      "prompt": "增城白水寨陡峭石阶，白天，密林树影，水汽，低饱和偏青，35mm 胶片质感，浅景深，都市电影实拍。特写转中景：林晚（28 岁，清瘦鹅蛋脸，中长黑发扎高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤，白色运动鞋）在湿滑的石阶上向后仰倒，一只从画面上方伸来的手稳稳抓住了她的手腕；强劲的力道把她拉了回去，她整个人撞进一个坚实的怀抱，鼻尖撞到了对方的胸口。对方是顾深（30 岁，轮廓分明，深灰色棒球帽，深灰色长袖运动上衣，深灰色运动长裤，左腕黑色运动手表）。全片一个连续镜头，镜头固定，轻微手持，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨陡峭石阶，白天，密林树影，水汽。特写：参考图1的 30 岁顾深（深灰色棒球帽，深灰色长袖运动上衣，左腕黑色运动手表）的一只手从画面上方伸下来，稳稳地抓住参考图2的 28 岁林晚（高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤）的手腕；林晚的身体向后仰，正在失去平衡。背景是陡峭石阶、铁链和密林，水雾弥漫。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "gu_sport",
+        "lin_sport"
+      ],
+      "framePath": "assets/keyframes/ch7/seg15/u1_f.png",
+      "clipPath": "assets/renders/ch7/seg15/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 0-3（手抓住手腕）+ 3-6（被拉回去、撞进怀抱）并入 u1。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "近景（双人，环腰拥抱）",
+      "camera": "固定，极缓慢推近",
+      "action": "他的手臂环在她腰间，低声说“小心。”；她抬头，他低声叮嘱“路很滑，注意脚下。”",
+      "dialogues": [
+        {
+          "speaker": "顾深",
+          "text": "小心。"
+        },
+        {
+          "speaker": "顾深",
+          "text": "路很滑，注意脚下。"
+        }
+      ],
+      "subtitle": "小心。\n路很滑，注意脚下。",
+      "subtitleTimings": [
+        {
+          "speaker": "顾深",
+          "text": "小心。",
+          "start": 5.6,
+          "end": 6.9
+        },
+        {
+          "speaker": "顾深",
+          "text": "路很滑，注意脚下。",
+          "start": 7.8,
+          "end": 9.9
+        }
+      ],
+      "prompt": "增城白水寨陡峭石阶，白天，密林树影，水汽，低饱和偏青，35mm 胶片质感，浅景深，都市电影实拍。近景双人：顾深（30 岁，轮廓分明，深灰色棒球帽，深灰色长袖运动上衣，左腕黑色运动手表）一只手稳稳环在林晚的腰间，把她护在怀里；林晚（28 岁，清瘦鹅蛋脸，中长黑发扎高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤）的鼻尖抵在他胸口，双手下意识地抓着他的衣角，随后缓缓抬起头看向他。顾深，低沉克制的成熟男声，音高中低，标准普通话，语速偏慢，音量中等。顾深低头看着她，声音低沉：“小心。”他顿了顿，又叮嘱道：“路很滑，注意脚下。”全片一个连续镜头，镜头极缓慢推近，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨陡峭石阶，白天，密林树影，水汽。近景双人：参考图1的 30 岁顾深（深灰色棒球帽，深灰色长袖运动上衣，左腕黑色运动手表）一只手稳稳环在参考图2的 28 岁林晚（高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤）的腰间，把她护在怀里；林晚的鼻尖抵在他胸口，双手抓着他的衣角，正缓缓抬头看向他。背景是虚化的石阶、铁链与密林，水汽弥漫。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "gu_sport",
+        "lin_sport"
+      ],
+      "framePath": "assets/keyframes/ch7/seg15/u2_f.png",
+      "clipPath": "assets/renders/ch7/seg15/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 6-9（手臂环在腰间，“小心。”）+ 9-12（她抬头，“路很滑，注意脚下。”）并入 u2。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（双人，松开）",
+      "camera": "固定",
+      "action": "他松开手，退后半步；她低下头，轻声说“……谢谢。”，手还残留着掌心的温度。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "……谢谢。"
+        }
+      ],
+      "subtitle": "……谢谢。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚",
+          "text": "……谢谢。",
+          "start": 11.5,
+          "end": 13.7
+        }
+      ],
+      "prompt": "增城白水寨陡峭石阶，白天，密林树影，水汽，低饱和偏青，35mm 胶片质感，浅景深，都市电影实拍。近景双人：画面左侧的顾深（30 岁，轮廓分明，深灰色棒球帽，深灰色长袖运动上衣，左腕黑色运动手表）慢慢松开手，退后半步，恢复平时的距离，帽檐下看不出情绪；画面右侧的林晚（28 岁，清瘦鹅蛋脸，中长黑发扎高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤）低下头，不敢看他的眼睛，手指轻轻蜷起，像还残留着掌心的温度。林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚低着头轻声说：“……谢谢。”全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨陡峭石阶，白天，密林树影，水汽。近景双人：画面左侧是参考图1的 30 岁顾深（深灰色棒球帽，深灰色长袖运动上衣，左腕黑色运动手表），他刚松开手，退后半步；画面右侧是参考图2的 28 岁林晚（高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤），她低着头，手指微微蜷起。背景是陡峭石阶与密林，水汽弥漫。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "gu_sport",
+        "lin_sport"
+      ],
+      "framePath": "assets/keyframes/ch7/seg15/u3_f.png",
+      "clipPath": "assets/renders/ch7/seg15/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 12-15（他松开手退后半步，她低头“……谢谢。”）归 u3。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch7/seg15/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "082e8281-57d6-4e6d-9c21-cde5ae3b5914",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:19:52.501Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s15-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-d69bee.jpg",
+      "referenceImages": [
+        "assets/role/顾深_全身_运动.png",
+        "assets/role/林晚_全身_运动.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨陡峭石阶，白天，密林树影，水汽。特写：参考图1的 30 岁顾深（深灰色棒球帽，深灰色长袖运动上衣，左腕黑色运动手表）的一只手从画面上方伸下来，稳稳地抓住参考图2的 28 岁林晚（高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤）的手腕；林晚的身体向后仰，正在失去平衡。背景是陡峭石阶、铁链和密林，水雾弥漫。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch7/seg15/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "8a2fd960-7c75-4d63-b1f2-ec7a72116258",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:19:54.505Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s15-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-fde0e0.jpg",
+      "referenceImages": [
+        "assets/role/顾深_全身_运动.png",
+        "assets/role/林晚_全身_运动.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨陡峭石阶，白天，密林树影，水汽。近景双人：参考图1的 30 岁顾深（深灰色棒球帽，深灰色长袖运动上衣，左腕黑色运动手表）一只手稳稳环在参考图2的 28 岁林晚（高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤）的腰间，把她护在怀里；林晚的鼻尖抵在他胸口，双手抓着他的衣角，正缓缓抬头看向他。背景是虚化的石阶、铁链与密林，水汽弥漫。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch7/seg15/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "08a9df49-fb79-41b9-8305-b6d177dda776",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:19:56.508Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s15-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-56711c.jpg",
+      "referenceImages": [
+        "assets/role/顾深_全身_运动.png",
+        "assets/role/林晚_全身_运动.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨陡峭石阶，白天，密林树影，水汽。近景双人：画面左侧是参考图1的 30 岁顾深（深灰色棒球帽，深灰色长袖运动上衣，左腕黑色运动手表），他刚松开手，退后半步；画面右侧是参考图2的 28 岁林晚（高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤），她低着头，手指微微蜷起。背景是陡峭石阶与密林，水汽弥漫。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch7/seg15/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "4343641d-6ced-4b99-920b-d17b030c9b41",
+      "status": "pass",
+      "createdAt": "2026-12-24T19:47:04.010Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s15-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-2fe7fb.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch7/seg15/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "b9ca7664-75c7-482a-8fde-e11be7d822ce",
+      "status": "pass",
+      "createdAt": "2026-12-24T19:47:07.942Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s15-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-35d186.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch7/seg15/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "f4ce88c1-18d3-4fc9-aafb-0026739ba185",
+      "status": "pass",
+      "createdAt": "2026-12-24T19:47:38.077Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s15-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-ccf81a.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "082e8281-57d6-4e6d-9c21-cde5ae3b5914",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:19:52.501Z",
+      "finishedAt": "2026-12-24T19:21:34.606Z",
+      "durationMs": 102106
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "8a2fd960-7c75-4d63-b1f2-ec7a72116258",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:19:54.505Z",
+      "finishedAt": "2026-12-24T19:20:44.561Z",
+      "durationMs": 50056
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "08a9df49-fb79-41b9-8305-b6d177dda776",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:19:56.508Z",
+      "finishedAt": "2026-12-24T19:20:40.554Z",
+      "durationMs": 44046
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "4343641d-6ced-4b99-920b-d17b030c9b41",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:47:04.010Z",
+      "finishedAt": "2026-12-24T19:51:52.355Z",
+      "durationMs": 288345,
+      "reason": "顾深的手从画面上方伸来抓住林晚手腕，把她拉回；她撞进他怀里，动作连贯，衣装与石阶背景接。 "
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "b9ca7664-75c7-482a-8fde-e11be7d822ce",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:47:07.942Z",
+      "finishedAt": "2026-12-24T19:52:26.311Z",
+      "durationMs": 318369,
+      "reason": "顾深手臂环在她腰间；他低声“小心”“路很滑，注意脚下”，她抬头；近景双人情绪与口型到位。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "f4ce88c1-18d3-4fc9-aafb-0026739ba185",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:47:38.077Z",
+      "finishedAt": "2026-12-24T19:52:26.421Z",
+      "durationMs": 288344,
+      "reason": "两人分开半步；林晚低头说“……谢谢。”顾深退开站定，姿态回到克制，情绪落地。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch7_seg15-my1xorgo",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T19:07:38.376Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_7.json；服装按定妆图；只读复用 data/storyboard_ch7.md 对应片段。"
+    },
+    {
+      "id": "prompts-ch7_seg15-my1xorgo",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T19:07:38.376Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 3 行逐字命中 ch_7.json / 台词 11 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch7_seg15-my1ynnas",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:45.940Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch7/seg15/u1_f.png），参考图 gu_sport+lin_sport；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u2-ch7_seg15-my1ynnas",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:45.940Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch7/seg15/u2_f.png），参考图 gu_sport+lin_sport；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u3-ch7_seg15-my1ynnas",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:45.940Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch7/seg15/u3_f.png），参考图 gu_sport+lin_sport；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "clip-review-ch7_seg15-my1zk84z",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T20:00:05.937Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch7_seg15-my1zkb8f",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T20:00:09.951Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac；2887665 B；烧 3 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch7_seg15-my1zkjd2",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T20:00:20.486Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch7_seg15 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-005-batch-ch7-06-18-ch8.md。"
+    },
+    {
+      "id": "verify-ch7_seg15-my1zkjn9",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T20:00:20.852Z",
+      "status": "pass",
+      "detail": "validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264+aac / cost $0.0315 / attempts 6）；余额滚动差一致；无技能改动。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch7/ch7_seg15_15s.mp4",
+    "subtitlePath": "assets/renders/ch7/ch7_seg15_15s.ass",
+    "previewPath": "assets/renders/ch7/ch7_seg15_15s_preview.png"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 28.4675,
+    "balanceAfterUsd": 28.436,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T20:00:20.852Z",
+    "note": "批次滚动余额：期初 $28.753（opentv doctor 2026-12-25 02:52 实测）→ 定妆补充 $0.002 → 28.751；本段按 attempts 合计滚动扣减，批次结束 opentv doctor 余额实测复核一致。"
+  }
+}

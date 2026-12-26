@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+Style: Elevated,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,92,1
+Style: Message,Microsoft YaHei,26,&H001B1B1B,&H000000FF,&H00F4F1EA,&H00000000,0,0,0,0,100,100,0,0,3,15,0,2,32,32,24,1
+Style: MessageLeft,Microsoft YaHei,26,&H001B1B1B,&H000000FF,&H00F4F1EA,&H00000000,0,0,0,0,100,100,0,0,3,15,0,1,32,32,59,1
+Style: MessageTop,Microsoft YaHei,28,&H001B1B1B,&H000000FF,&H00F4F1EA,&H00000000,0,0,0,0,100,100,0,0,3,34,0,7,44,44,334,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.30,0:00:05.00,Message,,0,0,0,,{\b1}苏漫：{\b0}怎么样？见面了吗？说话了吗？气氛尴尬吗？？？
+Dialogue: 1,0:00:05.30,0:00:10.00,MessageLeft,,0,0,0,,{\b1}林晚：{\b0}见了，说了，尴尬。
+Dialogue: 1,0:00:10.30,0:00:15.00,MessageTop,,0,0,0,,{\b1}苏漫：{\b0}林晚你是不是有什么大病？人家等了你三年，\N你就回他一个'挺好的'？
+Dialogue: 0,0:00:13.30,0:00:14.65,Default,,0,0,0,,{\fad(120,120)}我盯着那行字，不知道该回什么。

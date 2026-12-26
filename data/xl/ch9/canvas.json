@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "chapter": 9,
+  "title": "第九章 风波骤起",
+  "openTvProjectId": "proj-be9c3c20",
+  "openTvCanvasId": "canvas-1",
+  "canvasName": "第九章 · 全章",
+  "nodeIdRule": "成片 s{SS}-final；新段 s{SS}-frame-u{K} / s{SS}-video-u{K}；参考图全章共用 ref-{key}。合并时种子段的旧 id 保留（ch9_seg01: frame-u{K} / video-u{K}）；ch7_seg01 旧试片 s01-trial-shot1 / s01-trial-h3。",
+  "seedSegment": "ch9_seg01",
+  "mergedFrom": 35,
+  "migratedAt": "2026-12-25T11:55:54.592Z",
+  "adoptedFrom": "旧分段项目合并（每段 3 首帧 + 3×5s clips，全章同一 canvas）；原分段项目已删除，备份 temp/xl-canvas-migration-20261225/backup/"
+}

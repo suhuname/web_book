@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 1,
+  "id": "ch9_seg24",
+  "chapter": 9,
+  "segment": 24,
+  "title": "走廊上的谢谢",
+  "createdAt": "2026-12-24T21:21:30.193Z",
+  "updatedAt": "2026-12-24T22:56:43.946Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_9.json",
+    "composeFile": "data/xl/ch9/seg24/compose.md",
+    "beatsFile": "data/xl/ch9/seg24/beats.md",
+    "promptsFile": "data/xl/ch9/seg24/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "中景（走廊，林晚追上沈瑶）",
+      "camera": "固定",
+      "action": "散会后，林晚在走廊上快步追上走在前面的沈瑶，伸手轻轻叫住她；沈瑶没有回头。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "沈瑶——"
+        }
+      ],
+      "subtitle": "沈瑶——",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "散会后，林晚在走廊上追上了沈瑶。",
+          "start": 0.35,
+          "end": 3.3
+        },
+        {
+          "speaker": "林晚",
+          "text": "沈瑶——",
+          "start": 3.48,
+          "end": 4.75
+        }
+      ],
+      "prompt": "星澜文化走廊，白天，一侧是落地窗，冷白顶光混着日光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景：散会后，林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）在走廊上快步追上走在前面的沈瑶（28 岁，高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）；沈瑶背对镜头往前走，林晚在她身后两步停下来。林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚轻声叫住她：“沈瑶——”沈瑶的脚步放慢了一点。全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化走廊，白天，一侧是落地窗。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）在走廊上追上；参考图2的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）背对镜头走在前方两步处。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf",
+        "shen"
+      ],
+      "framePath": "assets/keyframes/ch9/seg24/u1_f.png",
+      "clipPath": "assets/renders/ch9/seg24/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 24 段 u1：走廊上追上沈瑶，“沈瑶——”。参考图1=林晚，参考图2=沈瑶。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "中景（沈瑶回头）",
+      "camera": "固定",
+      "action": "沈瑶停下脚步，回过头，表情依然是那副冷淡的样子，问：“干嘛？”林晚站在她身后，双手交握在身前。",
+      "dialogues": [
+        {
+          "speaker": "沈瑶",
+          "text": "干嘛？"
+        }
+      ],
+      "subtitle": "干嘛？",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "沈瑶停下脚步，回过头，",
+          "start": 5.35,
+          "end": 7.88
+        },
+        {
+          "speaker": "沈瑶",
+          "text": "干嘛？",
+          "start": 8.06,
+          "end": 9.75
+        }
+      ],
+      "prompt": "星澜文化走廊，白天，一侧是落地窗，冷白顶光混着日光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景：沈瑶（28 岁，高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）停下脚步，回过头来，表情冷淡；画面近处是林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的侧背影，她双手交握在身前。沈瑶，清冷偏低的年轻女声，标准普通话，语速偏慢，音量偏小。沈瑶淡淡地问：“干嘛？”全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化走廊，白天，落地窗日光。中景：参考图1的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）停下脚步回过头，表情冷淡；近处是参考图2的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的侧背影。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "shen",
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg24/u2_f.png",
+      "clipPath": "assets/renders/ch9/seg24/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 24 段 u2：沈瑶停下回头“干嘛？”参考图1=沈瑶，参考图2=林晚（前景）。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（林晚）",
+      "camera": "固定，极缓慢推近",
+      "action": "林晚看着沈瑶，认真地开口：“刚才……谢谢你。”她的眼神清澈而诚恳，说完轻轻抿了抿唇。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "刚才……谢谢你。"
+        }
+      ],
+      "subtitle": "刚才……谢谢你。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚",
+          "text": "刚才……谢谢你。",
+          "start": 10.35,
+          "end": 11.76
+        },
+        {
+          "speaker": "字幕",
+          "text": "林晚看着她，认真地说了这三个字。",
+          "start": 11.94,
+          "end": 14.75
+        }
+      ],
+      "prompt": "星澜文化走廊，白天，一侧是落地窗，冷白顶光混着日光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）看着沈瑶，神情认真而诚恳；她轻轻吸了一口气，认真地说出那三个字。林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚说：“刚才……谢谢你。”说完，她眼神清澈地注视着对方。背景是虚化的走廊和落地窗。全片一个连续镜头，镜头极缓慢推近，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化走廊，白天，一侧是落地窗。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）看着画外，神情认真而诚恳，眼神清澈。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg24/u3_f.png",
+      "clipPath": "assets/renders/ch9/seg24/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 24 段 u3：林晚认真地说“刚才……谢谢你。”"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch9/seg24/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "a249f799-3d20-440f-ac56-be5822ef289d",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:34:55.770Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-23240c2f",
+      "openTvNodeId": "frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-ed94ab.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/沈瑶_全身.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化走廊，白天，一侧是落地窗。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）在走廊上追上；参考图2的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）背对镜头走在前方两步处。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch9/seg24/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "ba9b4763-0bfc-473e-b9e6-07c1b0f53733",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:34:57.797Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-23240c2f",
+      "openTvNodeId": "frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-a4468a.jpg",
+      "referenceImages": [
+        "assets/role/沈瑶_全身.png",
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化走廊，白天，落地窗日光。中景：参考图1的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）停下脚步回过头，表情冷淡；近处是参考图2的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的侧背影。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch9/seg24/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "1a7f57c9-c5f9-4bf9-aa0a-189fde28bc8e",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:34:59.799Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-23240c2f",
+      "openTvNodeId": "frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-9959af.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化走廊，白天，一侧是落地窗。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）看着画外，神情认真而诚恳，眼神清澈。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch9/seg24/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "c1a10cab-f846-43b5-a656-45bf21922fd9",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:19:17.301Z",
+      "openTvProjectId": "proj-23240c2f",
+      "openTvNodeId": "video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-ad6ef3.mp4",
+      "mimeType": "video/mp4"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch9/seg24/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "385e8496-7b41-4df4-8fb4-e507bee30111",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:19:49.334Z",
+      "openTvProjectId": "proj-23240c2f",
+      "openTvNodeId": "video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-b6b3e2.mp4",
+      "mimeType": "video/mp4"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch9/seg24/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "10c69e5d-69ae-46f8-8f35-78e324087d32",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:20:01.347Z",
+      "openTvProjectId": "proj-23240c2f",
+      "openTvNodeId": "video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-4ae61d.mp4",
+      "mimeType": "video/mp4"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "a249f799-3d20-440f-ac56-be5822ef289d",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:34:55.770Z",
+      "finishedAt": "2026-12-24T21:35:53.831Z",
+      "durationMs": 58061
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "ba9b4763-0bfc-473e-b9e6-07c1b0f53733",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:34:57.797Z",
+      "finishedAt": "2026-12-24T21:35:43.839Z",
+      "durationMs": 46042
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "1a7f57c9-c5f9-4bf9-aa0a-189fde28bc8e",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:34:59.799Z",
+      "finishedAt": "2026-12-24T21:35:41.839Z",
+      "durationMs": 42040
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "c1a10cab-f846-43b5-a656-45bf21922fd9",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:19:17.301Z",
+      "finishedAt": "2026-12-24T22:24:07.576Z",
+      "durationMs": 290275,
+      "reason": "林晚在走廊追上沈瑶，两人一前一后，黑衬衫与米色亚麻衬衫正确。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "385e8496-7b41-4df4-8fb4-e507bee30111",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:19:49.334Z",
+      "finishedAt": "2026-12-24T22:24:23.588Z",
+      "durationMs": 274254,
+      "reason": "沈瑶停步回头“干嘛？”，林晚侧背影在前景，冷淡到位。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "10c69e5d-69ae-46f8-8f35-78e324087d32",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:20:01.347Z",
+      "finishedAt": "2026-12-24T22:24:21.586Z",
+      "durationMs": 260239,
+      "reason": "林晚近景真诚说出“刚才……谢谢你。”，眼神清澈。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch9_seg24-my22gwv5",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T21:21:30.209Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_9.json；服装按定妆图；按 ch_9.json 新拆 35 段。"
+    },
+    {
+      "id": "prompts-ch9_seg24-my22gwv5",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T21:21:30.209Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 6 行逐字命中 ch_9.json / 台词 48 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch9_seg24-my2385lh",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:41.237Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg24/u1_f.png），参考图 lin_cf+shen；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u2-ch9_seg24-my2385lh",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:41.237Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg24/u2_f.png），参考图 shen+lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u3-ch9_seg24-my2385lh",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:41.237Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg24/u3_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "clip-review-ch9_seg24-my25qhhg",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T22:52:55.683Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch9_seg24-my25s3m8",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T22:54:11.024Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264（无音轨，subtitle-only 静音 -an）；1390978 B；烧 6 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch9_seg24-my25uxly",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T22:56:23.206Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch9_seg24 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-006-batch-ch9.md。"
+    },
+    {
+      "id": "verify-ch9_seg24-my25vdki",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T22:56:43.890Z",
+      "status": "pass",
+      "detail": "validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264 无音轨 subtitle-only 静音 / cost $0.0315 / attempts 6）；余额滚动差一致；无技能改动。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch9/ch9_seg24_15s.mp4",
+    "subtitlePath": "assets/renders/ch9/ch9_seg24_15s.ass",
+    "previewPath": "assets/renders/ch9/ch9_seg24_15s_preview.png"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 26.816,
+    "balanceAfterUsd": 26.7845,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T22:56:43.890Z",
+    "note": "ch9 批次滚动余额：期初 $27.554（opentv doctor 2026-12-25 05:13 实测）→ 程昱商务定妆 $0.001 → 27.553；本段按 attempts 合计滚动扣减。批次末 opentv doctor 实测 $26.437，较滚动值 $26.438 差 $0.001（余额仅 3 位小数显示取整；见 data/xl/ch9/BATCH_REPORT.md）。"
+  }
+}

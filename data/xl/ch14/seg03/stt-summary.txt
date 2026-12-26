@@ -1,0 +1,24 @@
+# ch14_seg03 STT 抽检摘要（v5）
+
+- 模型：faster-whisper small（本地 CPU int8），无 initial_prompt，词级时间戳；以下时间已加 unit.startSec 转为全局秒。
+- v5 口径：旁白只上字幕、不念（STT 应 0 命中）；只有现场对白应有人声。
+
+## u1
+- 期望 spoken（0）：无（纯旁白）；旁白 1 条只上字幕。
+- STT：0 segments（静音/无语音）。
+- 判定：PASS — 纯旁白 unit STT 无命中，旁白无人声 ✓
+
+## u2
+- 期望 spoken（2）：林晚「你怎么知道我今天想喝这个？」 / 顾深「猜的。」；旁白 0 条只上字幕。
+- STT：7.00–8.76「你怎么知道我今天想喝这个」 avg_logprob -0.62 / nsp 0.005
+- STT：9.26–9.78「猜的」 avg_logprob -0.62 / nsp 0.005
+- 判定：两句 spoken 全命中「你怎么知道我今天想喝这个」(7.00–8.76) / 「猜的」(9.26–9.78)；标点归一 ✓
+
+## u3
+- 期望 spoken（1）：顾深「猜对了就赚到了。」；旁白 1 条只上字幕。
+- STT：10.00–12.16「猜对了 就赚到了」 avg_logprob -0.536 / nsp 0.005
+- 判定：spoken 命中「猜对了 就赚到了」(10.00–12.16)；无旁白人声 ✓
+
+## 校时
+- spoken 的 subtitleTimings 按 STT 词级时间戳校正（全局秒），并写入工作单 checks=`xl-stitch` pass。
+- 旁白 subtitleTimings 保留原显示时段（不对出声点）；混合 unit 中 spoken 用 placement=raised / style=Elevated，避免与底部旁白重叠。

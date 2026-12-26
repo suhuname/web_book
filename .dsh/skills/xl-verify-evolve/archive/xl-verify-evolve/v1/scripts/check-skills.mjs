@@ -1,0 +1,109 @@
+#!/usr/bin/env node
+// 静态回归：44 个 xl-* 技能是否齐全、description 是否够短、主文件是否够短、接口卡 / references 是否存在
+// 用法: node .dsh/skills/xl-verify-evolve/scripts/check-skills.mjs
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(__dirname, '../../../..');
+const SK = path.join(ROOT, '.dsh', 'skills');
+
+const groups = {
+  film: [
+    'xl-storyboard-beats', 'xl-storyboard-prompts', 'xl-unit-plan', 'xl-dialogue-voice', 'xl-ambient-sound',
+    'xl-clip-bridge', 'xl-firstframe', 'xl-video-gate', 'xl-happywan', 'xl-clip-review', 'xl-stitch',
+    'xl-production-log', 'xl-verify-evolve',
+  ],
+  write: [
+    'xl-write-brief', 'xl-write-outline', 'xl-write-draft', 'xl-write-revise', 'xl-write-check',
+    'xl-write-sync', 'xl-write-insert', 'xl-write-backup', 'xl-write-log',
+  ],
+  web: [
+    'xl-web-map', 'xl-web-data', 'xl-web-server', 'xl-web-editor', 'xl-web-reader', 'xl-web-deploy', 'xl-web-debug',
+  ],
+  old: ['xl-old-map', 'xl-old-storage', 'xl-old-render', 'xl-old-ui', 'xl-old-debug'],
+  canvas: [
+    'xl-canvas-read', 'xl-canvas-create', 'xl-canvas-edit', 'xl-canvas-layout',
+    'xl-canvas-wire', 'xl-canvas-run', 'xl-canvas-check', 'xl-canvas-remove',
+  ],
+  meta: ['xl-skill-authoring', 'xl-skill-compose'],
+};
+const required = Object.values(groups).flat();
+const errors = [];
+const oks = [];
+const ok = (s) => oks.push(s);
+const fail = (s) => errors.push(s);
+
+// 1) 44 个技能 + 短 description + 短主文件 + 接口卡 + references
+const descCounts = [];
+for (const id of required) {
+  const skillFile = path.join(SK, id, 'SKILL.md');
+  if (!fs.existsSync(skillFile)) { fail(`缺 SKILL.md: ${id}`); continue; }
+  const text = fs.readFileSync(skillFile, 'utf8').replace(/^\uFEFF/, '');
+  const fm = text.match(/^---\n([\s\S]*?)\n---/);
+  if (!fm) { fail(`${id}: 缺 frontmatter`); continue; }
+  const name = (fm[1].match(/^name:\s*(.+)$/m) || [])[1]?.trim();
+  const desc = (fm[1].match(/^description:\s*(.+)$/m) || [])[1]?.trim() || '';
+  if (name !== id) fail(`${id}: frontmatter name=${name}`);
+  const len = [...desc].length;
+  descCounts.push(`${id}(${len})`);
+  if (len < 10 || len > 30) fail(`${id}: description 长度 ${len} 不在 10–30 字符: ${desc}`);
+  if (!/。$/.test(desc)) fail(`${id}: description 不是一句话（缺句号）: ${desc}`);
+  const bytes = Buffer.byteLength(text, 'utf8');
+  if (bytes > 4096) fail(`${id}: SKILL.md ${bytes} bytes > 4096（主文件要短；细节放 references/）`);
+  if (!/##\s*接口卡/.test(text)) fail(`${id}: 缺「## 接口卡」`);
+  if (/\.roo\/skills/.test(text)) fail(`${id}: 还有旧 .roo/skills 路径`);
+  // references 指向的文件必须存在
+  const refs = [...new Set([...text.matchAll(/`(references\/[^`]+)`/g)].map((m) => m[1]))];
+  if (!refs.length) fail(`${id}: SKILL.md 没有指向 references/（详细规范应外置）`);
+  for (const r of refs) {
+    if (!fs.existsSync(path.join(SK, id, r))) fail(`${id}: 引用的 ${r} 不存在`);
+  }
+}
+ok(`44 个 xl-* 技能齐全（影视 13 + 写作 9 + 主站 7 + 旧版 5 + 画布 8 + 技能维护 2）；description：${descCounts.join(' ')}`);
+
+// 2) 不多不少：active 顶层技能目录必须正好是这 44 个
+const activeDirs = fs.readdirSync(SK, { withFileTypes: true })
+  .filter((e) => e.isDirectory() && !e.name.startsWith('_'))
+  .map((e) => e.name)
+  .sort();
+const extra = activeDirs.filter((n) => !required.includes(n));
+const missing = required.filter((n) => !activeDirs.includes(n));
+if (extra.length) fail(`多出来的 active 技能目录: ${extra.join(', ')}`);
+if (missing.length) fail(`缺少的 active 技能目录: ${missing.join(', ')}`);
+if (!extra.length && !missing.length) ok('active 技能目录正好 44 个，没有旧技能残留');
+
+// 3) shared / recipes / evolution
+for (const rel of [
+  '_shared/workorder.md', '_shared/workorder.schema.json',
+  '_recipes/redo-single-5s-unit.md', '_recipes/resubtitle-only.md', '_recipes/new-vertical-task.md',
+  '_evolution/STATUS.md', '_evolution/CHANGELOG.md',
+]) {
+  if (!fs.existsSync(path.join(SK, rel))) fail(`缺共享文件: .dsh/skills/${rel}`);
+}
+try {
+  JSON.parse(fs.readFileSync(path.join(SK, '_shared', 'workorder.schema.json'), 'utf8'));
+  ok('workorder.schema.json 是合法 JSON');
+} catch (e) { fail('workorder.schema.json 非法 JSON: ' + e.message); }
+
+// 4) 旧 5 本技能已从 active 移除，原文归档在 _archive/legacy-skills/
+for (const oldId of ['web-book-apply', 'write-book-apply', 'write-book-content', 'write-book-storyboard', 'write-book-video-prod']) {
+  if (fs.existsSync(path.join(SK, oldId))) fail(`旧技能还在 active: ${oldId}`);
+  if (!fs.existsSync(path.join(SK, '_archive', 'legacy-skills', oldId, 'SKILL.md'))) fail(`旧技能归档缺失: ${oldId}`);
+}
+ok('旧 5 本技能已移出 active，原文与 memory 在 _archive/legacy-skills/');
+
+// 5) SKILL.md 里不允许出现项目外绝对路径（写书旧项目路径除外——xl-old-* 需要指到 E:\Project\write_book）
+let absHits = 0;
+for (const id of required) {
+  const t = fs.readFileSync(path.join(SK, id, 'SKILL.md'), 'utf8');
+  if (/E:\\Project\\(?!web_book_new|write_book)/.test(t)) { absHits++; fail(`${id}: 出现项目外绝对路径`); }
+}
+if (!absHits) ok('SKILL.md 无多余绝对路径');
+
+console.log('== check-skills（静态回归） ==');
+for (const s of oks) console.log('  ✔ ' + s);
+for (const s of errors) console.log('  ✘ ' + s);
+console.log(errors.length ? `\n结论：未通过（${errors.length} 项）` : '\n结论：通过');
+process.exit(errors.length ? 1 : 0);

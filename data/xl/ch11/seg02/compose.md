@@ -1,0 +1,11 @@
+# ch11_seg02 组合路线
+- 目标：新段 — 第十一章 片段02《早啊，林晚》，15 秒 = 3×5 秒 HappyWan Lite 480P（接 seg01 楼下结尾的『早啊，林晚！』，到周明在电梯里试探提到顾总）。
+- 当前：stage=init；next=[xl-storyboard-beats]；blockedReason 无
+- route：[xl-storyboard-beats, xl-storyboard-prompts, xl-unit-plan, xl-firstframe, xl-video-gate, xl-happywan, xl-clip-review, xl-stitch, xl-production-log, xl-verify-evolve]
+- 跳过 / 不加：xl-dialogue-voice / xl-ambient-sound / xl-clip-bridge —— subtitle-only 默认档；人物说话声（周明现场对白 + 林晚第一人称内心独白）直接写进 prompt，不启用 generateAudio；无独立验声 / 接缝需求。
+- 交接条件：每步完成用 route-step 弹队首；xl-video-gate 未 pass 不排 xl-happywan；预算按 xl-unit-plan（budgetUsd $0.0315 / hardCapUsd $0.06），同条最多 2 次重试。
+- 用户授权：2026-12-25「用改的试着生成第十一章的第二个片段」→ 按最低价档继续，不升档。
+- 首帧实际花费：$0.002（u1 $0.001；u2 第 1 次 OpenDesign media generation timed out 无输出未扣费、第 2 次 $0.001；u3 take costUsd $0）。u2 首帧失败已记 attempts[]；同档重试 1 次成功。
+- 声音（2026-12-25 晚新规）：现场对白 = 固定声线 + 干声无回音；内心独白 = 固定声线 + voice-cast「内心独白声线」原句（更轻更内收、气声更多、语速更慢，回音／混响明显更重）；只写人物说话声 + 音效，不写背景音乐；成片保留 HappyWan 原带 AAC。
+- 章节画布：第十一章章节画布 proj-e2eaf005 / canvas-1（data/xl/ch11/canvas.json）；本段新节点 s02-frame-u{K} / s02-video-u{K} / s02-final，段块 y0=1180；参考图新增并全章共用 ref-zhouming（assets/role/周明_全身.png）。
+- 与 seg01 并行：seg01 正由另一会话按新规 v2 重做，本段只增 s02-* 节点、ref-zhouming，不碰 seg01。

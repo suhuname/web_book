@@ -1,0 +1,625 @@
+{
+  "schemaVersion": 1,
+  "id": "ch8_seg13",
+  "chapter": 8,
+  "segment": 13,
+  "title": "给他披上外套",
+  "createdAt": "2026-12-24T19:07:43.735Z",
+  "updatedAt": "2026-12-25T19:01:46.533Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_8.json",
+    "composeFile": "data/xl/ch8/seg13/compose.md",
+    "beatsFile": "data/xl/ch8/seg13/beats.md",
+    "promptsFile": "data/xl/ch8/seg13/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "近景（林晚，门口）",
+      "camera": "固定，极缓慢推近",
+      "action": "林晚在门口站了几秒，静静地看着熟睡的顾深；他睡着时眉头微微皱着。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "我看着他睡着的样子，那股冷峻的气场全散了。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "（我看着他睡着的样子，那股冷峻的气场全散了。）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（我看着他睡着的样子，那股冷峻的气场全散了。）",
+          "start": 0.6,
+          "end": 3.84
+        }
+      ],
+      "prompt": "星澜文化顾深办公室门口，午后四点多，斜照的暖金阳光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：画面右侧的顾深（30 岁，轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起）靠在办公椅的椅背上睡着了，眉头微微皱着；画面左侧的林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在门口，手里抱着色彩方案，静静地看着他，目光慢慢软下来。全片一个连续镜头，镜头极缓慢推近，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“我看着他睡着的样子，那股冷峻的气场全散了。” 音效：安静的走廊底噪、很轻的呼吸声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化顾深办公室门口，午后四点多，斜照的暖金阳光。近景：画面左侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫），她抱着色彩方案站在门口望向里面；画面右侧、虚化的办公室内是参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫）靠在椅背上睡着的样子。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf",
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch8/seg13/u1_f.png",
+      "clipPath": "assets/renders/ch8/seg13/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 13 段 u1：门口站几秒、看他的睡颜。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户点名「把第八章剩下片段也改下」：旁白 → 人物独白（保留原人物台词语音，不覆盖）。",
+        "fix": "字幕旁白改林晚第一人称内心独白（kind=inner，画外音）；Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录；字幕同步并按实际出声时段摆放；原音轨完整保留（不降、不替换），画面沿用 v1。"
+      }
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "近景（林晚→顾深）",
+      "camera": "固定，极缓慢推近",
+      "action": "林晚看着熟睡的他，忽然觉得他看起来有些疲惫——不是加班的那种疲惫，而是扛了太久的那种；她轻轻推开门，走到椅背边。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "我忽然觉得他很累，不是加班的累，是扛太久的累。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "（我忽然觉得他很累，不是加班的累，是扛太久的累。）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（我忽然觉得他很累，不是加班的累，是扛太久的累。）",
+          "start": 5.5,
+          "end": 9.34
+        }
+      ],
+      "prompt": "星澜文化顾深办公室，午后四点多，斜照的暖金阳光从窗外照进来，在桌上投下光斑，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）看着熟睡的顾深（30 岁，短黑发，深蓝色长袖衬衫，袖口挽起），眼神里浮起一点心疼——睡着的时候，他眉宇间那股冷峻散去了，只剩下藏不住的疲惫；她轻轻推开门，抱着色彩方案，放轻脚步走到他的椅背边。全片一个连续镜头，镜头极缓慢推近，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“我忽然觉得他很累，不是加班的累，是扛太久的累。” 音效：安静的办公区底噪、键盘轻敲、轻微的呼吸声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化顾深办公室，午后四点多，斜照的暖金阳光。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在办公椅旁，低头看着睡着的顾深，眼神带着心疼；参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫）靠在椅背上，眉头微皱。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf",
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch8/seg13/u2_f.png",
+      "clipPath": "assets/renders/ch8/seg13/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 13 段 u2：心疼、推门、走近椅背。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户点名「把第八章剩下片段也改下」：旁白 → 人物独白（保留原人物台词语音，不覆盖）。",
+        "fix": "字幕旁白改林晚第一人称内心独白（kind=inner，画外音）；Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录；字幕同步并按实际出声时段摆放；原音轨完整保留（不降、不替换），画面沿用 v1。"
+      }
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（外套、林晚的手）",
+      "camera": "固定",
+      "action": "椅背上的黑色外套滑落了一半，快要掉到地上；她伸手接住，犹豫了一下，轻轻披在他身上。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "我伸手接住，犹豫了一下，轻轻披在他身上。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "（我伸手接住，犹豫了一下，轻轻披在他身上。）",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "（我伸手接住，犹豫了一下，轻轻披在他身上。）",
+          "start": 10.35,
+          "end": 14.99
+        }
+      ],
+      "prompt": "星澜文化顾深办公室，午后四点多，斜照的暖金阳光从窗外照进来，在桌上投下光斑，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：一件搭在办公椅背上的黑色外套滑落了一半，快要掉到地上；林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）伸手接住，指尖收紧了一下，犹豫了片刻，然后轻轻地把外套展开，披在靠在椅背上睡着的顾深（30 岁，短黑发，深蓝色长袖衬衫）肩上。她的动作很轻，像怕吵醒他。全片一个连续镜头，镜头固定，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“我伸手接住，犹豫了一下，轻轻披在他身上。” 音效：安静的办公区底噪、键盘轻敲、轻微的呼吸声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化顾深办公室，午后四点多，斜照的暖金阳光。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）弯着腰，双手拿着一条黑色的外套，正要轻轻披在靠在椅背上睡着的参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫）肩上；阳光落在两人之间。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf",
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch8/seg13/u3_f.png",
+      "clipPath": "assets/renders/ch8/seg13/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 13 段 u3：接住滑落的外套、犹豫、披上。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户点名「把第八章剩下片段也改下」：旁白 → 人物独白（保留原人物台词语音，不覆盖）。",
+        "fix": "字幕旁白改林晚第一人称内心独白（kind=inner，画外音）；Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录；字幕同步并按实际出声时段摆放；原音轨完整保留（不降、不替换），画面沿用 v1。"
+      }
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch8/seg13/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "972024cf-56b7-46b4-b6bf-e54618caa36a",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:25:28.828Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s13-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-f75c40.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化顾深办公室门口，午后四点多，斜照的暖金阳光。近景：画面左侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫），她抱着色彩方案站在门口望向里面；画面右侧、虚化的办公室内是参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫）靠在椅背上睡着的样子。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch8/seg13/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "ee7eb7e6-bd75-4a83-9ee1-7133e59bb631",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:25:36.875Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s13-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-48088d.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化顾深办公室，午后四点多，斜照的暖金阳光。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在办公椅旁，低头看着睡着的顾深，眼神带着心疼；参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫）靠在椅背上，眉头微皱。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch8/seg13/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "57222ce5-d205-44e2-a7de-e4deb86b7f8e",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:25:42.839Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s13-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-900d25.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化顾深办公室，午后四点多，斜照的暖金阳光。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）弯着腰，双手拿着一条黑色的外套，正要轻轻披在靠在椅背上睡着的参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫）肩上；阳光落在两人之间。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch8/seg13/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "e91c4630-5e89-45e6-8a59-d5051df673c0",
+      "status": "pass",
+      "createdAt": "2026-12-24T20:13:55.746Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s13-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-7e51e5.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch8/seg13/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "fdc7ff96-6aed-4e8c-9fe5-96573e44286c",
+      "status": "pass",
+      "createdAt": "2026-12-24T20:14:45.741Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s13-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-e8a2ac.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch8/seg13/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "da147361-6965-4a98-b566-f8bebe1d1ae5",
+      "status": "pass",
+      "createdAt": "2026-12-24T20:15:28.297Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s13-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-030f69.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "972024cf-56b7-46b4-b6bf-e54618caa36a",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:25:28.828Z",
+      "finishedAt": "2026-12-24T19:26:14.879Z",
+      "durationMs": 46051
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "ee7eb7e6-bd75-4a83-9ee1-7133e59bb631",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:25:36.875Z",
+      "finishedAt": "2026-12-24T19:26:24.952Z",
+      "durationMs": 48077
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "57222ce5-d205-44e2-a7de-e4deb86b7f8e",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:25:42.839Z",
+      "finishedAt": "2026-12-24T19:26:24.883Z",
+      "durationMs": 42044
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "e91c4630-5e89-45e6-8a59-d5051df673c0",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T20:13:55.746Z",
+      "finishedAt": "2026-12-24T20:18:06.453Z",
+      "durationMs": 250707,
+      "reason": "林晚抱着色卡站在门口，透过门看熟睡的顾深，眼神软下来；午后斜阳穿过走廊。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "fdc7ff96-6aed-4e8c-9fe5-96573e44286c",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T20:14:45.741Z",
+      "finishedAt": "2026-12-24T20:18:45.988Z",
+      "durationMs": 240247,
+      "reason": "她放轻脚步走到椅背后，伸手扶向椅背，眼里有心疼；顾深安静睡着。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "da147361-6965-4a98-b566-f8bebe1d1ae5",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T20:15:28.297Z",
+      "finishedAt": "2026-12-24T20:19:48.569Z",
+      "durationMs": 260272,
+      "reason": "她拾起滑落的黑外套，犹豫后轻轻披在顾深肩上；动作轻缓，视线落在他的睡颜上。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch8_seg13-my1xovm5",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T19:07:43.757Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_8.json；服装按定妆图；按 ch_8.json 新拆。"
+    },
+    {
+      "id": "prompts-ch8_seg13-my1xovm5",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T19:07:43.757Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 3 行逐字命中 ch_8.json / 台词 68 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch8_seg13-my1ynq6t",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:49.685Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg13/u1_f.png），参考图 lin_cf+gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u2-ch8_seg13-my1ynq6t",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:49.685Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg13/u2_f.png），参考图 lin_cf+gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u3-ch8_seg13-my1ynq6t",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:49.685Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg13/u3_f.png），参考图 lin_cf+gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "clip-review-ch8_seg13-my20bb4z",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T20:21:09.538Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch8_seg13-my20bduq",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T20:21:13.058Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac；1711592 B；烧 3 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch8_seg13-my20be0q",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T20:21:13.274Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch8_seg13 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-005-batch-ch7-06-18-ch8.md。"
+    },
+    {
+      "id": "verify-ch8_seg13-my20be4y",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T20:21:13.425Z",
+      "status": "pass",
+      "detail": "validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264+aac / cost $0.0315 / attempts 6）；余额滚动差一致；无技能改动。"
+    },
+    {
+      "id": "voice-post-ch8_seg13-20261225-01",
+      "gate": "xl-dialogue-voice-post",
+      "at": "2026-12-25T14:05:33.000Z",
+      "status": "pass",
+      "detail": "用户点名把 ch8 剩下片段旁白改人物独白；Qwen3-TTS-12Hz-0.6B-Base + 参考音克隆林晚音色补录 3 条画外独白（u: u1,u2,u3）；原音轨 0 dB 完整保留（原人物台词语音未降/未替换）；新 ASS 按实际出声时段；成片 15.000s/854x480/24fps/360帧/h264+aac；-17.8 LUFS / -3.1 dBTP；$0。详见 data/xl/ch8/seg13/voice.md。"
+    },
+    {
+      "id": "stitch-rework-ch8_seg13-20261225-01",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T14:05:33.000Z",
+      "status": "pass",
+      "detail": "v2 内心独白版：data/xl/ch8/seg13/concat.mp4（无字幕基片）+ 新 ASS + 新混音（原音轨 0 dB + 3 条 TTS 于空档 adelay，amix normalize=0，alimiter limit=0.84 level=0，post 1.4dB）；15.000s/854x480/24fps/h264+aac 192k。"
+    },
+    {
+      "id": "voice-post-ch8_seg13-20261225-02",
+      "gate": "xl-dialogue-voice-post",
+      "at": "2026-12-25T15:08:54.000Z",
+      "status": "pass",
+      "detail": "用户要求把 ch8 其他片段去掉背景音。无对白 unit（u1,u2,u3）HPSS 只留 percussive + seg02 提取纯底噪床；TTS 独白干声与字幕不变；成片 15.000s/854x480/24fps/360帧/h264+aac；-17.9 LUFS / -3.7 dBTP；ASR 命中；$0。详见 data/xl/ch8/seg13/voice.md。"
+    },
+    {
+      "id": "stitch-rework-ch8_seg13-20261225-02",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T15:08:54.000Z",
+      "status": "pass",
+      "detail": "v3 去背景音乐版：data/xl/ch8/seg13/concat.mp4 + 原 ASS + 新混音（bed: 无对白 P-only+amb / 有对白 demucs vocals+amb；TTS 各 −21.5 LUFS；amix normalize=0；post 0.8 dB；alimiter limit=0.84:level=0）；15.000s/854x480/24fps/360 帧/h264+aac 192k；备份 data/xl/ch8/seg13/_backup_v2/。"
+    },
+    {
+      "id": "resubtitle-inner-parens-v1",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T19:01:46.533Z",
+      "status": "pass",
+      "detail": "仅字幕重烧（$0，不重新生成）：本段 3 条 kind=inner 内心独白字幕（speaker=林晚·内心独白）加全角圆括号；同段对白/手机消息原样不加，dialogues 原文、prompt、clips、首帧、音频、costUsd、attempts 未动。从 data/xl/ch8/seg13/concat.mp4 取无字幕视频 + 旧成片 AAC 直拷（-c:a copy，音轨流 SHA-256 同旧成片）重烧；15.000s / 854x480 / 24fps / h264 + aac；ASS 3 条；workorder.subtitle/subtitleTimings[].text、ASS、成片、预览已更新。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch8/ch8_seg13_15s.mp4",
+    "subtitlePath": "assets/renders/ch8/ch8_seg13_15s.ass",
+    "previewPath": "assets/renders/ch8/ch8_seg13_15s_preview.png",
+    "voiceNotes": "data/xl/ch8/seg13/voice.md",
+    "originalBackup": "data/xl/ch8/seg13/_backup_v1/ch8_seg13_15s.v1.mp4"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 27.9635,
+    "balanceAfterUsd": 27.932,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T20:21:13.425Z",
+    "note": "批次滚动余额：期初 $28.753（opentv doctor 2026-12-25 02:52 实测）→ 定妆补充 $0.002 → 28.751；本段按 attempts 合计滚动扣减，批次结束 opentv doctor 余额实测复核一致。"
+  },
+  "rework": {
+    "by": "user",
+    "at": "2026-12-25T14:05:33.000Z",
+    "request": "把第八章剩下片段也改下",
+    "scope": "只做 ch8_seg13；字幕旁白 → 林晚第一人称内心独白（kind=inner，画外音）；原人物台词语音与音轨完整保留（原音轨 0 dB 不降、不替换，TTS 只放在无对白的空档）；画面/首帧/raw clips 沿用 v1，不重生成；Qwen3-TTS 0.6B 克隆林晚音色后期补录；重烧 ASS 并重出 15s 成片。",
+    "v1Archive": "data/xl/ch8/seg13/_backup_v1/（beats/prompts/compose/gate/review/verify/workorder/ASS/成片）",
+    "rules": "2026-12-25 晚新规：旁白改主视角第一人称内心独白；固定声线画外音、嘴唇闭合不对口型；声音只写人物说话声+音效、无 BGM；不得覆盖/压过原人物台词语音。"
+  },
+  "voicePatch": {
+    "kind": "post-production-tts",
+    "requestedBy": "user",
+    "at": "2026-12-25T14:05:33.000Z",
+    "engine": "Qwen3-TTS-12Hz-0.6B-Base (local, CUDA bfloat16, sdpa; qwen_webui :7862 /_tts)",
+    "costUsd": 0,
+    "notes": "data/xl/ch8/seg13/voice.md",
+    "voiceDir": "assets/renders/ch8/seg13/voice",
+    "reference": {
+      "audio": "assets/renders/ch8/by_segment/12月25日 (1).mp3",
+      "audioSec": 2.952,
+      "text": "没有，就是……不太擅长这种集体活动。"
+    },
+    "originalBackup": "data/xl/ch8/seg13/_backup_v1/ch8_seg13_15s.v1.mp4",
+    "changed": [
+      "text/subtitles: third-person narration lines -> 林晚 first-person inner monologue (kind=inner); multi-line narration merged into one TTS line per unit",
+      "audio: added Qwen3-TTS cloned inner monologue lines into narration slots; ORIGINAL AUDIO TRACK KEPT UNTOUCHED at 0 dB (all original character dialogue/ambient preserved, no volume reduction, no replacement)",
+      "video: re-rendered from data/xl/ch8/seg13/concat.mp4 with new ASS; picture content unchanged but stream re-encoded",
+      "audio v3: background music removed (speech-free units HPSS P-only+ambience; dialogue units demucs vocals+ambience); TTS/subtitles/picture unchanged"
+    ],
+    "voiceTimingsSec": {
+      "u1": [
+        0.6,
+        3.71
+      ],
+      "u2": [
+        5.5,
+        9.21
+      ],
+      "u3": [
+        10.35,
+        14.97
+      ]
+    },
+    "subtitleTimingsSec": {
+      "u1": [
+        0.6,
+        3.84
+      ],
+      "u2": [
+        5.5,
+        9.34
+      ],
+      "u3": [
+        10.35,
+        14.99
+      ]
+    },
+    "voiceGainsDb": {
+      "u1": 4.9,
+      "u2": 6.2,
+      "u3": 5.0,
+      "bed": 0,
+      "post": 0.8,
+      "limiter": 0.84
+    },
+    "loudness": {
+      "integratedLufs": -17.9,
+      "truePeakDbtp": -3.7
+    },
+    "video": {
+      "durationSec": 15.0,
+      "width": 854,
+      "height": 480,
+      "fps": 24,
+      "frames": 360,
+      "audio": "aac 48000 Hz stereo 192 kbps",
+      "sizeBytes": 1773735
+    },
+    "finalSha256": "df0dde3ac8e294c3e4b953fe79ccc3cc472cf97f73415a79b6dc15a24e24740b",
+    "files": {
+      "u1": "assets/renders/ch8/seg13/voice/u1_linwan_inner.wav",
+      "u2": "assets/renders/ch8/seg13/voice/u2_linwan_inner.wav",
+      "u3": "assets/renders/ch8/seg13/voice/u3_linwan_inner.wav"
+    },
+    "asr": {
+      "engine": "faster-whisper small (zh, CPU)",
+      "text": "我看着他睡着的样子那股冷军的气场全散了我忽然觉得他很累不是加班的累是扛太久的累我伸手接住犹豫了一下轻轻批在他身上",
+      "expected": "我看着他睡着的样子，那股冷峻的气场全散了。 我忽然觉得他很累，不是加班的累，是扛太久的累。 我伸手接住，犹豫了一下，轻轻披在他身上。",
+      "note": "全片 ASR 回读；同音字需归一后核对；原人物台词应原样出现（原音轨未改）。"
+    },
+    "musicRemoval": {
+      "at": "2026-12-25T15:08:54.000Z",
+      "requestedBy": "user",
+      "request": "把第八章的其他片段都去掉背景音（seg01/seg02 用户说不用改）",
+      "method": "逐 unit 5s 48k stereo：无对白 unit 用 librosa HPSS (n_fft=2048/hop=512/margin=3.0) 只留 percussive（丢 H 与 residual），增益 min(0.0075/rms, 0.22/peak)，叠纯底噪床（seg02 u1 提取的 HPSS P+0.30residual 无谐波，rms 0.0035）；有对白 unit 用 htdemucs vocals stem（对白在 vocals、音乐进 other）+ 同底噪床；TTS 独白干声各自 −21.5 LUFS；amix normalize=0；post 到 −17.8 LUFS；alimiter limit=0.84:level=0；从 concat.mp4 + 原 ASS 重编码。",
+      "evidence": "v1 原轨频谱（每 unit）有稳定水平谐波线；处理后无对白 unit 只余瞬态+噪声；有对白 unit vocals stem ASR 逐字得到原对白；成片 ASR 文案命中。",
+      "sha256Before": "39af6fa98e787ede3a6c2d24d36eb9d8c12a4faa953757ae40c77780bac59ae7",
+      "sha256After": "df0dde3ac8e294c3e4b953fe79ccc3cc472cf97f73415a79b6dc15a24e24740b",
+      "savedAs": "v3(monologue+clean)",
+      "backup": "data/xl/ch8/seg13/_backup_v2/",
+      "metrics": {
+        "integratedLufs": -17.9,
+        "truePeakDbtp": -3.7,
+        "durationSec": 15.0,
+        "sizeBytes": 1773735
+      },
+      "voiceGainsDb": {
+        "u1": 4.9,
+        "u2": 6.2,
+        "u3": 5.0,
+        "bed": 0,
+        "post": 0.8,
+        "limiter": 0.84
+      },
+      "units": [
+        {
+          "unit": "u1",
+          "mode": "HPSS-P-only+amb",
+          "hasSpeech": false,
+          "gain": 2.66,
+          "rms": 0.0075
+        },
+        {
+          "unit": "u2",
+          "mode": "HPSS-P-only+amb",
+          "hasSpeech": false,
+          "gain": 2.71,
+          "rms": 0.0075
+        },
+        {
+          "unit": "u3",
+          "mode": "HPSS-P-only+amb",
+          "hasSpeech": false,
+          "gain": 2.23,
+          "rms": 0.0075
+        }
+      ],
+      "asr": "我看着他睡着的样子那股冷军的气场全散了我忽然觉得他很累不是加班的累是扛太久的累我伸手接住犹豫了一下轻轻批在他身上"
+    }
+  }
+}

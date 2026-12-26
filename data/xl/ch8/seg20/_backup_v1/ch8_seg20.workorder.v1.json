@@ -1,0 +1,468 @@
+{
+  "schemaVersion": 1,
+  "id": "ch8_seg20",
+  "chapter": 8,
+  "segment": 20,
+  "title": "你每次都顺路",
+  "createdAt": "2026-12-24T19:07:46.063Z",
+  "updatedAt": "2026-12-25T11:55:32.798Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_8.json",
+    "composeFile": "data/xl/ch8/seg20/compose.md",
+    "beatsFile": "data/xl/ch8/seg20/beats.md",
+    "promptsFile": "data/xl/ch8/seg20/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "中景（街头，双人背影）",
+      "camera": "缓慢跟拍",
+      "action": "吃完面出来，天已经全黑了；街灯亮起暖黄色的光，把两个人的影子拉得很长。",
+      "dialogues": [],
+      "subtitle": "",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "吃完面出来，天已经全黑了。",
+          "start": 0.5,
+          "end": 2.6
+        },
+        {
+          "speaker": "字幕",
+          "text": "街灯亮起暖黄色的光，把两个人的影子拉得很长。",
+          "start": 2.7,
+          "end": 4.95
+        }
+      ],
+      "prompt": "广州街头，夜，暖黄街灯，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）和顾深（30 岁，轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起）并肩从一家小面馆里走出来；夜色已深，街边的路灯亮着暖黄色的光，把他们两个人的影子拉得很长，落在人行道上。全片一个连续镜头，镜头缓慢跟拍，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。广州街头，夜，暖黄街灯。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）和参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫，袖口挽起）并肩走出小面馆；暖黄路灯把两人的影子拉得很长，街边的小店亮着灯。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf",
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch8/seg20/u1_f.png",
+      "clipPath": "assets/renders/ch8/seg20/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 20 段 u1：走出面馆、夜色、街灯、长影子。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "中近景（街头，双人）",
+      "camera": "固定",
+      "action": "顾深说送她回去；林晚连忙说不用，坐地铁就行；顾深只说了两个字：“我顺路。”",
+      "dialogues": [
+        {
+          "speaker": "顾深",
+          "text": "走吧，送你回去。"
+        },
+        {
+          "speaker": "林晚",
+          "text": "不用了，我坐地铁就——"
+        },
+        {
+          "speaker": "顾深",
+          "text": "我顺路。"
+        }
+      ],
+      "subtitle": "走吧，送你回去。\n不用了，我坐地铁就——\n我顺路。",
+      "subtitleTimings": [
+        {
+          "speaker": "字幕",
+          "text": "和那天晚上一样的对白。",
+          "start": 5.3,
+          "end": 6.4
+        },
+        {
+          "speaker": "顾深",
+          "text": "走吧，送你回去。",
+          "start": 6.5,
+          "end": 7.9
+        },
+        {
+          "speaker": "林晚",
+          "text": "不用了，我坐地铁就——",
+          "start": 8,
+          "end": 9.3
+        },
+        {
+          "speaker": "顾深",
+          "text": "我顺路。",
+          "start": 9.4,
+          "end": 10
+        }
+      ],
+      "prompt": "广州街头，夜，暖黄街灯，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中近景双人：顾深（30 岁，轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起）侧头看着林晚，很自然地说要送她；林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）连忙摆了摆手，话还没说完就被他打断了。顾深，低沉克制的成熟男声，音高中低，标准普通话，语速偏慢，音量中等。顾深说：“走吧，送你回去。”林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚摆手道：“不用了，我坐地铁就——”顾深只淡淡地接了两个字：“我顺路。”全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。广州街头，夜，暖黄街灯。中近景：参考图1的 30 岁顾深（短黑发，深蓝色长袖衬衫，袖口挽起）侧头看着林晚，嘴角微扬；参考图2的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）抬手摆了摆，笑着推辞；路灯暖黄。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "gu_office",
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch8/seg20/u2_f.png",
+      "clipPath": "assets/renders/ch8/seg20/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 20 段 u2：“走吧，送你回去。”“不用了，我坐地铁就——”“我顺路。”"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（双人，街灯下）",
+      "camera": "固定，极缓慢推近",
+      "action": "林晚忍不住笑了：“你每次都顺路。”顾深看了她一眼，嘴角微微扬起：“被你发现了。”",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "你每次都顺路。"
+        },
+        {
+          "speaker": "顾深",
+          "text": "被你发现了。"
+        }
+      ],
+      "subtitle": "你每次都顺路。\n被你发现了。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚",
+          "text": "你每次都顺路。",
+          "start": 11.2,
+          "end": 12.8
+        },
+        {
+          "speaker": "顾深",
+          "text": "被你发现了。",
+          "start": 13,
+          "end": 14.4
+        }
+      ],
+      "prompt": "广州街头，夜，暖黄街灯，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景双人：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）忍不住笑了起来，眼睛弯成了月牙，侧过头对顾深说；顾深（30 岁，轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起）看了她一眼，嘴角微微扬起，眼里都是笑意。林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚笑着说：“你每次都顺路。”顾深，低沉克制的成熟男声，音高中低，标准普通话，语速偏慢，音量中等。顾深嘴角微扬：“被你发现了。”全片一个连续镜头，镜头极缓慢推近，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。广州街头，夜，暖黄街灯。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）笑着抬头看向顾深，眼睛弯弯；参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫，袖口挽起）看着她，嘴角微扬；暖黄路灯光落在两人脸上。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf",
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch8/seg20/u3_f.png",
+      "clipPath": "assets/renders/ch8/seg20/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "新编 ch8 第 20 段 u3：“你每次都顺路。”“被你发现了。”"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch8/seg20/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "f1569a14-fe5b-4627-b498-92b4a8c352a2",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:27:44.911Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s20-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-560367.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。广州街头，夜，暖黄街灯。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）和参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫，袖口挽起）并肩走出小面馆；暖黄路灯把两人的影子拉得很长，街边的小店亮着灯。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch8/seg20/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "1af2c6e2-d69b-4a55-b5b0-e83ed86c1807",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:27:53.000Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s20-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-10ad04.jpg",
+      "referenceImages": [
+        "assets/role/顾深_全身_夜间办公.png",
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。广州街头，夜，暖黄街灯。中近景：参考图1的 30 岁顾深（短黑发，深蓝色长袖衬衫，袖口挽起）侧头看着林晚，嘴角微扬；参考图2的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）抬手摆了摆，笑着推辞；路灯暖黄。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch8/seg20/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "ed611147-3936-46eb-b618-ff93e3e845b0",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:27:55.059Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s20-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-8fc1a1.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。广州街头，夜，暖黄街灯。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）笑着抬头看向顾深，眼睛弯弯；参考图2的 30 岁顾深（短黑发，深蓝色长袖衬衫，袖口挽起）看着她，嘴角微扬；暖黄路灯光落在两人脸上。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch8/seg20/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "424e5f07-ad2d-4abf-8c4e-cbbe8081dd23",
+      "status": "pass",
+      "createdAt": "2026-12-24T20:25:44.387Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s20-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-fde31a.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch8/seg20/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "4520f810-8ec3-425c-bd4e-7e294ef000aa",
+      "status": "pass",
+      "createdAt": "2026-12-24T20:26:36.437Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s20-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-af1d20.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch8/seg20/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "eb05edab-bb26-4933-b45c-49de9a2e8ed5",
+      "status": "pass",
+      "createdAt": "2026-12-24T20:27:17.033Z",
+      "openTvProjectId": "proj-456ac12a",
+      "openTvNodeId": "s20-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-4006bf.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "f1569a14-fe5b-4627-b498-92b4a8c352a2",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:27:44.911Z",
+      "finishedAt": "2026-12-24T19:28:58.986Z",
+      "durationMs": 74075
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "1af2c6e2-d69b-4a55-b5b0-e83ed86c1807",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:27:53.000Z",
+      "finishedAt": "2026-12-24T19:28:45.060Z",
+      "durationMs": 52060
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "ed611147-3936-46eb-b618-ff93e3e845b0",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:27:55.059Z",
+      "finishedAt": "2026-12-24T19:28:37.115Z",
+      "durationMs": 42056
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "424e5f07-ad2d-4abf-8c4e-cbbe8081dd23",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T20:25:44.387Z",
+      "finishedAt": "2026-12-24T20:30:06.645Z",
+      "durationMs": 262258,
+      "reason": "两人并肩从面馆出来，天已全黑、街灯暖黄、影子拉长；走姿与景别连贯。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "4520f810-8ec3-425c-bd4e-7e294ef000aa",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T20:26:36.437Z",
+      "finishedAt": "2026-12-24T20:30:56.697Z",
+      "durationMs": 260260,
+      "reason": "街头对话自然：顾深侧头邀她上车，林晚抬手推辞，他一句“我顺路”让她语塞。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "eb05edab-bb26-4933-b45c-49de9a2e8ed5",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T20:27:17.033Z",
+      "finishedAt": "2026-12-24T20:31:55.294Z",
+      "durationMs": 278261,
+      "reason": "林晚忍不住笑弯了眼，顾深嘴角扬起、眼里带笑；两人并肩走在暖黄路灯下。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch8_seg20-my1xoxeo",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T19:07:46.080Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_8.json；服装按定妆图；按 ch_8.json 新拆。"
+    },
+    {
+      "id": "prompts-ch8_seg20-my1xoxeo",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T19:07:46.080Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 8 行逐字命中 ch_8.json / 台词 69 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch8_seg20-my1ynrhb",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:51.359Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg20/u1_f.png），参考图 lin_cf+gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u2-ch8_seg20-my1ynrhb",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:51.359Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg20/u2_f.png），参考图 gu_office+lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u3-ch8_seg20-my1ynrhb",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:51.359Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch8/seg20/u3_f.png），参考图 lin_cf+gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "clip-review-ch8_seg20-my20r1ux",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T20:33:24.008Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch8_seg20-my20rd1s",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T20:33:38.512Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac；2140497 B；烧 8 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch8_seg20-my20rdef",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T20:33:38.967Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch8_seg20 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-005-batch-ch7-06-18-ch8.md。"
+    },
+    {
+      "id": "verify-ch8_seg20-my20rf1v",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T20:33:41.107Z",
+      "status": "pass",
+      "detail": "validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264+aac / cost $0.0315 / attempts 6）；余额滚动差一致；无技能改动。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch8/ch8_seg20_15s.mp4",
+    "subtitlePath": "assets/renders/ch8/ch8_seg20_15s.ass",
+    "previewPath": "assets/renders/ch8/ch8_seg20_15s_preview.png"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 27.743,
+    "balanceAfterUsd": 27.7115,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T20:33:41.107Z",
+    "note": "批次滚动余额：期初 $28.753（opentv doctor 2026-12-25 02:52 实测）→ 定妆补充 $0.002 → 28.751；本段按 attempts 合计滚动扣减，批次结束 opentv doctor 余额实测复核一致。"
+  }
+}

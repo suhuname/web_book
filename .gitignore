@@ -1,3 +1,29 @@
 .vercel
 __pycache__/
 temp/
+.hermes/
+
+# 本地 AI 技能外链（junction 指向 .dsh/skills，不提交重复副本）
+.dsh/video-skills/
+
+# 影视化生成的图片 / 视频 / 音频资源：本地保留，不入库
+/assets/*
+!/assets/README.md
+!/assets/manifest.json
+/data/xl/**/*.png
+/data/xl/**/*.jpg
+/data/xl/**/*.jpeg
+/data/xl/**/*.webp
+/data/xl/**/*.gif
+/data/xl/**/*.mp4
+/data/xl/**/*.webm
+/data/xl/**/*.mov
+/data/xl/**/*.m4v
+/data/xl/**/*.wav
+/data/xl/**/*.mp3
+/data/xl/**/*.m4a
+/data/xl/**/*.flac
+/data/xl/**/*.ogg
+
+# 本地会话调试导出
+session-*.txt

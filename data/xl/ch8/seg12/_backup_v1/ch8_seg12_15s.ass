@@ -1,0 +1,15 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.60,0:00:04.60,Default,,0,0,0,,{\fad(120,120)}下午四点多，林晚拿着修改后的色彩方案，站在了顾深办公室门口。
+Dialogue: 0,0:00:06.60,0:00:09.80,Default,,0,0,0,,{\fad(120,120)}透过门缝，她看到顾深靠在椅背上——睡着了。
+Dialogue: 0,0:00:10.40,0:00:12.00,Default,,0,0,0,,{\fad(120,120)}他昨晚又加班了。

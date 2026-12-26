@@ -1,0 +1,542 @@
+{
+  "schemaVersion": 1,
+  "id": "ch9_seg08",
+  "chapter": 9,
+  "segment": 8,
+  "title": "隔间之外",
+  "createdAt": "2026-12-24T21:21:24.736Z",
+  "updatedAt": "2026-12-25T15:03:31.000Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_9.json",
+    "composeFile": "data/xl/ch9/seg08/compose.md",
+    "beatsFile": "data/xl/ch9/seg08/beats.md",
+    "promptsFile": "data/xl/ch9/seg08/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "近景（林晚，隔间内）",
+      "camera": "固定",
+      "action": "林晚贴着隔板，屏息听着外面的议论，目光定住；听到“程总昨天来就是为了这事”，她的眉头轻轻一跳。",
+      "dialogues": [
+        {
+          "speaker": "女同事",
+          "text": "谁知道呢……听说程总昨天来就是为了这事。"
+        }
+      ],
+      "subtitle": "谁知道呢……听说程总昨天来就是为了这事。",
+      "subtitleTimings": [
+        {
+          "speaker": "女同事",
+          "text": "谁知道呢……听说程总昨天来就是为了这事。",
+          "start": 0.35,
+          "end": 4.75
+        }
+      ],
+      "prompt": "星澜文化女洗手间隔间内，白天，冷白灯光，浅灰隔板，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）背贴着隔板站在隔间里，侧着头听外面的动静，屏住呼吸，目光发直；听到“程总”两个字，她的眉头轻轻一跳。画面外传来压低嗓音的女同事的声音：“谁知道呢……听说程总昨天来就是为了这事。”全片一个连续镜头，镜头固定，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化女洗手间隔间内，白天，冷白灯光。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）背贴隔板站着，侧头倾听，眉心微跳，神情绷紧。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg08/u1_f.png",
+      "clipPath": "assets/renders/ch9/seg08/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 8 段 u1：隔间外议论继续，提到程总。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "特写（林晚的眼睛）",
+      "camera": "固定，极缓慢推近",
+      "action": "林晚的眼睛一眨不眨；听到“和一个获奖作品很像”“那她怎么进来的”，她的瞳孔微微一缩，呼吸乱了半拍。",
+      "dialogues": [
+        {
+          "speaker": "女同事",
+          "text": "他说林晚的初稿风格和一个获奖作品很像。"
+        },
+        {
+          "speaker": "女同事",
+          "text": "天哪，那她怎么进来的？"
+        }
+      ],
+      "subtitle": "他说林晚的初稿风格和一个获奖作品很像。\n天哪，那她怎么进来的？",
+      "subtitleTimings": [
+        {
+          "speaker": "女同事",
+          "text": "他说林晚的初稿风格和一个获奖作品很像。",
+          "start": 5.35,
+          "end": 8.16
+        },
+        {
+          "speaker": "女同事",
+          "text": "天哪，那她怎么进来的？",
+          "start": 8.34,
+          "end": 9.75
+        }
+      ],
+      "prompt": "星澜文化女洗手间隔间内，白天，冷白灯光，浅灰隔板，低饱和，35mm 胶片质感，浅景深，都市电影实拍。特写：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的脸和眼睛，她睁着眼，一眨不眨地盯着前方，听到门外的议论，瞳孔微微一缩，睫毛轻颤，嘴唇微微张开又抿起。画面外传来压低嗓音的女同事的声音：“他说林晚的初稿风格和一个获奖作品很像。”接着是另一个女同事压低的声音：“天哪，那她怎么进来的？”全片一个连续镜头，镜头极缓慢推近，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化女洗手间隔间内，白天，冷白灯光。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的脸和眼睛，瞳孔微缩，睫毛轻颤，嘴唇抿起。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg08/u2_f.png",
+      "clipPath": "assets/renders/ch9/seg08/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 8 段 u2：她听到最刺耳的两句。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "中景（隔间内，林晚）",
+      "camera": "固定",
+      "action": "林晚靠在隔板上，双臂抱住自己；外面的声音越来越远，她的手指一点点变凉。",
+      "dialogues": [
+        {
+          "speaker": "女同事",
+          "text": "顾总亲自面进来的啊，所以这事才麻烦……"
+        },
+        {
+          "speaker": "林晚",
+          "text": "我听不清了。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "顾总亲自面进来的啊，所以这事才麻烦……\n我听不清了。",
+      "subtitleTimings": [
+        {
+          "speaker": "女同事",
+          "text": "顾总亲自面进来的啊，所以这事才麻烦……",
+          "start": 10.35,
+          "end": 13.52
+        },
+        {
+          "speaker": "林晚·内心独白",
+          "text": "我听不清了。",
+          "start": 13.7,
+          "end": 14.77
+        }
+      ],
+      "prompt": "星澜文化女洗手间隔间内，白天，冷白灯光，浅灰隔板，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）靠在隔板上，双臂环抱着自己，脸色发白，眼神空落落的，仿佛被抽走了力气；隔间外的声音越来越远。画面外传来压低嗓音的女同事的声音：“顾总亲自面进来的啊，所以这事才麻烦……”随后那声音渐渐远去，只剩空调的低鸣。全片一个连续镜头，镜头固定，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“我听不清了。” 音效：洗手间里很轻的水声、空旷的瓷砖回响、细微的呼吸声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化女洗手间隔间内，白天，冷白灯光。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）靠在隔板上，双臂环抱着自己，脸色发白，眼神空落。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg08/u3_f.png",
+      "clipPath": "assets/renders/ch9/seg08/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 8 段 u3：议论声远去，林晚僵在原地。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户点名「把第九章里面的旁白也换成角色的内心独白」：旁白 → 人物独白（保留原人物台词语音，不覆盖）。",
+        "fix": "字幕旁白改林晚第一人称内心独白（kind=inner，画外音）；Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录；字幕同步并按实际出声时段摆放；原音轨完整保留（不降、不替换），画面沿用 v1。"
+      }
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch9/seg08/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "04f69a1f-5833-40cf-acb4-80e8f9e676db",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:26:21.286Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s08-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-6aa8e6.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化女洗手间隔间内，白天，冷白灯光。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）背贴隔板站着，侧头倾听，眉心微跳，神情绷紧。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch9/seg08/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "10ae6320-cbca-4672-b39d-1c49e0dc0a60",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:26:21.301Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s08-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-819ff0.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化女洗手间隔间内，白天，冷白灯光。特写：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）的脸和眼睛，瞳孔微缩，睫毛轻颤，嘴唇抿起。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch9/seg08/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "d2297b9a-e8c1-42da-9d02-6dbbeb84fee2",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:26:37.309Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s08-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-222bdd.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化女洗手间隔间内，白天，冷白灯光。中景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）靠在隔板上，双臂环抱着自己，脸色发白，眼神空落。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch9/seg08/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "2c3e10b1-47c4-4aa6-b0a4-170806b4f8ff",
+      "status": "pass",
+      "createdAt": "2026-12-24T21:51:49.727Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s08-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-114388.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch9/seg08/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "a078b247-76d0-4777-8f83-c3aeaff7807b",
+      "status": "pass",
+      "createdAt": "2026-12-24T21:52:11.751Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s08-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-a549eb.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch9/seg08/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "b7f0b01c-7998-49ab-a06a-3f77e1a0dda2",
+      "status": "pass",
+      "createdAt": "2026-12-24T21:52:19.757Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s08-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-6f8a45.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "04f69a1f-5833-40cf-acb4-80e8f9e676db",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:26:21.286Z",
+      "finishedAt": "2026-12-24T21:26:55.338Z",
+      "durationMs": 34052
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "10ae6320-cbca-4672-b39d-1c49e0dc0a60",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:26:21.301Z",
+      "finishedAt": "2026-12-24T21:27:07.348Z",
+      "durationMs": 46047
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "d2297b9a-e8c1-42da-9d02-6dbbeb84fee2",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:26:37.309Z",
+      "finishedAt": "2026-12-24T21:27:11.335Z",
+      "durationMs": 34026
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "2c3e10b1-47c4-4aa6-b0a4-170806b4f8ff",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T21:51:49.727Z",
+      "finishedAt": "2026-12-24T21:56:09.994Z",
+      "durationMs": 260267,
+      "reason": "隔间内贴板细听，神情紧绷；左侧发丝沾脸细节未妨碍一致性。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "a078b247-76d0-4777-8f83-c3aeaff7807b",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T21:52:11.751Z",
+      "finishedAt": "2026-12-24T21:56:38.020Z",
+      "durationMs": 266269,
+      "reason": "特写里瞳孔微缩、嘴唇微张又抿紧，对“很像”“怎么进来的”的反应清楚。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "b7f0b01c-7998-49ab-a06a-3f77e1a0dda2",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T21:52:19.757Z",
+      "finishedAt": "2026-12-24T21:57:00.038Z",
+      "durationMs": 280281,
+      "reason": "中景里抱臂靠板、眼神发空，脸色发白的“被冰水浇”感成立。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch9_seg08-my22gsnn",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T21:21:24.755Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_9.json；服装按定妆图；按 ch_9.json 新拆 35 段。"
+    },
+    {
+      "id": "prompts-ch9_seg08-my22gsnn",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T21:21:24.755Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 5 行逐字命中 ch_9.json / 台词 70 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch9_seg08-my238331",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:37.981Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg08/u1_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u2-ch9_seg08-my238331",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:37.981Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg08/u2_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u3-ch9_seg08-my238331",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:37.981Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg08/u3_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "clip-review-ch9_seg08-my25qgnw",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T22:52:54.619Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch9_seg08-my25r4to",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T22:53:25.932Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac 48k stereo（2026-12-25 音频修复：保留 HappyWan 原带音轨，不另配乐）；1170088 B；烧 5 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch9_seg08-my25uwrz",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T22:56:22.127Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch9_seg08 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-006-batch-ch9.md。"
+    },
+    {
+      "id": "verify-ch9_seg08-my25v5y5",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T22:56:34.013Z",
+      "status": "pass",
+      "detail": "2026-12-25 音频修复后复验：validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264 + AAC 48k stereo 保留原带音轨 / cost $0.0315 / attempts 6）；余额滚动差一致；xl-stitch v7 与 xl-verify-evolve v4 已按用户纠偏更新。"
+    },
+    {
+      "id": "stitch-audio-ch9_seg08-my2s8yg5",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-25T09:23:09.028Z",
+      "status": "warn",
+      "detail": "audio-qc（xl-stitch v7，保留原带音轨）：u1 -19.3/-8.8；u2 -17.7/-6.1；u3 -19.9/-9.5；final 15s -18.9/-6.2（LUFS/真峰值dBFS）；⚠ 成片 integrated -18.9 LUFS 不在建议 -18 ~ -14（偏小）"
+    },
+    {
+      "id": "voice-post-ch9_seg08-20261225-01",
+      "gate": "xl-dialogue-voice-post",
+      "at": "2026-12-25T15:03:31.000Z",
+      "status": "pass",
+      "detail": "用户点名把 ch9 剩下片段旁白改人物独白；Qwen3-TTS-12Hz-0.6B-Base + 参考音克隆林晚音色补录 1 条画外独白（u: u3）；原音轨 0 dB 完整保留（原人物台词语音未降/未替换）；新 ASS 按实际出声时段；成片 15.000s/854x480/24fps/360帧/h264+aac；-17.8 LUFS / -5.1 dBTP；$0。详见 data/xl/ch9/seg08/voice.md。"
+    },
+    {
+      "id": "stitch-rework-ch9_seg08-20261225-01",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T15:03:31.000Z",
+      "status": "pass",
+      "detail": "v2 内心独白版：data/xl/ch9/seg08/concat.mp4（无字幕基片）+ 新 ASS + 新混音（原音轨 0 dB + 1 条 TTS 于空档 adelay，amix normalize=0，alimiter limit=0.84 level=0，post 1.1dB）；15.000s/854x480/24fps/h264+aac 192k。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch9/ch9_seg08_15s.mp4",
+    "subtitlePath": "assets/renders/ch9/ch9_seg08_15s.ass",
+    "previewPath": "assets/renders/ch9/ch9_seg08_15s_preview.png",
+    "voiceNotes": "data/xl/ch9/seg08/voice.md",
+    "originalBackup": "data/xl/ch9/seg08/_backup_v1/ch9_seg08_15s.v1.mp4"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 27.3325,
+    "balanceAfterUsd": 27.301,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T22:56:34.013Z",
+    "note": "ch9 批次滚动余额：期初 $27.554（opentv doctor 2026-12-25 05:13 实测）→ 程昱商务定妆 $0.001 → 27.553；本段按 attempts 合计滚动扣减。批次末 opentv doctor 实测 $26.437，较滚动值 $26.438 差 $0.001（余额仅 3 位小数显示取整；见 data/xl/ch9/BATCH_REPORT.md）。"
+  },
+  "rework": {
+    "by": "user",
+    "at": "2026-12-25T15:03:31.000Z",
+    "request": "把第九章里面的旁白也换成角色的内心独白",
+    "scope": "只做 ch9_seg08；字幕旁白 → 林晚第一人称内心独白（kind=inner，画外音）；原人物台词语音与音轨完整保留（原音轨 0 dB 不降、不替换，TTS 只放在无对白的空档）；画面/首帧/raw clips 沿用 v1，不重生成；Qwen3-TTS 0.6B 克隆林晚音色后期补录；重烧 ASS 并重出 15s 成片。",
+    "v1Archive": "data/xl/ch9/seg08/_backup_v1/（beats/prompts/compose/gate/review/verify/workorder/ASS/成片）",
+    "rules": "2026-12-25 晚新规：旁白改主视角第一人称内心独白；固定声线画外音、嘴唇闭合不对口型；声音只写人物说话声+音效、无 BGM；不得覆盖/压过原人物台词语音。"
+  },
+  "voicePatch": {
+    "kind": "post-production-tts",
+    "requestedBy": "user",
+    "at": "2026-12-25T15:03:31.000Z",
+    "engine": "Qwen3-TTS-12Hz-0.6B-Base (local, CUDA bfloat16, sdpa; qwen_webui :7862 /_tts)",
+    "costUsd": 0,
+    "notes": "data/xl/ch9/seg08/voice.md",
+    "voiceDir": "assets/renders/ch9/seg08/voice",
+    "reference": {
+      "audio": "assets/renders/ch9/by_segment/12月25日 (1).mp3",
+      "audioSec": 2.952,
+      "text": "没有，就是……不太擅长这种集体活动。"
+    },
+    "originalBackup": "data/xl/ch9/seg08/_backup_v1/ch9_seg08_15s.v1.mp4",
+    "changed": [
+      "text/subtitles: third-person narration lines -> 林晚 first-person inner monologue (kind=inner); multi-line narration merged into one TTS line per unit",
+      "audio: added Qwen3-TTS cloned inner monologue lines into narration slots; ORIGINAL AUDIO TRACK KEPT UNTOUCHED at 0 dB (all original character dialogue/ambient preserved, no volume reduction, no replacement)",
+      "video: re-rendered from data/xl/ch9/seg08/concat.mp4 with new ASS; picture content unchanged but stream re-encoded"
+    ],
+    "voiceTimingsSec": {
+      "u3": [
+        13.7,
+        14.64
+      ]
+    },
+    "subtitleTimingsSec": {
+      "u3": [
+        13.7,
+        14.77
+      ]
+    },
+    "voiceGainsDb": {
+      "u3": 5.7,
+      "bg": 0,
+      "post": 1.1
+    },
+    "loudness": {
+      "integratedLufs": -17.8,
+      "truePeakDbtp": -5.1
+    },
+    "video": {
+      "durationSec": 15.0,
+      "width": 854,
+      "height": 480,
+      "fps": 24,
+      "frames": 360,
+      "audio": "aac 48000 Hz stereo 192 kbps",
+      "sizeBytes": 1287247
+    },
+    "finalSha256": "1945cf4fe222a6a807469bf5359de663a2ca7a78d08dfee43a46d71235bb4164",
+    "files": {
+      "u3": "assets/renders/ch9/seg08/voice/u3_linwan_inner.wav"
+    },
+    "asr": {
+      "engine": "faster-whisper small (zh, CPU)",
+      "text": "谁知道呢听说陈总昨天来就是为了这事他说凌晚的出稿风格和一个获奖作品很像天哪 那他怎么进来的顾总亲自面进来的啊所以这事才麻烦我听不清了",
+      "expected": "谁知道呢……听说程总昨天来就是为了这事。 他说林晚的初稿风格和一个获奖作品很像。 天哪，那她怎么进来的？ 顾总亲自面进来的啊，所以这事才麻烦…… 我听不清了。",
+      "note": "全片 ASR 回读；同音字需归一后核对；原人物台词应原样出现（原音轨未改）。"
+    }
+  }
+}

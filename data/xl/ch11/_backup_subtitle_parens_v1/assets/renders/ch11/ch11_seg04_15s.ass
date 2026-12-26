@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,2,1,2,30,30,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:00.94,Default,,0,0,0,,{\fad(120,120)}昨天……
+Dialogue: 0,0:00:01.04,0:00:02.42,Default,,0,0,0,,{\fad(120,120)}你还好吗？
+Dialogue: 0,0:00:02.52,0:00:03.53,Default,,0,0,0,,{\fad(120,120)}我没事。
+Dialogue: 0,0:00:03.63,0:00:04.64,Default,,0,0,0,,{\fad(120,120)}挺好的。
+Dialogue: 0,0:00:05.30,0:00:05.90,Default,,0,0,0,,{\fad(120,120)}那就好。
+Dialogue: 0,0:00:06.00,0:00:09.14,Default,,0,0,0,,{\fad(120,120)}只有三个字，我却听出了他的如释重负。
+Dialogue: 0,0:00:09.24,0:00:09.84,Default,,0,0,0,,{\fad(120,120)}……怎么了？
+Dialogue: 0,0:00:10.30,0:00:10.90,Default,,0,0,0,,{\fad(120,120)}没什么。
+Dialogue: 0,0:00:11.00,0:00:12.98,Default,,0,0,0,,{\fad(120,120)}就是确认一下你是不是真的没事。
+Dialogue: 0,0:00:13.08,0:00:14.85,Default,,0,0,0,,{\fad(120,120)}他说得太坦诚，我不知该怎么接。

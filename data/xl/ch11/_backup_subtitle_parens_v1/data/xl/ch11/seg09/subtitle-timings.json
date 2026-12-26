@@ -1,0 +1,60 @@
+[
+  {
+    "speaker": "苏漫（消息）",
+    "text": "不知道就慢慢来。",
+    "start": 0.3,
+    "end": 1.76,
+    "kind": "message",
+    "sender": "苏漫",
+    "render": true,
+    "style": "Message",
+    "displayText": "苏漫：不知道就慢慢来。",
+    "displayStart": 0.3,
+    "displayEnd": 1.76
+  },
+  {
+    "speaker": "苏漫（消息）",
+    "text": "但你得承认一个事实——你喜欢他。",
+    "start": 1.86,
+    "end": 4.65,
+    "kind": "message",
+    "sender": "苏漫",
+    "render": true,
+    "style": "Message",
+    "displayText": "苏漫：但你得承认一个事实——你喜欢他。",
+    "displayStart": 1.86,
+    "displayEnd": 4.65
+  },
+  {
+    "speaker": "林晚·内心独白",
+    "text": "我盯着那三个字，手指悬在屏幕上方。",
+    "start": 5.3,
+    "end": 7
+  },
+  {
+    "speaker": "苏漫（消息）",
+    "text": "别否认。",
+    "start": 7.1,
+    "end": 7.7,
+    "kind": "message",
+    "sender": "苏漫",
+    "render": false,
+    "embedded": "diegetic-bubble"
+  },
+  {
+    "speaker": "苏漫（消息）",
+    "text": "你要是真的对他没感觉，你现在不会这么纠结。",
+    "start": 7.8,
+    "end": 9.85,
+    "kind": "message",
+    "sender": "苏漫",
+    "render": false,
+    "embedded": "diegetic-bubble"
+  },
+  {
+    "speaker": "林晚·内心独白",
+    "text": "我承认。我确实动摇了。",
+    "start": 10.3,
+    "end": 14.75
+  }
+]

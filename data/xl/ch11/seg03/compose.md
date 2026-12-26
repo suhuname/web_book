@@ -1,0 +1,11 @@
+# ch11_seg03 组合路线
+- 目标：新段 — 第十一章 片段03《茶水间的那声早》，15 秒 = 3×5 秒 HappyWan Lite 480P（接 seg02 电梯结尾并越过正文 `---` 转场：上午十点茶水间，林晚撞见换浅灰衬衫的顾深，四目相对、互道早）。
+- 当前：stage=init；next=[xl-storyboard-beats]；blockedReason 无
+- route：[xl-storyboard-beats, xl-storyboard-prompts, xl-unit-plan, xl-firstframe, xl-video-gate, xl-happywan, xl-clip-review, xl-stitch, xl-production-log, xl-verify-evolve]
+- 跳过 / 不加：xl-dialogue-voice / xl-ambient-sound / xl-clip-bridge —— subtitle-only 默认档；人物说话声（现场对白 + 林晚第一人称内心独白）直接写进 prompt，不启用 generateAudio；无独立验声 / 接缝需求。
+- 交接条件：每步完成用 route-step 弹队首；xl-video-gate 未 pass 不排 xl-happywan；预算按 xl-unit-plan（budgetUsd $0.0315 / hardCapUsd $0.06），同条最多 2 次重试。
+- 用户授权：2026-12-25「生成第十一章的第3个片段」→ 按最低价档继续，不升档。
+- 服装：正文第 11 段明确顾深「今天穿了一件浅灰色的衬衫，袖子挽到小臂」；现有顾深 lock 都是深蓝衬衫，先在 xl-firstframe 前走 xl-role-lock 补 `顾深_全身_浅灰衬衫`（$0.001 最低价生图档，记角色验收记录，不混入视频工作单 attempts）。
+- 声音（2026-12-25 晚新规）：现场对白 = 固定声线 + 干声无回音；内心独白 = 固定声线 + voice-cast「内心独白声线」原句（更轻更内收、气声更多、语速更慢，回音／混响明显更重）；只写人物说话声 + 音效，不写背景音乐；成片保留 HappyWan 原带 AAC。
+- 章节画布：第十一章章节画布 proj-e2eaf005 / canvas-1（data/xl/ch11/canvas.json）；本段新节点 s03-frame-u{K} / s03-video-u{K} / s03-final，段块 y0=2280；参考图新增并全章共用 ref-gushen-lightgray（新定妆）。
+- 与 seg02 并行：seg02 正由另一会话推进；本段只增 s03-* 节点与 ref-gushen-lightgray，不碰 s01-/s02- 节点。

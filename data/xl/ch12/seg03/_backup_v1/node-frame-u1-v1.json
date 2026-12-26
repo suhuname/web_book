@@ -1,0 +1,82 @@
+{
+  "id": "s03-frame-u1",
+  "type": "image",
+  "position": {
+    "x": 676,
+    "y": 2280
+  },
+  "data": {
+    "label": "ch12_seg03 u1 首帧 · 中景（双人：顾深绕过办公桌走到林晚身边）",
+    "nodeType": "image",
+    "status": "completed",
+    "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，截稿前夜深夜的星澜文化开放办公区，暖色台灯与熄屏的冷光。中景双人：参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤） 正绕过办公桌走到林晚身侧，微微俯身；参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在工位前，呆呆盯着漆黑的电脑屏幕，指尖压在电源键上。画面无任何文字、无字幕、无水印、无 logo。",
+    "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+    "model": "opendesign:nano-banana-3-lite",
+    "providerId": "opendesign-account",
+    "mode": "image-to-image",
+    "aspectRatio": "16:9",
+    "resolution": "1K",
+    "lastJobId": "acc5360c-569a-45d2-b12b-56a5c31f9a58",
+    "stale": false,
+    "outputAssets": [
+      {
+        "imageOrigin": {
+          "model": "opendesign:nano-banana-3-lite",
+          "providerId": "opendesign-account",
+          "mode": "image-to-image"
+        },
+        "id": "asset-f4555b37",
+        "relativePath": "assets/images/s03-frame-u1-1-214e96.jpg",
+        "kind": "image",
+        "category": "image",
+        "role": "first_frame",
+        "mimeType": "image/jpeg",
+        "name": "s03-frame-u1-1.jpg",
+        "width": 1344,
+        "height": 756,
+        "sizeBytes": 592024,
+        "createdAt": "2026-12-25T18:54:43.595Z"
+      }
+    ],
+    "takeHistory": [
+      {
+        "id": "take-a59d76",
+        "createdAt": "2026-12-25T18:54:43.600Z",
+        "modelId": "opendesign:nano-banana-3-lite",
+        "providerId": "opendesign-account",
+        "aspectRatio": "16:9",
+        "resolution": "1K",
+        "mode": "image-to-image",
+        "outputMetadataSource": "file",
+        "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，截稿前夜深夜的星澜文化开放办公区，暖色台灯与熄屏的冷光。中景双人：参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤） 正绕过办公桌走到林晚身侧，微微俯身；参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫） 坐在工位前，呆呆盯着漆黑的电脑屏幕，指尖压在电源键上。画面无任何文字、无字幕、无水印、无 logo。",
+        "costUsd": 0.001,
+        "durationMs": 86204,
+        "outputAssets": [
+          {
+            "imageOrigin": {
+              "model": "opendesign:nano-banana-3-lite",
+              "providerId": "opendesign-account",
+              "mode": "image-to-image"
+            },
+            "id": "asset-f4555b37",
+            "relativePath": "assets/images/s03-frame-u1-1-214e96.jpg",
+            "kind": "image",
+            "category": "image",
+            "role": "first_frame",
+            "mimeType": "image/jpeg",
+            "name": "s03-frame-u1-1.jpg",
+            "width": 1344,
+            "height": 756,
+            "sizeBytes": 592024,
+            "createdAt": "2026-12-25T18:54:43.595Z"
+          }
+        ],
+        "inputFingerprint": "016ad3edbb85977809a3d11c5eea0a1447ad4062d43c113bca1504efacac368b",
+        "outputDigest": "884abe9238c4e603a90a581f30783cb599b6419fe9c430dfb5bf9ead3543198d"
+      }
+    ],
+    "activeTakeIndex": 0,
+    "lastCostUsd": 0.001,
+    "lastDurationMs": 86204
+  }
+}

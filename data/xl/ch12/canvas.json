@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "chapter": 12,
+  "title": "第十二章 患难与共",
+  "openTvProjectId": "proj-053ce4e3",
+  "openTvCanvasId": "canvas-1",
+  "canvasName": "第十二章 · 全章",
+  "nodeIdRule": "新段节点：s{SS}-frame-u{K} / s{SS}-video-u{K} / s{SS}-final（同章唯一）；参考图全章共用 ref-{key}。",
+  "createdAt": "2026-12-25T18:51:27.050Z"
+}

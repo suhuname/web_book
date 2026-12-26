@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 1,
+  "id": "ch9_seg15",
+  "chapter": 9,
+  "segment": 15,
+  "title": "我没有看过",
+  "createdAt": "2026-12-24T21:21:27.119Z",
+  "updatedAt": "2026-12-25T15:04:48.000Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_9.json",
+    "composeFile": "data/xl/ch9/seg15/compose.md",
+    "beatsFile": "data/xl/ch9/seg15/beats.md",
+    "promptsFile": "data/xl/ch9/seg15/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "近景（林晚）",
+      "camera": "固定",
+      "action": "林晚的脸色一白，急切地开口辩解，声音有些发颤：“我没有看过那个作品——”",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "我脸一下白了。",
+          "kind": "inner"
+        },
+        {
+          "speaker": "林晚",
+          "text": "我没有看过那个作品——"
+        }
+      ],
+      "subtitle": "我脸一下白了。\n我没有看过那个作品——",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "我脸一下白了。",
+          "start": 0.35,
+          "end": 1.55
+        },
+        {
+          "speaker": "林晚",
+          "text": "我没有看过那个作品——",
+          "start": 2.38,
+          "end": 4.75
+        }
+      ],
+      "prompt": "星澜文化会议室，下午三点，冷白顶光，长条会议桌，投影仪亮着，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在会议桌前，脸色一下子白了，眼里有一丝委屈和慌乱；她下意识地往前半步，急切地开口辩解。林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚的声音有些发颤：“我没有看过那个作品——”全片一个连续镜头，镜头固定，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“我脸一下白了。” 音效：会议室里很轻的空调声、偶尔的纸张翻动声、压低的呼吸声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在会议桌前，脸色发白，急切地往前半步，眼里带着委屈和慌乱。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg15/u1_f.png",
+      "clipPath": "assets/renders/ch9/seg15/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 15 段 u1：林晚脸色一白，辩解“我没有看过那个作品——”。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户点名「把第九章里面的旁白也换成角色的内心独白」：旁白 → 人物独白（保留原人物台词语音，不覆盖）。",
+        "fix": "字幕旁白改林晚第一人称内心独白（kind=inner，画外音）；Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录；字幕同步并按实际出声时段摆放；原音轨完整保留（不降、不替换），画面沿用 v1。"
+      }
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "近景（林晚，听男设计师追问）",
+      "camera": "固定，极缓慢推近",
+      "action": "角落里的男设计师不紧不慢地追问，语气不算尖锐；林晚听着，嘴唇动了动，一时接不上话。",
+      "dialogues": [
+        {
+          "speaker": "男设计师",
+          "text": "没看过？那这个配色的相似度也太巧了吧。"
+        }
+      ],
+      "subtitle": "没看过？那这个配色的相似度也太巧了吧。\n我听他语气不算尖锐。",
+      "subtitleTimings": [
+        {
+          "speaker": "男设计师",
+          "text": "没看过？那这个配色的相似度也太巧了吧。",
+          "start": 5.35,
+          "end": 7.91
+        },
+        {
+          "speaker": "字幕",
+          "text": "我听他语气不算尖锐。",
+          "start": 8.09,
+          "end": 9.75
+        }
+      ],
+      "prompt": "星澜文化会议室，下午三点，冷白顶光，长条会议桌，投影仪亮着，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：林晚（28 岁，清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在会议桌前，听着角落里传来的追问，嘴唇动了动，却一时接不上话，手指无意识地攥紧了文件夹。画面外传来那个男设计师不算尖锐、却意味深长的声音：“没看过？那这个配色的相似度也太巧了吧。”背景是虚化的会议室。全片一个连续镜头，镜头极缓慢推近，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在原地，嘴唇微动，眼神无措，手指攥紧文件夹；背景是虚化的会议室。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_cf"
+      ],
+      "framePath": "assets/keyframes/ch9/seg15/u2_f.png",
+      "clipPath": "assets/renders/ch9/seg15/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 15 段 u2：男设计师“没看过？那这个配色的相似度也太巧了吧。”男设计师在画外。 v2（2026-12-25 晚）：旁白文本改林晚第一人称内心独白；本 unit 原音轨无空档，保留字幕不配音；画面沿用 v1。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（沈瑶的反应）",
+      "camera": "固定",
+      "action": "会议桌另一端，沈瑶垂着眼，指尖轻轻叩了一下桌面；她抬起眼，目光冷冷地扫向角落。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "但话里的意思，我听得很明白。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "但话里的意思，我听得很明白。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "但话里的意思，我听得很明白。",
+          "start": 10.35,
+          "end": 12.83
+        }
+      ],
+      "prompt": "星澜文化会议室，下午三点，冷白顶光，长条会议桌，投影仪亮着，低饱和，35mm 胶片质感，浅景深，都市电影实拍。近景：沈瑶（28 岁，高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）坐在会议桌的另一端，双臂交叠放在桌沿，垂着眼，指尖很轻地叩了一下桌面；随后她慢慢抬起眼，目光冷冷地扫向画外的角落，嘴唇抿成一条线。背景是虚化的会议室。全片一个连续镜头，镜头固定，不切镜。 画外音（林晚的内心独白，不是开口说话）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。内心独白声线：同一个人的音色底子，但比平时说话更轻、更内收、气声更多，语速更慢，音量更小；回音明显更重，带空灵的空间混响，尾音有清楚的余响，像从脑海深处传来。画外内心独白，不是开口说话；双唇从始至终紧合、牙齿不外露、不张嘴、不做任何说话口型、嘴唇静止、不对口型：“但话里的意思，我听得很明白。” 音效：会议室里很轻的空调声、偶尔的纸张翻动声、压低的呼吸声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。近景：参考图1的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）坐在会议桌另一端，垂眼、指尖轻叩桌面，神情冷淡。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "shen"
+      ],
+      "framePath": "assets/keyframes/ch9/seg15/u3_f.png",
+      "clipPath": "assets/renders/ch9/seg15/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "ch9 第 15 段 u3：全场都听懂了弦外之音；沈瑶的反应，为“够了”蓄势。参考图1=沈瑶。 v2（2026-12-25 晚）：旁白改林晚第一人称内心独白 + Qwen3-TTS 克隆音色后期补录；画面沿用 v1。",
+      "rework": {
+        "from": "v1",
+        "reason": "2026-12-25 晚用户点名「把第九章里面的旁白也换成角色的内心独白」：旁白 → 人物独白（保留原人物台词语音，不覆盖）。",
+        "fix": "字幕旁白改林晚第一人称内心独白（kind=inner，画外音）；Qwen3-TTS-12Hz-0.6B-Base + 参考音 12月25日 (1).mp3 后期补录；字幕同步并按实际出声时段摆放；原音轨完整保留（不降、不替换），画面沿用 v1。"
+      }
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch9/seg15/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "a040b7d8-b7fc-4ef1-b259-a97427a02447",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:30:13.496Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s15-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-73c7f4.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在会议桌前，脸色发白，急切地往前半步，眼里带着委屈和慌乱。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch9/seg15/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "5832d768-7096-4f74-971a-4062cdf64390",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:30:13.521Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s15-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-de4698.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。近景：参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）站在原地，嘴唇微动，眼神无措，手指攥紧文件夹；背景是虚化的会议室。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch9/seg15/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "20f06852-b2b3-46bf-a166-1d1187aa8287",
+      "status": "accepted",
+      "createdAt": "2026-12-24T21:30:35.511Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s15-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-00a4de.jpg",
+      "referenceImages": [
+        "assets/role/沈瑶_全身.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。星澜文化会议室，下午三点，冷白顶光。近景：参考图1的 28 岁沈瑶（高马尾黑发，黑色长袖衬衫，黑色高腰阔腿西裤，红唇）坐在会议桌另一端，垂眼、指尖轻叩桌面，神情冷淡。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch9/seg15/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "8d98c68b-c20d-46b8-b79c-997f230e2a62",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:03:20.416Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s15-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-ae570a.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch9/seg15/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "0a59987b-42ef-479b-99f5-854cb29c8ca1",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:03:28.426Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s15-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-e3747a.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch9/seg15/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "0e4ac033-3728-4b48-85de-e9150b201e58",
+      "status": "pass",
+      "createdAt": "2026-12-24T22:03:44.205Z",
+      "openTvProjectId": "proj-be9c3c20",
+      "openTvNodeId": "s15-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-bef88f.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "a040b7d8-b7fc-4ef1-b259-a97427a02447",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:30:13.496Z",
+      "finishedAt": "2026-12-24T21:31:03.547Z",
+      "durationMs": 50051
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "5832d768-7096-4f74-971a-4062cdf64390",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:30:13.521Z",
+      "finishedAt": "2026-12-24T21:31:01.559Z",
+      "durationMs": 48038
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "20f06852-b2b3-46bf-a166-1d1187aa8287",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T21:30:35.511Z",
+      "finishedAt": "2026-12-24T21:31:17.554Z",
+      "durationMs": 42043
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "8d98c68b-c20d-46b8-b79c-997f230e2a62",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:03:20.416Z",
+      "finishedAt": "2026-12-24T22:08:30.715Z",
+      "durationMs": 310299,
+      "reason": "林晚脸色一白、急切前倾辩解“我没有看过那个作品——”，委屈可读。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "0a59987b-42ef-479b-99f5-854cb29c8ca1",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:03:28.426Z",
+      "finishedAt": "2026-12-24T22:07:50.674Z",
+      "durationMs": 262248,
+      "reason": "听画外追问时嘴唇微动、手指攥紧文件夹，无措可读。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "0e4ac033-3728-4b48-85de-e9150b201e58",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T22:03:44.205Z",
+      "finishedAt": "2026-12-24T22:08:50.457Z",
+      "durationMs": 306252,
+      "reason": "沈瑶垂眼、指尖叩桌后抬眼冷冷望向角落，蓄势到位。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch9_seg15-my22guht",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T21:21:27.137Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_9.json；服装按定妆图；按 ch_9.json 新拆 35 段。"
+    },
+    {
+      "id": "prompts-ch9_seg15-my22guht",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T21:21:27.137Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 5 行逐字命中 ch_9.json / 台词 58 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch9_seg15-my23846m",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:39.406Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg15/u1_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u2-ch9_seg15-my23846m",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:39.406Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg15/u2_f.png），参考图 lin_cf；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u3-ch9_seg15-my23846m",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T21:42:39.406Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch9/seg15/u3_f.png），参考图 shen；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "clip-review-ch9_seg15-my25qh0y",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T22:52:55.090Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch9_seg15-my25rkhp",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T22:53:46.237Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac 48k stereo（2026-12-25 音频修复：保留 HappyWan 原带音轨，不另配乐）；1219866 B；烧 5 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch9_seg15-my25ux56",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T22:56:22.602Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch9_seg15 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-006-batch-ch9.md。"
+    },
+    {
+      "id": "verify-ch9_seg15-my25v99y",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T22:56:38.326Z",
+      "status": "pass",
+      "detail": "2026-12-25 音频修复后复验：validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264 + AAC 48k stereo 保留原带音轨 / cost $0.0315 / attempts 6）；余额滚动差一致；xl-stitch v7 与 xl-verify-evolve v4 已按用户纠偏更新。"
+    },
+    {
+      "id": "stitch-audio-ch9_seg15-my2s8yg5",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-25T09:23:09.028Z",
+      "status": "warn",
+      "detail": "audio-qc（xl-stitch v7，保留原带音轨）：u1 -20.7/-9.6；u2 -20/-6.6；u3 -26.7/-5；final 15s -21.9/-5（LUFS/真峰值dBFS）；⚠ 成片 integrated -21.9 LUFS 不在建议 -18 ~ -14（偏小）；u2 → u3 响度差 6.7 LU > 3"
+    },
+    {
+      "id": "voice-post-ch9_seg15-20261225-01",
+      "gate": "xl-dialogue-voice-post",
+      "at": "2026-12-25T15:04:48.000Z",
+      "status": "pass",
+      "detail": "用户点名把 ch9 剩下片段旁白改人物独白；Qwen3-TTS-12Hz-0.6B-Base + 参考音克隆林晚音色补录 2 条画外独白（u: u1,u3）；原音轨 0 dB 完整保留（原人物台词语音未降/未替换）；新 ASS 按实际出声时段；成片 15.000s/854x480/24fps/360帧/h264+aac；-17.8 LUFS / -3.2 dBTP；$0。详见 data/xl/ch9/seg15/voice.md。"
+    },
+    {
+      "id": "stitch-rework-ch9_seg15-20261225-01",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T15:04:48.000Z",
+      "status": "pass",
+      "detail": "v2 内心独白版：data/xl/ch9/seg15/concat.mp4（无字幕基片）+ 新 ASS + 新混音（原音轨 0 dB + 2 条 TTS 于空档 adelay，amix normalize=0，alimiter limit=0.84 level=0，post 2.3dB）；15.000s/854x480/24fps/h264+aac 192k。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch9/ch9_seg15_15s.mp4",
+    "subtitlePath": "assets/renders/ch9/ch9_seg15_15s.ass",
+    "previewPath": "assets/renders/ch9/ch9_seg15_15s_preview.png",
+    "voiceNotes": "data/xl/ch9/seg15/voice.md",
+    "originalBackup": "data/xl/ch9/seg15/_backup_v1/ch9_seg15_15s.v1.mp4"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 27.11,
+    "balanceAfterUsd": 27.0785,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T22:56:38.326Z",
+    "note": "ch9 批次滚动余额：期初 $27.554（opentv doctor 2026-12-25 05:13 实测）→ 程昱商务定妆 $0.001 → 27.553；本段按 attempts 合计滚动扣减。批次末 opentv doctor 实测 $26.437，较滚动值 $26.438 差 $0.001（余额仅 3 位小数显示取整；见 data/xl/ch9/BATCH_REPORT.md）。"
+  },
+  "rework": {
+    "by": "user",
+    "at": "2026-12-25T15:04:48.000Z",
+    "request": "把第九章里面的旁白也换成角色的内心独白",
+    "scope": "只做 ch9_seg15；字幕旁白 → 林晚第一人称内心独白（kind=inner，画外音）；原人物台词语音与音轨完整保留（原音轨 0 dB 不降、不替换，TTS 只放在无对白的空档）；u2 原音轨里对白/人声占满该 unit 无空档，该条旁白只改文本为第一人称内心独白、保留字幕不配音（避免盖住原对白）。；画面/首帧/raw clips 沿用 v1，不重生成；Qwen3-TTS 0.6B 克隆林晚音色后期补录；重烧 ASS 并重出 15s 成片。",
+    "v1Archive": "data/xl/ch9/seg15/_backup_v1/（beats/prompts/compose/gate/review/verify/workorder/ASS/成片）",
+    "rules": "2026-12-25 晚新规：旁白改主视角第一人称内心独白；固定声线画外音、嘴唇闭合不对口型；声音只写人物说话声+音效、无 BGM；不得覆盖/压过原人物台词语音。"
+  },
+  "voicePatch": {
+    "kind": "post-production-tts",
+    "requestedBy": "user",
+    "at": "2026-12-25T15:04:48.000Z",
+    "engine": "Qwen3-TTS-12Hz-0.6B-Base (local, CUDA bfloat16, sdpa; qwen_webui :7862 /_tts)",
+    "costUsd": 0,
+    "notes": "data/xl/ch9/seg15/voice.md",
+    "voiceDir": "assets/renders/ch9/seg15/voice",
+    "reference": {
+      "audio": "assets/renders/ch9/by_segment/12月25日 (1).mp3",
+      "audioSec": 2.952,
+      "text": "没有，就是……不太擅长这种集体活动。"
+    },
+    "originalBackup": "data/xl/ch9/seg15/_backup_v1/ch9_seg15_15s.v1.mp4",
+    "changed": [
+      "text/subtitles: third-person narration lines -> 林晚 first-person inner monologue (kind=inner); multi-line narration merged into one TTS line per unit",
+      "audio: added Qwen3-TTS cloned inner monologue lines into narration slots; ORIGINAL AUDIO TRACK KEPT UNTOUCHED at 0 dB (all original character dialogue/ambient preserved, no volume reduction, no replacement)",
+      "video: re-rendered from data/xl/ch9/seg15/concat.mp4 with new ASS; picture content unchanged but stream re-encoded"
+    ],
+    "voiceTimingsSec": {
+      "u1": [
+        0.35,
+        1.42
+      ],
+      "u3": [
+        10.35,
+        12.7
+      ]
+    },
+    "subtitleTimingsSec": {
+      "u1": [
+        0.35,
+        1.55
+      ],
+      "u3": [
+        10.35,
+        12.83
+      ]
+    },
+    "voiceGainsDb": {
+      "u1": 1.4,
+      "u3": 4.0,
+      "bg": 0,
+      "post": 2.3
+    },
+    "loudness": {
+      "integratedLufs": -17.8,
+      "truePeakDbtp": -3.2
+    },
+    "video": {
+      "durationSec": 15.0,
+      "width": 854,
+      "height": 480,
+      "fps": 24,
+      "frames": 360,
+      "audio": "aac 48000 Hz stereo 192 kbps",
+      "sizeBytes": 1336478
+    },
+    "finalSha256": "997c35031178fa5bf57de328ace0641fbd23881c59a56c09f6630452bc4949b2",
+    "files": {
+      "u1": "assets/renders/ch9/seg15/voice/u1_linwan_inner.wav",
+      "u3": "assets/renders/ch9/seg15/voice/u3_linwan_inner.wav"
+    },
+    "asr": {
+      "engine": "faster-whisper small (zh, CPU)",
+      "text": "我脸一下白了我没有看过那个作品没看过那这个配色的相似度也太巧了吧但话里的意思我听得很明白",
+      "expected": "我脸一下白了。 我没有看过那个作品—— 没看过？那这个配色的相似度也太巧了吧。 我听他语气不算尖锐。 但话里的意思，我听得很明白。",
+      "note": "全片 ASR 回读；同音字需归一后核对；原人物台词应原样出现（原音轨未改）。"
+    }
+  }
+}

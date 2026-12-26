@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 1,
+  "id": "ch7_seg11",
+  "chapter": 7,
+  "segment": 11,
+  "title": "喝点水",
+  "createdAt": "2026-12-24T19:07:37.058Z",
+  "updatedAt": "2026-12-25T11:55:32.775Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_7.json",
+    "composeFile": "data/xl/ch7/seg11/compose.md",
+    "storyboardRef": "data/storyboard_ch7.md",
+    "beatsFile": "data/xl/ch7/seg11/beats.md",
+    "promptsFile": "data/xl/ch7/seg11/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0315,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "远景（观景台，林晚）",
+      "camera": "固定，极缓慢横移",
+      "action": "远景，观景台的水泥栏杆与山谷里的流雾；林晚扶着栏杆，几乎是瘫坐下去，背靠栏杆，胸口剧烈起伏。",
+      "dialogues": [],
+      "subtitle": "",
+      "subtitleTimings": [],
+      "prompt": "增城白水寨观景台，白天，逆光，水汽，低饱和偏青，35mm 胶片质感，浅景深，都市电影实拍。远景：观景台的水泥栏杆在画面右侧，远处的山谷里雾气缓缓流动。林晚（28 岁，清瘦鹅蛋脸，中长黑发扎高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤，白色运动鞋）走到栏杆边，几乎是瘫坐下去，背靠着水泥栏杆，胸口剧烈起伏，一手撑着地面，仰着头大口喘气。全片一个连续镜头，镜头极缓慢横移，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨观景台，白天，逆光，水汽。远景：观景台的水泥栏杆在画面右侧，远处山谷雾气流动；参考图1的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤，白色运动鞋）正扶着栏杆，像是快要瘫坐下去，身体微微前倾，额角有汗。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_sport"
+      ],
+      "framePath": "assets/keyframes/ch7/seg11/u1_f.png",
+      "clipPath": "assets/renders/ch7/seg11/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 0-3（远景观景台、山谷雾）+ 3-6（她瘫坐下去、背靠栏杆、胸口起伏）并入 u1。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "中近景（林晚坐地，顾深在侧）",
+      "camera": "固定",
+      "action": "一瓶挂着水珠的矿泉水递进画面；林晚抬头，看见顾深站在她身边，逆光，轮廓镀金；他开口。",
+      "dialogues": [
+        {
+          "speaker": "顾深",
+          "text": "喝点水。"
+        }
+      ],
+      "subtitle": "喝点水。",
+      "subtitleTimings": [
+        {
+          "speaker": "顾深",
+          "text": "喝点水。",
+          "start": 7.4,
+          "end": 9.3
+        }
+      ],
+      "prompt": "增城白水寨观景台，白天，逆光，水汽，低饱和偏青，35mm 胶片质感，浅景深，都市电影实拍。中近景：画面左侧的林晚（28 岁，清瘦鹅蛋脸，中长黑发扎高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤，白色运动鞋）背靠水泥栏杆坐在地上，仰着头喘气，满脸是汗；一瓶挂着水珠的矿泉水从画面右侧递到她的面前，她抬起眼睛，顺着那只手看上去——顾深（30 岁，轮廓分明，深灰色棒球帽，深灰色长袖运动上衣，左腕黑色运动手表）站在她身边，逆着光，轮廓被镀上一层金色。顾深，低沉克制的成熟男声，音高中低，标准普通话，语速偏慢，音量中等。顾深把水递到她面前，低声说：“喝点水。”全片一个连续镜头，镜头固定，不切镜。背景是逆光的山谷雾气。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨观景台，白天，逆光，水汽。中近景：画面左侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，灰色运动长裤），她背靠水泥栏杆坐在地上，仰头喘着气，额角有汗；画面右侧是参考图2的 30 岁顾深（深灰色棒球帽，深灰色长袖运动上衣，左腕黑色运动手表），他站着，逆光下轮廓镀着一层金色，手里拿着一瓶挂着水珠的矿泉水递向她。背景是虚化的山谷与水汽。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_sport",
+        "gu_sport"
+      ],
+      "framePath": "assets/keyframes/ch7/seg11/u2_f.png",
+      "clipPath": "assets/renders/ch7/seg11/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 6-9（矿泉水递入、她抬头）+ 9-12（顾深站身边、逆光，“喝点水。”）并入 u2。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "近景（林晚，顾深半侧）",
+      "camera": "固定，极缓慢推近",
+      "action": "林晚接过矿泉水，拧开瓶盖喝了两口，抬起头道谢；顾深站在逆光里看着她。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "谢谢。"
+        }
+      ],
+      "subtitle": "谢谢。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚",
+          "text": "谢谢。",
+          "start": 10.4,
+          "end": 12.3
+        }
+      ],
+      "prompt": "增城白水寨观景台，白天，逆光，水汽，低饱和偏青，35mm 胶片质感，浅景深，都市电影实拍。近景：画面左侧的林晚（28 岁，清瘦鹅蛋脸，中长黑发扎高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤）接过矿泉水，双手拧开瓶盖，仰头喝了两口水，然后放下瓶子，抬起眼睛看向画面右侧，轻声开口；画面右侧是顾深（30 岁，深灰色棒球帽，深灰色长袖运动上衣，左腕黑色运动手表）的半个身影，他站在逆光里，帽檐压得很低，正看着她。林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚握着水瓶，轻声说：“谢谢。”全片一个连续镜头，镜头极缓慢推近，不切镜。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨观景台，白天，逆光，水汽。近景：画面左侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色运动长裤），她坐在水泥栏杆边，双手拿着一瓶矿泉水，刚拧开瓶盖，脸上还有汗，抬眼看向右侧；画面右侧是参考图2的 30 岁顾深（深灰色棒球帽，深灰色长袖运动上衣，左腕黑色运动手表）的半个身影，站在逆光里看着她。背景是山谷雾气。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "refs": [
+        "lin_sport",
+        "gu_sport"
+      ],
+      "framePath": "assets/keyframes/ch7/seg11/u3_f.png",
+      "clipPath": "assets/renders/ch7/seg11/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "原节拍 12-15（接过、拧开瓶盖、“谢谢。”喝了两口）归 u3。"
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch7/seg11/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "63e92680-ff5a-45bd-8d81-f0ea6194d41c",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:18:18.363Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s11-frame-u1",
+      "openTvRelativePath": "assets/images/frame-u1-1-514550.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_运动.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨观景台，白天，逆光，水汽。远景：观景台的水泥栏杆在画面右侧，远处山谷雾气流动；参考图1的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色抽绳运动长裤，白色运动鞋）正扶着栏杆，像是快要瘫坐下去，身体微微前倾，额角有汗。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch7/seg11/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "3d54ad5f-f5b9-477c-a670-75c0feb625a7",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:18:22.373Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s11-frame-u2",
+      "openTvRelativePath": "assets/images/frame-u2-1-083671.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_运动.png",
+        "assets/role/顾深_全身_运动.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨观景台，白天，逆光，水汽。中近景：画面左侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，灰色运动长裤），她背靠水泥栏杆坐在地上，仰头喘着气，额角有汗；画面右侧是参考图2的 30 岁顾深（深灰色棒球帽，深灰色长袖运动上衣，左腕黑色运动手表），他站着，逆光下轮廓镀着一层金色，手里拿着一瓶挂着水珠的矿泉水递向她。背景是虚化的山谷与水汽。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch7/seg11/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "251f39e0-5e18-431f-b929-b91852cbe6ad",
+      "status": "accepted",
+      "createdAt": "2026-12-24T19:18:24.374Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s11-frame-u3",
+      "openTvRelativePath": "assets/images/frame-u3-1-e5d2fd.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_运动.png",
+        "assets/role/顾深_全身_运动.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和。增城白水寨观景台，白天，逆光，水汽。近景：画面左侧是参考图1的 28 岁林晚（清瘦鹅蛋脸，高马尾，白色速干短袖 T 恤，浅灰色运动长裤），她坐在水泥栏杆边，双手拿着一瓶矿泉水，刚拧开瓶盖，脸上还有汗，抬眼看向右侧；画面右侧是参考图2的 30 岁顾深（深灰色棒球帽，深灰色长袖运动上衣，左腕黑色运动手表）的半个身影，站在逆光里看着她。背景是山谷雾气。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch7/seg11/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "f6a42b35-fdb1-4453-afdf-08bbbbb2f92c",
+      "status": "pass",
+      "createdAt": "2026-12-24T19:39:47.408Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s11-video-u1",
+      "openTvRelativePath": "assets/videos/video-u1-1-7efbee.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch7/seg11/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "3e340eb5-dfc4-4e8d-b30f-69f05a0e5994",
+      "status": "pass",
+      "createdAt": "2026-12-24T19:39:49.411Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s11-video-u2",
+      "openTvRelativePath": "assets/videos/video-u2-1-ded82c.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch7/seg11/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "28ebd609-1a53-49e3-a9f8-3bd960ae9488",
+      "status": "pass",
+      "createdAt": "2026-12-24T19:40:01.440Z",
+      "openTvProjectId": "proj-e9b3000a",
+      "openTvNodeId": "s11-video-u3",
+      "openTvRelativePath": "assets/videos/video-u3-1-0d0068.mp4",
+      "mimeType": "video/mp4",
+      "openTvCanvasId": "canvas-1"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "63e92680-ff5a-45bd-8d81-f0ea6194d41c",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:18:18.363Z",
+      "finishedAt": "2026-12-24T19:19:04.406Z",
+      "durationMs": 46043
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "3d54ad5f-f5b9-477c-a670-75c0feb625a7",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:18:22.373Z",
+      "finishedAt": "2026-12-24T19:19:24.434Z",
+      "durationMs": 62061
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "251f39e0-5e18-431f-b929-b91852cbe6ad",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-24T19:18:24.374Z",
+      "finishedAt": "2026-12-24T19:19:30.442Z",
+      "durationMs": 66068
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "f6a42b35-fdb1-4453-afdf-08bbbbb2f92c",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:39:47.408Z",
+      "finishedAt": "2026-12-24T19:44:37.707Z",
+      "durationMs": 290299,
+      "reason": "逆光观景台，林晚扶着栏杆几乎瘫坐下去，胸口起伏；雾气与瀑布背景连续。"
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "3e340eb5-dfc4-4e8d-b30f-69f05a0e5994",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:39:49.411Z",
+      "finishedAt": "2026-12-24T19:44:55.722Z",
+      "durationMs": 306311,
+      "reason": "顾深逆光站着递出挂着水珠的矿泉水，林晚抬头看他；“喝点水。”的口型到位。"
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "28ebd609-1a53-49e3-a9f8-3bd960ae9488",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-24T19:40:01.440Z",
+      "finishedAt": "2026-12-24T19:45:13.762Z",
+      "durationMs": 312322,
+      "reason": "林晚接水、拧盖、仰头喝两口，再道谢；顾深在旁看着，逆光轮廓稳定。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch7_seg11-my1xoqgo",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-24T19:07:37.080Z",
+      "status": "pass",
+      "detail": "五节拍齐全；台词逐字对齐 ch_7.json；服装按定妆图；只读复用 data/storyboard_ch7.md 对应片段。"
+    },
+    {
+      "id": "prompts-ch7_seg11-my1xoqgo",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-24T19:07:37.080Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 2 行逐字命中 ch_7.json / 台词 5 字 ≤70 / 无同上。"
+    },
+    {
+      "id": "gate-u1-ch7_seg11-my1ynmix",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:44.937Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch7/seg11/u1_f.png），参考图 lin_sport；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字。"
+    },
+    {
+      "id": "gate-u2-ch7_seg11-my1ynmix",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:44.937Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch7/seg11/u2_f.png），参考图 lin_sport+gu_sport；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "gate-u3-ch7_seg11-my1ynmix",
+      "gate": "xl-video-gate",
+      "at": "2026-12-24T19:34:44.937Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch7/seg11/u3_f.png），参考图 lin_sport+gu_sport；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.003 + $0.0095 ≤ hardCapUsd $0.06；subtitle-only；prompt 自包含、无画面文字；引号台词前逐字复用 voice-cast 固定声线短语。"
+    },
+    {
+      "id": "clip-review-ch7_seg11-my1zahfv",
+      "gate": "xl-clip-review",
+      "at": "2026-12-24T19:52:31.434Z",
+      "status": "pass",
+      "detail": "u1 PASS；u2 PASS；u3 PASS；3/3 PASS → xl-stitch。"
+    },
+    {
+      "id": "stitch-ch7_seg11-my1zaw78",
+      "gate": "xl-stitch",
+      "at": "2026-12-24T19:52:50.564Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480/24/1/h264+aac；2419574 B；烧 2 条 ASS 字幕（subtitleTimings）；preview u1/u2/u3 已抽。"
+    },
+    {
+      "id": "log-ch7_seg11-my1zbfi1",
+      "gate": "xl-production-log",
+      "at": "2026-12-24T19:53:15.577Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch7_seg11 行（$0.0315，3/3 pass，retries 0）；PROGRESS.md 加行；批量记忆见 memory/2026-12-25-005-batch-ch7-06-18-ch8.md。"
+    },
+    {
+      "id": "verify-ch7_seg11-my1zbhyj",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-24T19:53:18.763Z",
+      "status": "pass",
+      "detail": "validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s / 15.000s / 854×480 / 24fps / h264+aac / cost $0.0315 / attempts 6）；余额滚动差一致；无技能改动。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch7/ch7_seg11_15s.mp4",
+    "subtitlePath": "assets/renders/ch7/ch7_seg11_15s.ass",
+    "previewPath": "assets/renders/ch7/ch7_seg11_15s_preview.png"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 28.5935,
+    "balanceAfterUsd": 28.562,
+    "deltaUsd": 0.0315,
+    "attemptsSumUsd": 0.0315,
+    "matched": true,
+    "checkedAt": "2026-12-24T19:53:18.763Z",
+    "note": "批次滚动余额：期初 $28.753（opentv doctor 2026-12-25 02:52 实测）→ 定妆补充 $0.002 → 28.751；本段按 attempts 合计滚动扣减，批次结束 opentv doctor 余额实测复核一致。"
+  }
+}

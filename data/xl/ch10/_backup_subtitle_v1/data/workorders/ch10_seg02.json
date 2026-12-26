@@ -1,0 +1,516 @@
+{
+  "schemaVersion": 1,
+  "id": "ch10_seg02",
+  "chapter": 10,
+  "segment": 2,
+  "title": "那天是个周末",
+  "createdAt": "2026-12-25T11:58:03.119Z",
+  "updatedAt": "2026-12-25T12:16:00.949Z",
+  "stage": "verified",
+  "next": [],
+  "source": {
+    "chapterFile": "data/chapters/ch_10.json",
+    "composeFile": "data/xl/ch10/seg02/compose.md",
+    "beatsFile": "data/xl/ch10/seg02/beats.md",
+    "promptsFile": "data/xl/ch10/seg02/prompts.md"
+  },
+  "params": {
+    "videoModel": "opendesign:happywan-lite",
+    "resolution": "480p",
+    "durationSec": 5,
+    "aspectRatio": "16:9",
+    "audioPolicy": "subtitle-only",
+    "maxRetriesPerUnit": 2,
+    "frameModel": "opendesign:nano-banana-3-lite",
+    "frameResolution": "1K",
+    "subtitleBurn": true
+  },
+  "budgetUsd": 0.0315,
+  "hardCapUsd": 0.06,
+  "costUsd": 0.0325,
+  "units": [
+    {
+      "id": "u1",
+      "index": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "durationSec": 5,
+      "shot": "中景（茶水间小桌，双人同框）",
+      "camera": "极缓慢推近",
+      "action": "周末下午的茶水间，林晚和顾深面对面吃外卖；林晚一手拿着手机翻看参考资料，顾深在对面安静吃饭。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "那天是个周末。项目进入最后冲刺，我和顾深来公司加班。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "那天是个周末。项目进入最后冲刺，我和顾深来公司加班。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "那天是个周末。项目进入最后冲刺，我和顾深来公司加班。",
+          "start": 0.2,
+          "end": 4.95
+        }
+      ],
+      "prompt": "星澜文化茶水间，周末下午三点，窗外斜阳透进温暖柔和的日光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景双人同框：28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）和 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤）面对面坐在茶水间小桌两侧吃外卖，桌上摆着打开的外卖餐盒、筷子和水杯。林晚一手拿着手机翻看参考资料，指尖在屏幕上轻滑一下；顾深坐在对面安静吃着饭。林晚的双唇从始至终紧紧合拢，牙齿不外露，不张嘴，不做任何说话口型，嘴唇保持静止。背景是虚化的茶水间橱柜、饮水机和窗外午后日光，手机屏幕与画面中都不出现任何可读文字。全片一个连续镜头，镜头极缓慢推近，不切镜。画外音（林晚的内心独白，不是开口说话，她全程闭嘴）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚画外内心独白，嘴唇始终闭合不动、完全不对口型：“那天是个周末。项目进入最后冲刺，我和顾深来公司加班。” 音效：茶水间空调低鸣、筷子轻碰餐盒的细响、远处办公区隐约的键盘声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，午后暖光。星澜文化茶水间，周末下午三点。中景双人同框：画面左侧，参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在茶水间小桌旁，一手拿着一部手机低头看，另一手拿着筷子；画面右侧，参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤）坐在她对面，低头吃着外卖。桌上摆着打开的外卖餐盒、筷子和两只水杯；背景是虚化的茶水间橱柜、饮水机与窗外午后斜阳。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "refs": [
+        "lin_cf",
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch10/seg02/u1_f.png",
+      "clipPath": "assets/renders/ch10/seg02/raw/u1.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 0-3 → u1；节拍 3-6 的林晚抬头开口前半 → u1 尾。原文「一边吃一边翻着手机上的参考资料」→ 一手拿手机翻看、另一手拿着筷子；林晚全程闭嘴，内心独白画外音。"
+    },
+    {
+      "id": "u2",
+      "index": 2,
+      "startSec": 5,
+      "endSec": 10,
+      "durationSec": 5,
+      "shot": "中近景（双人同框，过肩）",
+      "camera": "固定",
+      "action": "林晚放下手机，抬头看向顾深说「方案基本定了，下周就可以出终稿」；顾深停下筷子，回应「嗯，进度比我预期的快」，随后放下筷子站起身。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "方案基本定了，下周就可以出终稿。",
+          "kind": "spoken"
+        },
+        {
+          "speaker": "顾深",
+          "text": "嗯，进度比我预期的快。",
+          "kind": "spoken"
+        }
+      ],
+      "subtitle": "方案基本定了，下周就可以出终稿。\n嗯，进度比我预期的快。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚",
+          "text": "方案基本定了，下周就可以出终稿。",
+          "start": 5.3,
+          "end": 7.55
+        },
+        {
+          "speaker": "顾深",
+          "text": "嗯，进度比我预期的快。",
+          "start": 7.78,
+          "end": 9.9
+        }
+      ],
+      "prompt": "星澜文化茶水间，周末下午三点，窗外斜阳透进温暖柔和的日光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中近景双人同框：画面左侧，28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在茶水间小桌旁，一手拿着手机，抬起头看向对面的顾深；画面右侧，30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤）坐在她对面，手里拿着筷子。桌上摆着打开的外卖餐盒和水杯，背景是虚化的茶水间橱柜、饮水机和窗外午后日光，不出现任何可读文字。全片一个连续镜头，镜头固定，不切镜。人物说话声：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚抬头看着顾深，开口说：“方案基本定了，下周就可以出终稿。” 顾深停下筷子听她说完，把筷子放到餐盒边。顾深，低沉克制的成熟男声，音高中低，标准普通话，语速偏慢，音量中等。顾深放下筷子，开口回应：“嗯，进度比我预期的快。” 林晚听完合上嘴，安静地看着他；顾深说完双手撑桌站起身。音效：茶水间空调低鸣、筷子放下碰到桌面的轻响、椅子挪动的轻响、远处隐约的键盘声。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，午后暖光。星澜文化茶水间，周末下午三点。中近景双人同框：画面左侧，参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在茶水间小桌旁，一手拿着手机，抬起头看向对面的顾深，眼神平静；画面右侧，参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤）坐在她对面，手里拿着筷子，抬眼看向她。桌上摆着打开的外卖餐盒和两只水杯；背景是虚化的茶水间橱柜、饮水机与窗外午后斜阳。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "refs": [
+        "lin_cf",
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch10/seg02/u2_f.png",
+      "clipPath": "assets/renders/ch10/seg02/raw/u2.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 3-6 的林晚对白 + 节拍 6-9 的顾深对白与起身 → u2。对白逐字照正文；顾深说完站起，u3 首帧接住站姿。"
+    },
+    {
+      "id": "u3",
+      "index": 3,
+      "startSec": 10,
+      "endSec": 15,
+      "durationSec": 5,
+      "shot": "中景（桌边过道，略低机位，含脚边地面）",
+      "camera": "固定",
+      "action": "顾深起身经过林晚身边时，黑色手机从裤袋滑落，掉在她脚边；林晚低头看向地上的手机，目光一凝。",
+      "dialogues": [
+        {
+          "speaker": "林晚",
+          "text": "他起身去接水时，手机从口袋里滑落，掉在我脚边。",
+          "kind": "inner"
+        }
+      ],
+      "subtitle": "他起身去接水时，手机从口袋里滑落，掉在我脚边。",
+      "subtitleTimings": [
+        {
+          "speaker": "林晚·内心独白",
+          "text": "他起身去接水时，手机从口袋里滑落，掉在我脚边。",
+          "start": 10.4,
+          "end": 14.9
+        }
+      ],
+      "prompt": "星澜文化茶水间，周末下午三点，窗外斜阳透进温暖柔和的日光，低饱和，35mm 胶片质感，浅景深，都市电影实拍。中景双人同框，略低机位，画面带到桌边的地面：画面左侧，28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在茶水间小桌旁；画面右侧，30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤）已放下筷子站起身，侧身从林晚身旁走过，往窗边的饮水机去接水。经过她身边时，他深色西裤口袋里的黑色手机滑了出来，落到她脚边的地板上，发出一声闷响。林晚低头看向脚边的手机，目光定住，双唇从始至终紧紧合拢，不张嘴，不做任何说话口型，嘴唇保持静止。背景是虚化的茶水间橱柜、饮水机与窗外午后日光，不出现任何可读文字。全片一个连续镜头，镜头固定，不切镜。画外音（林晚的内心独白，不是开口说话，她全程闭嘴）：林晚，清透偏轻的年轻女声，音高偏高，标准普通话，语速偏慢，音量偏小。林晚画外内心独白，嘴唇始终闭合不动、完全不对口型：“他起身去接水时，手机从口袋里滑落，掉在我脚边。” 音效：茶水间空调低鸣、椅子挪动的轻响、缓慢的脚步声、手机落地的闷响。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、张嘴、开口说话、说话口型、对口型、嘴唇开合、露齿、手机屏幕亮起、屏幕显示照片",
+      "framePrompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，午后暖光。星澜文化茶水间，周末下午三点。中景双人同框，略低机位，画面带到桌边的地面：画面左侧，参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在茶水间小桌旁，目光落向画面右下方；画面右侧，参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤）已放下筷子站起身，正侧身走过她身旁，往窗边的饮水机去；他的两只手空着、自然垂在身体两侧，没有拿手机；一部黑色手机刚刚从他深色西裤的裤袋里滑出来，悬在裤袋与地面之间的半空中、正向下坠落。小桌上摆着打开的外卖餐盒；背景是虚化的茶水间橱柜、窗边饮水机与午后斜阳。画面无任何文字、无字幕、无水印、无 logo。",
+      "frameNegativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、手里拿着手机、手持手机、手中握手机、手机在手里、双手拿着东西",
+      "refs": [
+        "lin_cf",
+        "gu_office"
+      ],
+      "framePath": "assets/keyframes/ch10/seg02/u3_f.png",
+      "clipPath": "assets/renders/ch10/seg02/raw/u3.mp4",
+      "status": "pass",
+      "attemptCount": 1,
+      "videoCostUsd": 0.0095,
+      "notes": "节拍 9-12 + 12-15 → u3：顾深起身接水、手机滑落、掉在林晚脚边、她低头看。手机屏幕保持暗屏不显示内容（揭示留给 seg03）。",
+      "frameRework": {
+        "from": "v1",
+        "reason": "首帧 v1 手机在顾深手里，非从裤袋滑落（归因 frame）",
+        "fix": "正面写死双手空着、自然垂在身体两侧；手机刚脱离裤袋、悬在半空向下坠落；negative 加「手里拿着手机、手持手机」等。"
+      }
+    }
+  ],
+  "frames": [
+    {
+      "unit": "u1",
+      "path": "assets/keyframes/ch10/seg02/u1_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "b201f664-7f67-4a53-ba72-41198dfbfb34",
+      "status": "accepted",
+      "createdAt": "2026-12-25T11:59:45.746Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-2532c180",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s02-frame-u1",
+      "openTvRelativePath": "assets/images/s02-frame-u1-1-07d570.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，午后暖光。星澜文化茶水间，周末下午三点。中景双人同框：画面左侧，参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在茶水间小桌旁，一手拿着一部手机低头看，另一手拿着筷子；画面右侧，参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤）坐在她对面，低头吃着外卖。桌上摆着打开的外卖餐盒、筷子和两只水杯；背景是虚化的茶水间橱柜、饮水机与窗外午后斜阳。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/keyframes/ch10/seg02/u2_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "1454876b-c078-40cc-9bc2-9d269a23403a",
+      "status": "accepted",
+      "createdAt": "2026-12-25T11:59:45.774Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-2532c180",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s02-frame-u2",
+      "openTvRelativePath": "assets/images/s02-frame-u2-1-989d9d.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，午后暖光。星澜文化茶水间，周末下午三点。中近景双人同框：画面左侧，参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在茶水间小桌旁，一手拿着手机，抬起头看向对面的顾深，眼神平静；画面右侧，参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤）坐在她对面，手里拿着筷子，抬眼看向她。桌上摆着打开的外卖餐盒和两只水杯；背景是虚化的茶水间橱柜、饮水机与窗外午后斜阳。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch10/seg02/u3_f.v1.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "28b5a16d-d032-4750-9ef3-acfe95b252ac",
+      "status": "rejected",
+      "createdAt": "2026-12-25T11:59:45.774Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-2532c180",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s02-frame-u3",
+      "openTvRelativePath": "assets/images/s02-frame-u3-1-513dc0.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，午后暖光。星澜文化茶水间，周末下午三点。中景双人同框，略低机位，画面带到桌边的地面：画面左侧，参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在茶水间小桌旁，侧身看向画面右侧；画面右侧，参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤）已放下筷子站起身，正侧身走过她身旁，往窗边的饮水机去，他的深色西裤裤袋边露出一角黑色手机，手机正从口袋里滑出、向下坠落。小桌上摆着打开的外卖餐盒；背景是虚化的茶水间橱柜、窗边饮水机与午后斜阳。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM",
+      "note": "v1 首帧 REJECT（归因 frame）：顾深的手机被画在他垂下的右手里，而不是从裤袋滑落；起点动作不符，重做首帧。"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/keyframes/ch10/seg02/u3_f.png",
+      "model": "opendesign:nano-banana-3-lite",
+      "costUsd": 0.001,
+      "jobId": "3e3262b1-38de-4591-857b-1d069eba5fa4",
+      "status": "accepted",
+      "createdAt": "2026-12-25T12:02:55.922Z",
+      "width": 1344,
+      "height": 756,
+      "mimeType": "image/jpeg",
+      "openTvProjectId": "proj-2532c180",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s02-frame-u3",
+      "openTvRelativePath": "assets/images/s02-frame-u3-1-c53833.jpg",
+      "referenceImages": [
+        "assets/role/林晚_全身_采风.png",
+        "assets/role/顾深_全身_夜间办公.png"
+      ],
+      "prompt": "16:9 都市电影剧照，电影感写实，35mm 胶片质感，浅景深，低饱和，午后暖光。星澜文化茶水间，周末下午三点。中景双人同框，略低机位，画面带到桌边的地面：画面左侧，参考图1的 28 岁林晚（清瘦鹅蛋脸，中长黑发低马尾，白色圆领 T 恤外搭米色亚麻衬衫）坐在茶水间小桌旁，目光落向画面右下方；画面右侧，参考图2的 30 岁顾深（轮廓分明，剑眉，短黑发，深蓝色长袖衬衫，袖口挽起，深色西裤）已放下筷子站起身，正侧身走过她身旁，往窗边的饮水机去；他的两只手空着、自然垂在身体两侧，没有拿手机；一部黑色手机刚刚从他深色西裤的裤袋里滑出来，悬在裤袋与地面之间的半空中、正向下坠落。小桌上摆着打开的外卖餐盒；背景是虚化的茶水间橱柜、窗边饮水机与午后斜阳。画面无任何文字、无字幕、无水印、无 logo。",
+      "negativePrompt": "多手指、畸形手、变脸、换装、文字、字幕、水印、logo、多余人物、镜头切换、闪白、过度磨皮、塑料感、画面抖动、背景音乐、配乐、BGM、手里拿着手机、手持手机、手中握手机、手机在手里、双手拿着东西",
+      "note": "v2 accepted：双手空着、手机离袋悬在半空向下坠落；首帧起点与动作一致。"
+    }
+  ],
+  "clips": [
+    {
+      "unit": "u1",
+      "path": "assets/renders/ch10/seg02/raw/u1.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "0f49615b-4ff1-484a-a490-c69c7162842d",
+      "status": "pass",
+      "createdAt": "2026-12-25T12:05:09.808Z",
+      "openTvProjectId": "proj-2532c180",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s02-video-u1",
+      "openTvRelativePath": "assets/videos/s02-video-u1-1-9e34e8.mp4",
+      "mimeType": "video/mp4"
+    },
+    {
+      "unit": "u2",
+      "path": "assets/renders/ch10/seg02/raw/u2.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "71e1cc8a-f54c-4b28-aabe-a53571e524c8",
+      "status": "pass",
+      "createdAt": "2026-12-25T12:05:09.835Z",
+      "openTvProjectId": "proj-2532c180",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s02-video-u2",
+      "openTvRelativePath": "assets/videos/s02-video-u2-1-9b1758.mp4",
+      "mimeType": "video/mp4"
+    },
+    {
+      "unit": "u3",
+      "path": "assets/renders/ch10/seg02/raw/u3.mp4",
+      "width": 854,
+      "height": 480,
+      "durationSec": 5.041667,
+      "costUsd": 0.0095,
+      "jobId": "21c09670-a28a-49cf-b376-f0b6422201c9",
+      "status": "pass",
+      "createdAt": "2026-12-25T12:05:09.835Z",
+      "openTvProjectId": "proj-2532c180",
+      "openTvCanvasId": "canvas-1",
+      "openTvNodeId": "s02-video-u3",
+      "openTvRelativePath": "assets/videos/s02-video-u3-1-752a76.mp4",
+      "mimeType": "video/mp4"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "att-frame-u1-1",
+      "kind": "frame",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "b201f664-7f67-4a53-ba72-41198dfbfb34",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-25T11:59:45.746Z",
+      "finishedAt": "2026-12-25T12:00:48.136Z",
+      "durationMs": 62390
+    },
+    {
+      "id": "att-frame-u2-1",
+      "kind": "frame",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "1454876b-c078-40cc-9bc2-9d269a23403a",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-25T11:59:45.774Z",
+      "finishedAt": "2026-12-25T12:00:50.137Z",
+      "durationMs": 64363
+    },
+    {
+      "id": "att-frame-u3-1",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "28b5a16d-d032-4750-9ef3-acfe95b252ac",
+      "status": "failed",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-25T11:59:45.774Z",
+      "finishedAt": "2026-12-25T12:01:44.432Z",
+      "durationMs": 118658,
+      "reason": "v1 首帧 REJECT（归因 frame）：手机在顾深垂下的右手里，不是从裤袋滑落；起点动作不符。"
+    },
+    {
+      "id": "att-frame-u3-2",
+      "kind": "frame",
+      "unit": "u3",
+      "attempt": 2,
+      "model": "opendesign:nano-banana-3-lite",
+      "jobId": "3e3262b1-38de-4591-857b-1d069eba5fa4",
+      "status": "success",
+      "costUsd": 0.001,
+      "startedAt": "2026-12-25T12:02:55.922Z",
+      "finishedAt": "2026-12-25T12:04:22.452Z",
+      "durationMs": 86529
+    },
+    {
+      "id": "att-clip-u1-1",
+      "kind": "clip",
+      "unit": "u1",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "0f49615b-4ff1-484a-a490-c69c7162842d",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-25T12:05:09.808Z",
+      "finishedAt": "2026-12-25T12:08:32.817Z",
+      "durationMs": 203008
+    },
+    {
+      "id": "att-clip-u2-1",
+      "kind": "clip",
+      "unit": "u2",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "71e1cc8a-f54c-4b28-aabe-a53571e524c8",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-25T12:05:09.835Z",
+      "finishedAt": "2026-12-25T12:09:37.148Z",
+      "durationMs": 267313
+    },
+    {
+      "id": "att-clip-u3-1",
+      "kind": "clip",
+      "unit": "u3",
+      "attempt": 1,
+      "model": "opendesign:happywan-lite",
+      "jobId": "21c09670-a28a-49cf-b376-f0b6422201c9",
+      "status": "success",
+      "costUsd": 0.0095,
+      "startedAt": "2026-12-25T12:05:09.835Z",
+      "finishedAt": "2026-12-25T12:10:03.259Z",
+      "durationMs": 293424
+    }
+  ],
+  "checks": [
+    {
+      "id": "beats-ch10_seg02-my2xtp4d",
+      "gate": "xl-storyboard-beats",
+      "at": "2026-12-25T11:59:14.797Z",
+      "status": "pass",
+      "detail": "五节拍齐全（0-3/3-6/6-9/9-12/12-15）；非对白叙事改为林晚第一人称内心独白；对白逐字照正文；服装同 seg01 定妆；段尾钩子=手机掉在她脚边。"
+    },
+    {
+      "id": "prompts-ch10_seg02-my2xtp8d",
+      "gate": "xl-storyboard-prompts",
+      "at": "2026-12-25T11:59:14.941Z",
+      "status": "pass",
+      "detail": "check-prompts 通过：五时间码 / 台词表 4 行（林晚、顾深现场对白各 1 条逐字正文；林晚第一人称内心独白 2 条画外音 + 后期字幕）/ 共 66 字 ≤70 / 有音效段 / 负向词含背景音乐、配乐、BGM。"
+    },
+    {
+      "id": "units-ch10_seg02-my2xtpa9",
+      "gate": "xl-unit-plan",
+      "at": "2026-12-25T11:59:15.009Z",
+      "status": "pass",
+      "detail": "3×5s（0-5/5-10/10-15）连续；u1/u3 林晚第一人称内心独白 kind=inner（画外音 + 嘴唇闭合不对口型，negative 加张嘴/对口型类词），u2 林晚、顾深现场对白 kind=spoken（逐字正文）；prompt 含固定声线短语 + 原文 + 音效；negativePrompt 含背景音乐、配乐、BGM；subtitleTimings 初排 u1 0.45-4.65 / u2 林晚 5.40-7.95、顾深 8.15-9.80 / u3 10.40-14.75（出片后按 STT 校正）。"
+    },
+    {
+      "id": "firstframe-ch10_seg02-u3-rework-my2xydjt",
+      "gate": "xl-firstframe",
+      "at": "2026-12-25T12:02:53.073Z",
+      "status": "fail",
+      "detail": "u3 首帧 v1 REJECT（归因 frame）：顾深右手垂在身侧握着黑色手机，画面不是「手机从裤袋滑落」的起点，视频起点动作不符；不改台词/单元结构/预算，只重做 u3 首帧（同档 nano-banana-3-lite 1K $0.001，已计入 costUsd）。u1/u2 首帧 accepted 保留。"
+    },
+    {
+      "id": "firstframe-ch10_seg02-my2y0hnt",
+      "gate": "xl-firstframe",
+      "at": "2026-12-25T12:04:31.721Z",
+      "status": "pass",
+      "detail": "3 张首帧 accepted：u1/u2 v1 接受；u3 v1 REJECT（手机在顾深手里）→ 改 framePrompt 强调双手空着+手机离袋半空坠落、negative 加手持手机类词 → v2 accepted（1344×756）。all frame_ready → xl-video-gate。"
+    },
+    {
+      "id": "gate-u1-ch10_seg02-my2y10j3",
+      "gate": "xl-video-gate",
+      "at": "2026-12-25T12:04:56.036Z",
+      "status": "pass",
+      "detail": "按单元闸（u1）：首帧 accepted 1344×756 16:9（assets/keyframes/ch10/seg02/u1_f.png），参考图 lin_cf+gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.004（含 u3 首帧重做 $0.001）+ $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；声音只写林晚第一人称内心独白（kind=inner，固定声线短语 + 原文，画外音、嘴唇闭合、不对口型）+ 音效，negativePrompt 含背景音乐、配乐、BGM 及张嘴/对口型类词。"
+    },
+    {
+      "id": "gate-u2-ch10_seg02-my2y10j3",
+      "gate": "xl-video-gate",
+      "at": "2026-12-25T12:04:56.036Z",
+      "status": "pass",
+      "detail": "按单元闸（u2）：首帧 accepted 1344×756 16:9（assets/keyframes/ch10/seg02/u2_f.png），参考图 lin_cf+gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.004（含 u3 首帧重做 $0.001）+ $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；声音只写林晚、顾深现场对白（kind=spoken，固定声线短语 + 逐字原文，开口）+ 音效，negativePrompt 含背景音乐、配乐、BGM。"
+    },
+    {
+      "id": "gate-u3-ch10_seg02-my2y10j3",
+      "gate": "xl-video-gate",
+      "at": "2026-12-25T12:04:56.036Z",
+      "status": "pass",
+      "detail": "按单元闸（u3）：首帧 accepted 1344×756 16:9（assets/keyframes/ch10/seg02/u3_f.png），参考图 lin_cf+gu_office；opendesign:happywan-lite 480p 16:9 5s $0.0095；已花 $0.004（含 u3 首帧重做 $0.001）+ $0.0095 ≤ hardCapUsd $0.06（基准 budgetUsd $0.0315）；subtitle-only，不设 generateAudio；声音只写林晚第一人称内心独白（kind=inner，固定声线短语 + 原文，画外音、嘴唇闭合、不对口型）+ 音效，negativePrompt 含背景音乐、配乐、BGM 及张嘴/对口型类词。"
+    },
+    {
+      "id": "clip-review-ch10_seg02-my2yc1pu",
+      "gate": "xl-clip-review",
+      "at": "2026-12-25T12:13:30.929Z",
+      "status": "pass",
+      "detail": "u1 PASS（中景茶水间双人吃外卖，林晚翻手机+画外独白；嘴唇未见明显对口型、顾深未开口）；u2 PASS（林晚、顾深两段现场对白逐字命中，口型对得上，末尾顾深撑桌起身）；u3 PASS（顾深起身经过、手机从裤袋滑落她脚边、她低头看手机；林晚未开口）；3/3 PASS → xl-stitch。STT 3/3 命中（u2 的「嗯」initial_prompt 复听命中 2.76–2.96s）；无 BGM。"
+    },
+    {
+      "id": "stitch-ch10_seg02-my2yczwg",
+      "gate": "xl-stitch",
+      "at": "2026-12-25T12:14:15.231Z",
+      "status": "pass",
+      "detail": "3 条 pass clip 各裁到 5.000s → concat 15.000s；854×480 / 24/1 / h264 + aac 2ch 48000Hz（保留 HappyWan 原带音轨，不另配乐）；1663185 B；烧 4 条 ASS（subtitleTimings STT 对齐：0.20–4.95 / 5.30–7.55 + 7.78–9.90 / 10.40–14.90）；preview 已抽 4 条字幕中点；u3 首帧 v2（手机在半空）已用。"
+    },
+    {
+      "id": "stitch-audio-ch10_seg02-my2yczwg",
+      "gate": "xl-stitch-audio",
+      "at": "2026-12-25T12:14:15.231Z",
+      "status": "warn",
+      "detail": "audio-qc（xl-stitch v9，保留原带 AAC；数值 = integrated LUFS / 真峰值 dBFS）：u1 clip              -18.7        -6.6；u2 clip              -19.9        -7.4；u3 clip              -19.6        -8.2；final 15s            -19.4        -6.6；⚠ 成片 integrated -19.4 LUFS 不在建议 -18 ~ -14（偏小）；结论：通过（警告 1 项）"
+    },
+    {
+      "id": "log-ch10_seg02-my2yea83",
+      "gate": "xl-production-log",
+      "at": "2026-12-25T12:15:15.267Z",
+      "status": "pass",
+      "detail": "ledger.csv 追加 ch10_seg02（$0.0325 = 首帧 $0.004（含 u3 首帧重做 $0.001）+ 视频 $0.0285；重做 1 次；3/3 pass）；PROGRESS.md 加行 + 备注；经验记忆 2026-12-25-009-ch10-seg02-pantry-phone-fall.md；INDEX 追加；章节画布 s02-final 已挂。"
+    },
+    {
+      "id": "verify-ch10_seg02-my2yf9fa",
+      "gate": "xl-verify-evolve",
+      "at": "2026-12-25T12:16:00.885Z",
+      "status": "pass",
+      "detail": "validate-workorder.mjs 通过；verify-workorder.mjs 通过（3×5s→15.000s / 854×480 / 24fps / h264+AAC 48k stereo / 原带音轨保留；cost $0.0325 = attempts 7 条合计；u3 首帧 v1 手机在手里→v2 手机离袋悬空下落 accepted，1 次首帧重做；u1/u3 林晚第一人称内心独白有声音；u2 林晚/顾深对白逐字；字幕按 STT+RMS；audio-qc final −19.4 LUFS warn）。余额 26.396→26.3635，delta $0.0325 = attempts sum，matched=true（全章 $0.0735 实测一致）。"
+    }
+  ],
+  "route": [],
+  "deliverables": {
+    "finalPath": "assets/renders/ch10/ch10_seg02_15s.mp4",
+    "subtitlePath": "assets/renders/ch10/ch10_seg02_15s.ass",
+    "previewPath": "assets/renders/ch10/ch10_seg02_15s_preview.png",
+    "openTvProjectId": "proj-2532c180",
+    "openTvCanvasId": "canvas-1",
+    "openTvNodeId": "s02-final"
+  },
+  "costAudit": {
+    "balanceBeforeUsd": 26.396,
+    "balanceAfterUsd": 26.3635,
+    "deltaUsd": 0.0325,
+    "attemptsSumUsd": 0.0325,
+    "matched": true,
+    "checkedAt": "2026-12-25T12:16:00.885Z",
+    "note": "本章开工前 $26.437（ch10_seg01 verify 的 balanceBefore）→ seg01 $0.041 → 本段开工 $26.396 → 本段 $0.0325 → opentv_doctor 本段完成后实测 $26.3635。全章合计 $0.0735，26.437−0.0735=26.3635，三位实测一致。中途 20:04 读数 $26.393 是并行制作中的中段值（含当时本段部分首帧费用），不用于本单对账。"
+  }
+}
